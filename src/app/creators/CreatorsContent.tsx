@@ -456,6 +456,13 @@ export default function CreatorsPage() {
             <AnimatedSection delay={200}>
               <FAQAccordion items={faqItems} />
             </AnimatedSection>
+            <AnimatedSection delay={300}>
+              <p className={styles.termsLink}>
+                Full details, including attribution, payouts and disclosure
+                requirements, are in the{" "}
+                <a href="/terms/affiliate">Affiliate Partner Terms</a>.
+              </p>
+            </AnimatedSection>
           </div>
         </section>
       </main>

@@ -519,3 +519,18 @@
     padding: var(--space-8);
   }
 }
+
+/* Link out to the full affiliate terms. Sits under the FAQ because that is
+   where someone who has read the pitch and is deciding whether to apply
+   actually looks for the fine print. */
+.termsLink {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9375rem;
+  color: var(--secondary);
+}
+
+.termsLink a {
+  color: var(--primary);
+  font-weight: 600;
+}
