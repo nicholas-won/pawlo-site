@@ -88,9 +88,9 @@ const schemaOrg = [
       "https://apps.apple.com/us/app/pawlo-pet-care-tracker/id6762538892",
     offers: {
       "@type": "Offer",
-      price: "3.99",
+      price: "0",
       priceCurrency: "USD",
-      description: "7-day free trial. Plans start at $3.99/month.",
+      description: "Free. No subscription, no trial, no in-app purchases.",
     },
     featureList: [
       "Real-time household sync",

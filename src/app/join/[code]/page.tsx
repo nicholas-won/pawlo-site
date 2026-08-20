@@ -35,12 +35,12 @@ export function JoinLanding({ code }: { code?: string }) {
       codeLabel="Your invite code"
       steps={[
         "Download Pawlo from the App Store.",
-        "Create your account.",
         code
-          ? `Choose "Join a household" and enter ${code}.`
-          : 'Choose "Join a household" and enter the code you were sent.',
+          ? `Open it and tap "I have an invite code", then enter ${code}.`
+          : 'Open it and tap "I have an invite code".',
+        "Sign in. You'll land straight in their household — no setup.",
       ]}
-      footnote="Joining a household shares its Pawlo subscription — you won't be charged separately."
+      footnote="Pawlo is free. No subscription, no trial, nothing to cancel."
     />
   );
 }
