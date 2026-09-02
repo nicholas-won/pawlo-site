@@ -22,6 +22,7 @@ export async function GET() {
 
             // --- App deep link paths ---
             { "/": "/join", "?": { "code": "*" } },
+            { "/": "/join/*", comment: "Legacy path-form invite links sent from older app builds" },
             { "/": "/paywall" },
             // Uncomment and add specific patterns as the app grows:
             // { "/": "/invite/*", comment: "Household invite links" },
