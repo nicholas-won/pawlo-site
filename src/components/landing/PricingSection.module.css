@@ -155,6 +155,14 @@
   box-shadow: var(--shadow-glow-primary);
 }
 
+/* Single free plan: keep the lone card at a readable width instead of
+   stretching across the full 1000px row. */
+.single > * {
+  flex: 0 1 520px;
+  width: 100%;
+  max-width: 520px;
+}
+
 @media (max-width: 900px) {
   .cards {
     flex-direction: column;

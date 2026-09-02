@@ -1,53 +1,18 @@
 import AnimatedSection from "@/components/AnimatedSection";
+import { APP_STORE_URL } from "@/lib/site";
 import styles from "./PricingSection.module.css";
 
-const APP_STORE_URL =
-  "https://apps.apple.com/us/app/pawlo-pet-care-tracker/id6762538892";
-
+/* Mirrors the "WHY HOUSEHOLDS PICK PAWLO" list on the App Store listing. */
 const allFeatures = [
-  "Unlimited pet profiles",
-  "Unlimited household members",
-  "Daily task tracking",
-  "Conflict Detection",
+  "One shared list, live for everyone",
+  "Who did what, and when — on every task",
+  "Double-dose protection for meds",
+  "Smart reminders with per-task times",
   "Household streaks",
   "Home screen widgets",
-  "Smart reminders",
-  "Full care history",
-  "Custom task types",
-  "Priority support",
-];
-
-const plans = [
-  {
-    name: "Monthly",
-    price: "$3.99",
-    period: "/month",
-    note: null,
-    cta: "Try Free for 7 Days",
-    highlight: false,
-    badge: null,
-    id: "pricing-monthly-cta",
-  },
-  {
-    name: "Yearly",
-    price: "$24.99",
-    period: "/year",
-    note: "Save 48%",
-    cta: "Try Free for 7 Days",
-    highlight: true,
-    badge: "Best Value",
-    id: "pricing-yearly-cta",
-  },
-  {
-    name: "Lifetime",
-    price: "$199.99",
-    period: "one-time",
-    note: "Pay once, own forever",
-    cta: "Lock in Lifetime Access",
-    highlight: false,
-    badge: "🚀 Launch Special",
-    id: "pricing-lifetime-cta",
-  },
+  "Full care history, per pet and per person",
+  "Unlimited pets — dogs, cats, everything else",
+  "Custom tasks",
 ];
 
 export default function PricingSection() {
@@ -56,59 +21,46 @@ export default function PricingSection() {
       <div className="container">
         <AnimatedSection>
           <div className="section-header">
-            <h2>One plan. Full access.</h2>
+            <h2>Free. The whole app.</h2>
             <p>
-              7-day free trial on all plans. No commitment. Cancel anytime.
+              No trial, no subscription, no locked features. Every pet, every
+              household member, everything included.
             </p>
           </div>
         </AnimatedSection>
-        <div className={styles.cards}>
-          {plans.map((plan, idx) => (
-            <AnimatedSection key={plan.name} delay={100 + idx * 150}>
-              <div
-                className={`${styles.card} ${plan.highlight ? styles.cardHighlight : ""} ${plan.name === "Lifetime" ? styles.cardLifetime : ""}`}
-              >
-                {plan.badge && (
-                  <div
-                    className={
-                      plan.name === "Lifetime"
-                        ? styles.launchBadge
-                        : styles.popularBadge
-                    }
-                  >
-                    {plan.badge}
-                  </div>
-                )}
-                <div className={styles.cardHeader}>
-                  <h3 className={styles.planName}>{plan.name}</h3>
-                  <div className={styles.priceWrap}>
-                    <span className={styles.price}>{plan.price}</span>
-                    <span className={styles.period}>{plan.period}</span>
-                  </div>
-                  {plan.note && (
-                    <p className={styles.planNote}>{plan.note}</p>
-                  )}
+        <div className={`${styles.cards} ${styles.single}`}>
+          <AnimatedSection delay={100}>
+            <div className={`${styles.card} ${styles.cardHighlight}`}>
+              <div className={styles.popularBadge}>Everything included</div>
+              <div className={styles.cardHeader}>
+                <h3 className={styles.planName}>Pawlo</h3>
+                <div className={styles.priceWrap}>
+                  <span className={styles.price}>$0</span>
+                  <span className={styles.period}>forever</span>
                 </div>
-                <ul className={styles.featureList}>
-                  {allFeatures.map((f, i) => (
-                    <li key={i}>
-                      <span className={styles.check}>✓</span>
-                      {f}
-                    </li>
-                  ))}
-                </ul>
-                <a
-                  href={APP_STORE_URL}
-                  className={`btn ${plan.highlight ? "btn--primary" : "btn--secondary"} ${styles.planCta}`}
-                  id={plan.id}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {plan.cta}
-                </a>
+                <p className={styles.planNote}>
+                  Unlimited pets · Unlimited members · No ads
+                </p>
               </div>
-            </AnimatedSection>
-          ))}
+              <ul className={styles.featureList}>
+                {allFeatures.map((f) => (
+                  <li key={f}>
+                    <span className={styles.check}>✓</span>
+                    {f}
+                  </li>
+                ))}
+              </ul>
+              <a
+                href={APP_STORE_URL}
+                className={`btn btn--primary ${styles.planCta}`}
+                id="pricing-free-cta"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Get Pawlo Free
+              </a>
+            </div>
+          </AnimatedSection>
         </div>
       </div>
     </section>

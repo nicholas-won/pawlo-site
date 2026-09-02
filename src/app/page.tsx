@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import StickyDownloadBar from "@/components/StickyDownloadBar";
@@ -12,7 +13,13 @@ import HowItWorksSection from "@/components/landing/HowItWorksSection";
 import PricingSection from "@/components/landing/PricingSection";
 import SocialProofSection from "@/components/landing/SocialProofSection";
 import FAQSection from "@/components/landing/FAQSection";
+import ToolsSection from "@/components/landing/ToolsSection";
+import BlogStripSection from "@/components/landing/BlogStripSection";
 import FinalCTASection from "@/components/landing/FinalCTASection";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "https://getpawlo.app" },
+};
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -48,6 +55,8 @@ export default function Home() {
         <SocialProofSection />
         <PricingSection />
         <FAQSection />
+        <ToolsSection />
+        <BlogStripSection />
         <FinalCTASection />
       </main>
       <StickyDownloadBar />

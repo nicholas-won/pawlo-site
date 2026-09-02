@@ -6,6 +6,7 @@ import styles from "./privacy.module.css";
 export const metadata: Metadata = {
   title: "Privacy Policy — Pawlo",
   description: "Pawlo's privacy policy. Learn how we collect, use, and protect your data.",
+  alternates: { canonical: "https://getpawlo.app/privacy" },
 };
 
 export default function PrivacyPage() {

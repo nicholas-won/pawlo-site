@@ -1,9 +1,7 @@
 import Image from "next/image";
 import AnimatedSection from "@/components/AnimatedSection";
 import styles from "./FinalCTASection.module.css";
-
-const APP_STORE_URL =
-  "https://apps.apple.com/us/app/pawlo-pet-care-tracker/id6762538892";
+import { APP_STORE_URL } from "@/lib/site";
 
 export default function FinalCTASection() {
   return (
@@ -36,7 +34,7 @@ export default function FinalCTASection() {
                 </a>
 
                 <p className={styles.ctaNote}>
-                  Try free for 7 days · Cancel anytime
+                  Free · No subscription · Nothing locked
                 </p>
               </div>
             </div>

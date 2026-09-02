@@ -22,7 +22,11 @@ const categories = [
       },
       {
         question: "Can I be part of multiple households?",
-        answer: "Yes! Premium users can join multiple households. This is useful if you help care for pets at different locations, like a parent's house or a friend's pet.",
+        answer: "Yes! You can join multiple households. This is useful if you help care for pets at different locations, like a parent's house or a friend's pet.",
+      },
+      {
+        question: "Is Pawlo available on Android?",
+        answer: "Not yet — Pawlo is iPhone-only today (iOS 17 or later). Android is on the roadmap. Join the waitlist at getpawlo.app/android and we'll email you the day it ships.",
       },
     ],
   },
@@ -44,29 +48,25 @@ const categories = [
       },
       {
         question: "What are widgets?",
-        answer: "Widgets let you see your pet's task status right from your iPhone home screen without opening the app. You can see which tasks are done, what's pending, and who last completed a task. Widgets are available on the Premium plan.",
+        answer: "Widgets let you see your pet's task status right from your iPhone home screen without opening the app. You can see which tasks are done, what's pending, and who last completed a task.",
       },
     ],
   },
   {
-    title: "Subscription & Billing",
-    emoji: "💳",
+    title: "Pricing",
+    emoji: "🎁",
     items: [
       {
         question: "What does Pawlo include?",
-        answer: "All Pawlo plans include full access to every feature: unlimited pet profiles, unlimited household members, daily task tracking, Conflict Detection, household streaks, home screen widgets, smart reminders, full care history, custom task types, and priority support. Start with a 7-day free trial.",
+        answer: "Everything, free: unlimited pet profiles, unlimited household members, daily task tracking, Conflict Detection, household streaks, home screen widgets, smart reminders, full care history, and custom task types. No trial, no subscription, no locked features.",
       },
       {
         question: "How much does Pawlo cost?",
-        answer: "Pawlo offers three plans: Monthly ($3.99/month), Yearly ($24.99/year — save 48%), and Lifetime ($199.99 one-time — limited launch offer). All plans include full access to every feature. Every plan starts with a 7-day free trial.",
+        answer: "Nothing. Pawlo is completely free — no trial, no subscription, and no locked features. There is no premium tier.",
       },
       {
-        question: "How do I cancel my subscription?",
-        answer: "Open the Settings app on your iPhone → tap your name → Subscriptions → select Pawlo → Cancel Subscription. Your Premium features will remain active until the end of your current billing period.",
-      },
-      {
-        question: "How do I restore my purchase on a new device?",
-        answer: "Sign in with the same Apple ID you used to subscribe. Go to Pawlo Settings → Subscription → Restore Purchases. Your Premium access will be restored automatically.",
+        question: "Do I need a subscription?",
+        answer: "No. Pawlo is free. If you subscribed to an earlier paid version of Pawlo, you can cancel it any time: open the Settings app on your iPhone → tap your name → Subscriptions → Pawlo → Cancel Subscription.",
       },
     ],
   },

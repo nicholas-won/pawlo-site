@@ -57,9 +57,9 @@ export function buildAudienceJsonLd(config: AudienceConfig) {
 export const audiences: Record<string, AudienceConfig> = {
   couples: {
     slug: "pet-care-app-for-couples",
-    metaTitle: "Pet Care App for Couples — Share the Load, Skip the Fights | Pawlo",
+    metaTitle: "Free Pet Care App for Couples — Share the Load, Skip the Fights | Pawlo",
     metaDescription:
-      "Pawlo is the shared pet care app for couples. One checklist for feeding, walks, and meds — see who did what, stop double-feeding, and end the 'did you feed him?' texts.",
+      "Pawlo is the free shared pet care app for couples. One checklist for feeding, walks, and meds — see who did what, stop double-feeding, and end the 'did you feed him?' texts.",
     badge: "For couples",
     h1Lead: "The pet care app for",
     h1Highlight: "couples who share the load.",
@@ -116,7 +116,7 @@ export const audiences: Record<string, AudienceConfig> = {
       {
         question: "Do we both need to pay for Pawlo?",
         answer:
-          "No. One subscription covers your whole household. One of you subscribes, invites the other, and you both get full access on your own phones with your own accounts.",
+          "No — nobody pays. Pawlo is free for everyone. One of you creates the household, invites the other, and you both get the full app on your own phones with your own accounts.",
       },
       {
         question: "How do we both see the same checklist?",
@@ -126,12 +126,12 @@ export const audiences: Record<string, AudienceConfig> = {
       {
         question: "Is Pawlo free?",
         answer:
-          "Pawlo has a 7-day free trial with full access, no commitment. After that it's $3.99/month, $24.99/year, or a one-time lifetime purchase — one plan covers unlimited household members.",
+          "Yes — completely. No trial, no subscription, no locked features. Unlimited pets and unlimited household members, for everyone in the house.",
       },
       {
         question: "What if my partner has an Android phone?",
         answer:
-          "Pawlo is currently iPhone-only. If one of you is on Android, Pawlo isn't the right fit yet — we'd rather tell you that than have half your household out of sync.",
+          "Pawlo is currently iPhone-only. If one of you is on Android, Pawlo isn't the right fit yet — we'd rather tell you that than have half your household out of sync. Android is on the roadmap: join the waitlist at getpawlo.app/android.",
       },
       {
         question: "How is this different from a shared reminders or notes app?",
@@ -165,9 +165,9 @@ export const audiences: Record<string, AudienceConfig> = {
 
   roommates: {
     slug: "pet-care-app-for-roommates",
-    metaTitle: "Pet Care App for Roommates — Whose Turn Is It? Solved | Pawlo",
+    metaTitle: "Free Pet Care App for Roommates — Whose Turn Is It? Solved | Pawlo",
     metaDescription:
-      "Pawlo is the shared pet care app for roommates. One synced checklist for the whole apartment — see who fed the dog, whose turn it is, and who's actually pulling their weight.",
+      "Pawlo is the free shared pet care app for roommates. One synced checklist for the whole apartment — see who fed the dog, whose turn it is, and who's actually pulling their weight.",
     badge: "For roommates",
     h1Lead: "The pet care app for",
     h1Highlight: "roommates sharing a pet.",
@@ -224,7 +224,7 @@ export const audiences: Record<string, AudienceConfig> = {
       {
         question: "Does every roommate have to pay?",
         answer:
-          "No. One subscription covers the whole household with unlimited members. One person subscribes and invites everyone else — you can settle who covers it however you split other apartment costs.",
+          "No — nobody pays. Pawlo is free with unlimited members. One person creates the household and invites everyone else; there's nothing to split.",
       },
       {
         question: "What happens when a roommate moves out?",
@@ -239,7 +239,7 @@ export const audiences: Record<string, AudienceConfig> = {
       {
         question: "Does everyone need an iPhone?",
         answer:
-          "Yes, for now — Pawlo is iOS-only. Every member of the household needs an iPhone to join and see the shared checklist.",
+          "Yes, for now — Pawlo is iOS-only. Every member of the household needs an iPhone to join and see the shared checklist. Android is on the roadmap: join the waitlist at getpawlo.app/android.",
       },
       {
         question: "How is this better than our group chat or a whiteboard?",
@@ -273,9 +273,9 @@ export const audiences: Record<string, AudienceConfig> = {
 
   families: {
     slug: "pet-care-app-for-families",
-    metaTitle: "Family Pet Care App — Everyone Helps, Nothing Gets Missed | Pawlo",
+    metaTitle: "Free Family Pet Care App — Everyone Helps, Nothing Gets Missed | Pawlo",
     metaDescription:
-      "Pawlo is the pet care app for families. Give kids real responsibility, let parents verify without nagging, and keep feeding, walks, and meds on one shared schedule.",
+      "Pawlo is the free pet care app for families. Give kids real responsibility, let parents verify without nagging, and keep feeding, walks, and meds on one shared schedule.",
     badge: "For families",
     h1Lead: "The family pet care app where",
     h1Highlight: "everyone actually helps.",
@@ -337,7 +337,7 @@ export const audiences: Record<string, AudienceConfig> = {
       {
         question: "Do we pay per family member?",
         answer:
-          "No. One subscription covers the whole household with unlimited members — one parent subscribes and invites everyone else.",
+          "No. Pawlo is free for the whole household — unlimited members, nothing to pay. One parent creates the household and invites everyone else.",
       },
       {
         question: "How many pets and people can we add?",
@@ -347,7 +347,7 @@ export const audiences: Record<string, AudienceConfig> = {
       {
         question: "Is Pawlo free?",
         answer:
-          "Every plan starts with a 7-day free trial with full access. After that it's $3.99/month, $24.99/year, or a one-time lifetime purchase for the whole household.",
+          "Yes — completely. No trial, no subscription, no locked features, for the whole household.",
       },
       {
         question: "Will it actually get my kids to do their pet chores?",

@@ -7,7 +7,7 @@ import styles from "./support.module.css";
 export const metadata: Metadata = {
   title: "Support & FAQ — Pawlo Shared Pet Care App",
   description:
-    "Get help with Pawlo — the shared pet care app for couples, families, and roommates. Find answers about getting started, how tasks and streaks work, subscriptions, and troubleshooting.",
+    "Get help with Pawlo — the shared pet care app for couples, families, and roommates. Find answers about getting started, how tasks and streaks work, pricing, and troubleshooting.",
   alternates: {
     canonical: "https://getpawlo.app/support",
   },
@@ -61,7 +61,7 @@ const faqSchema = {
       name: "What does Pawlo include?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "All Pawlo plans include full access to every feature: unlimited pet profiles, unlimited household members, daily task tracking, Conflict Detection, household streaks, home screen widgets, smart reminders, full care history, custom task types, and priority support. Start with a 7-day free trial.",
+        text: "Everything, free: unlimited pet profiles, unlimited household members, daily task tracking, Conflict Detection, household streaks, home screen widgets, smart reminders, full care history, and custom task types. No trial, no subscription, no locked features.",
       },
     },
     {
@@ -69,15 +69,15 @@ const faqSchema = {
       name: "How much does Pawlo cost?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Pawlo offers three plans: Monthly ($3.99/month), Yearly ($24.99/year — save 48%), and Lifetime ($199.99 one-time — limited launch offer). All plans include full access to every feature. Every plan starts with a 7-day free trial.",
+        text: "Nothing. Pawlo is completely free — no trial, no subscription, and no locked features. There is no premium tier.",
       },
     },
     {
       "@type": "Question",
-      name: "How do I cancel my Pawlo subscription?",
+      name: "Do I need a subscription to use Pawlo?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Open the Settings app on your iPhone → tap your name → Subscriptions → select Pawlo → Cancel Subscription. Your Premium features remain active until the end of your current billing period.",
+        text: "No. Pawlo is free. If you subscribed to an earlier paid version of Pawlo, you can cancel it any time in the iPhone Settings app → your name → Subscriptions → Pawlo.",
       },
     },
     {
@@ -86,6 +86,14 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Make sure all devices are connected to the internet. Try pulling down on the task list to force a refresh. If the issue persists, try signing out and back in. Contact contact@getpawlo.app if the problem continues.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Is Pawlo available on Android?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Not yet — Pawlo is iPhone-only today (iOS 17 or later). Android is on the roadmap; join the waitlist at getpawlo.app/android to be emailed the day it ships.",
       },
     },
   ],

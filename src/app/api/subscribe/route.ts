@@ -2,11 +2,18 @@ import { NextRequest, NextResponse } from "next/server";
 
 const KIT_API_KEY = process.env.KIT_API_KEY;
 const KIT_FORM_ID = process.env.KIT_FORM_ID;
+// Optional: a separate Kit form for the Android waitlist (/android). Falls
+// back to the main form when unset so signups are never dropped.
+const KIT_ANDROID_FORM_ID = process.env.KIT_ANDROID_FORM_ID;
 
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
-    const { email } = body;
+    const { email, source } = body as { email?: unknown; source?: unknown };
+    const formId =
+      source === "android-waitlist" && KIT_ANDROID_FORM_ID
+        ? KIT_ANDROID_FORM_ID
+        : KIT_FORM_ID;
 
     if (!email || typeof email !== "string" || !email.includes("@")) {
       return NextResponse.json(
@@ -48,9 +55,9 @@ export async function POST(request: NextRequest) {
     const subscriberId = subscriberData?.subscriber?.id;
 
     // Step 2: If a form ID is configured, add subscriber to the form
-    if (KIT_FORM_ID && subscriberId) {
+    if (formId && subscriberId) {
       const formRes = await fetch(
-        `https://api.kit.com/v4/forms/${KIT_FORM_ID}/subscribers/${subscriberId}`,
+        `https://api.kit.com/v4/forms/${formId}/subscribers/${subscriberId}`,
         {
           method: "POST",
           headers: {
@@ -66,7 +73,9 @@ export async function POST(request: NextRequest) {
       }
     }
 
-    console.log(`[Subscribe] Successfully subscribed: ${email}`);
+    console.log(
+      `[Subscribe] Successfully subscribed: ${email}${source === "android-waitlist" ? " (android waitlist)" : ""}`
+    );
 
     return NextResponse.json(
       { message: "Successfully subscribed!", email },

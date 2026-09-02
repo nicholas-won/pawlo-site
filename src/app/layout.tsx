@@ -3,6 +3,14 @@ import { Plus_Jakarta_Sans } from "next/font/google";
 import Script from "next/script";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/next";
+import {
+  APP_NAME,
+  APP_STORE_URL,
+  BRAND,
+  CONTACT_EMAIL,
+  SITE_URL,
+  SOCIAL,
+} from "@/lib/site";
 import "./globals.css";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -18,9 +26,9 @@ function stringifyJsonLd(data: unknown) {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://getpawlo.app"),
-  title: "Pawlo — Shared Pet Care App for Couples, Families & Roommates",
+  title: "Pawlo: Shared Pet Care App — Free for Couples, Families & Roommates",
   description:
-    "Pawlo is the shared pet care app that keeps your whole household in sync. Track feeding, walks, and medication together — so your pet is never double-fed or missed. Perfect for couples, families, and roommates. Available now on iOS.",
+    "Pawlo is the shared pet care app that keeps your whole household in sync. Track feeding, walks, and medication together — so your pet is never double-fed or missed. Perfect for couples, families, and roommates. Free on iOS — no subscription.",
   keywords: [
     "shared pet care app",
     "pet care tracker for couples",
@@ -38,26 +46,23 @@ export const metadata: Metadata = {
     "dog walking tracker multiple people",
     "pet care coordination app",
   ],
-  alternates: {
-    canonical: "https://getpawlo.app",
-  },
   itunes: {
     appId: "6762538892",
   },
   openGraph: {
-    title: "Pawlo — Shared Pet Care App for Couples, Families & Roommates",
+    title: "Pawlo: Shared Pet Care App — Free for Couples, Families & Roommates",
     description:
-      "Never wonder if someone fed the pet again. Pawlo keeps your whole household in sync on feeding, walks, and meds — in real time.",
+      "Never wonder if someone fed the pet again. Pawlo keeps your whole household in sync on feeding, walks, and meds — in real time. Free on iOS.",
     url: "https://getpawlo.app",
-    siteName: "Pawlo",
+    siteName: APP_NAME,
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pawlo — Shared Pet Care App for Couples, Families & Roommates",
+    title: "Pawlo: Shared Pet Care App — Free for Couples, Families & Roommates",
     description:
-      "Never wonder if someone fed the pet again. Pawlo keeps your whole household in sync on feeding, walks, and meds — in real time.",
+      "Never wonder if someone fed the pet again. Pawlo keeps your whole household in sync on feeding, walks, and meds — in real time. Free on iOS.",
     site: "@pawlohq",
   },
   robots: {
@@ -72,36 +77,72 @@ export const metadata: Metadata = {
   },
 };
 
+const organizationId = `${SITE_URL}/#organization`;
+
 const schemaOrg = [
   {
     "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": organizationId,
+    name: BRAND,
+    legalName: BRAND,
+    url: SITE_URL,
+    logo: {
+      "@type": "ImageObject",
+      url: `${SITE_URL}/logo.png`,
+    },
+    email: CONTACT_EMAIL,
+    contactPoint: {
+      "@type": "ContactPoint",
+      email: CONTACT_EMAIL,
+      contactType: "customer support",
+    },
+    sameAs: [APP_STORE_URL, SOCIAL.instagram, SOCIAL.tiktok],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${SITE_URL}/#website`,
+    name: BRAND,
+    alternateName: APP_NAME,
+    url: SITE_URL,
+    publisher: { "@id": organizationId },
+    inLanguage: "en-US",
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "Pawlo",
+    "@id": `${SITE_URL}/#app`,
+    name: APP_NAME,
+    alternateName: BRAND,
     description:
-      "Pawlo is a shared pet care tracker for multi-person households. Couples, families, and roommates use Pawlo to coordinate feeding, walks, and medication so pets are never double-fed or missed.",
+      "Pawlo is the shared pet care app for households — one live checklist for feeds, walks, meds, and more, synced in real time to everyone who looks after your pet. Free, with no subscription and no locked features.",
     applicationCategory: "LifestyleApplication",
-    operatingSystem: "iOS",
-    url: "https://getpawlo.app",
-    downloadUrl:
-      "https://apps.apple.com/us/app/pawlo-pet-care-tracker/id6762538892",
-    installUrl:
-      "https://apps.apple.com/us/app/pawlo-pet-care-tracker/id6762538892",
+    applicationSubCategory: "Pet care",
+    operatingSystem: "iOS 17.0 or later",
+    url: SITE_URL,
+    downloadUrl: APP_STORE_URL,
+    installUrl: APP_STORE_URL,
+    isAccessibleForFree: true,
+    author: { "@id": organizationId },
+    publisher: { "@id": organizationId },
     offers: {
       "@type": "Offer",
-      price: "3.99",
+      price: "0",
       priceCurrency: "USD",
-      description: "7-day free trial. Plans start at $3.99/month.",
+      description: "Free. No subscription or in-app purchase required.",
     },
     featureList: [
-      "Real-time household sync",
-      "Dog and cat feeding tracker",
-      "Pet medication tracker",
-      "Shared pet care for couples and roommates",
-      "Streak and habit tracking",
-      "Home screen widget",
-      "Multi-pet support",
+      "One shared list — everyone sees the same tasks, live",
+      "Attribution on every task — who did what, and when",
+      "Double-dose protection — a warning before a second med gets given",
+      "Smart reminders — per-task times that fit your real routine",
+      "Household streaks",
+      "Home screen widgets",
+      "Care history — per pet and per person",
+      "Multiple pets — dogs, cats, and everything else",
     ],
-    screenshot: "https://getpawlo.app/screenshots/home.png",
+    screenshot: `${SITE_URL}/screenshots/home.png`,
   },
 ];
 

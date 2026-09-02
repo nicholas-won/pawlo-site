@@ -21,6 +21,192 @@ export type Post = {
 
 const posts: Post[] = [
   {
+    slug: "puppy-schedule-by-age",
+    title: "Puppy Schedule by Age: 8 Weeks to 6 Months (With Daily Routines You Can Print)",
+    seoTitle: "Puppy Schedule by Age: 8 Weeks to 6 Months (Daily Routines)",
+    description:
+      "A realistic puppy schedule for every age — 8, 10, 12, 16 weeks and 4–6 months — with meals, potty breaks, naps, play and walks, plus how to split it between two people without anything getting missed.",
+    date: "2026-09-02",
+    modifiedDate: "2026-09-02",
+    readTime: "12 min read",
+    category: "Dog Care",
+    keywords: [
+      "puppy schedule",
+      "puppy schedule by age",
+      "8 week old puppy schedule",
+      "10 week old puppy schedule",
+      "11 week old puppy schedule",
+      "12 week old puppy schedule",
+      "15 week old puppy schedule",
+      "16 week old puppy schedule",
+      "4 month old puppy schedule",
+      "daily puppy routine",
+      "new puppy schedule",
+      "puppy care guide week by week",
+    ],
+    searchIntent: "Find a daily puppy schedule appropriate for the puppy's age",
+    image: "/blog/first-week-puppy-schedule.webp",
+    imageAlt: "Young puppy standing on a wooden floor at home",
+    faqs: [
+      {
+        question: "How many times a day should a puppy eat?",
+        answer:
+          "Three to four meals a day from 8 to about 12 weeks, three meals from about 3 to 6 months, and two meals from 6 months on. Follow the bag's feeding chart for the amount and ask your vet — puppies vary a lot by breed and size.",
+      },
+      {
+        question: "How often does a puppy need to go outside?",
+        answer:
+          "As a maximum, roughly their age in months plus one, in hours — an 8-week-old can hold it about 2 hours, a 4-month-old about 4–5. In practice, take them out after every meal, nap and play session, and every 1–2 hours while awake when they're under 12 weeks.",
+      },
+      {
+        question: "How much should a puppy sleep?",
+        answer:
+          "Puppies under 12 weeks sleep 18–20 hours a day; by 4–6 months it's closer to 16–18. Short awake windows followed by long naps is normal and healthy — an overtired puppy is a bitey, frantic puppy.",
+      },
+      {
+        question: "How much exercise should a puppy get?",
+        answer:
+          "A common rule of thumb is 5 minutes of formal exercise per month of age, up to twice a day — so 15 minutes for a 3-month-old. Free play in the garden doesn't count against this. Keep off public ground until your vet says the vaccination course is complete.",
+      },
+      {
+        question: "When can a puppy start going on walks?",
+        answer:
+          "Most vets say about a week after the final puppy vaccination, usually around 14–16 weeks. Before that, carry them out to see the world and stick to your own garden for potty and play.",
+      },
+    ],
+    relatedSlugs: [
+      "first-week-puppy-schedule",
+      "how-much-to-feed-dog",
+      "new-pet-tips-couples-roommates",
+    ],
+    content: `
+<p>Search for a puppy schedule and you'll find twelve of them, each written for one specific age and one imaginary household with nothing else going on. But an 8-week-old and a 16-week-old need genuinely different days, and most puppies are raised by two or more people with jobs.</p>
+
+<p>So this is the whole arc in one place: what changes as your puppy grows from 8 weeks to 6 months, a realistic daily routine for each stage, and how to run it across a household without anyone double-feeding the puppy or missing the 2 PM potty trip. If you want today's routine generated for your puppy's exact age and your wake-up time, use the free <a href="/tools/puppy-schedule-generator">puppy schedule generator</a>.</p>
+
+<p><em>These are rules of thumb for healthy puppies. Breed, size and your vet's advice override all of them.</em></p>
+
+<h2>The four numbers that change with age</h2>
+
+<p>Every puppy schedule is built from four numbers. Get these right for your puppy's age and the rest is just arranging them around your day.</p>
+
+<div class="table-wrap">
+<table>
+<tr><th>Age</th><th>Meals / day</th><th>Max time between potty trips (awake)</th><th>Awake window before a nap</th><th>Formal exercise</th></tr>
+<tr><td>8–10 weeks</td><td>4</td><td>About 1 hour</td><td>45–60 min</td><td>None — garden play only</td></tr>
+<tr><td>10–12 weeks</td><td>3–4</td><td>1.5–2 hours</td><td>60 min</td><td>None — garden play only</td></tr>
+<tr><td>12–16 weeks (3–4 months)</td><td>3</td><td>2–3 hours</td><td>60–75 min</td><td>15–20 min, up to twice a day, once vaccinated</td></tr>
+<tr><td>4–6 months</td><td>3, moving to 2</td><td>4–5 hours</td><td>75–100 min</td><td>20–30 min, up to twice a day</td></tr>
+</table>
+</div>
+
+<p>Two things that <em>don't</em> change: puppies go outside after every meal, every nap and every play session at every age on this chart, and they sleep far more than new owners expect — 18–20 hours a day early on.</p>
+
+<h2>8 to 10 weeks: survival mode</h2>
+
+<p>Your puppy has just left their mother and littermates. Everything is new, their bladder is the size of a walnut, and they can hold it for roughly an hour while awake. This stage is about safety, rhythm and sleep — theirs and yours. Training is limited to their name, a “sit” for dinner, and not biting hands. (For the very first days, the <a href="/blog/first-week-puppy-schedule">first-week schedule</a> goes hour by hour.)</p>
+
+<div class="table-wrap">
+<table>
+<tr><th>Time</th><th>8–10 week routine</th></tr>
+<tr><td>6:30</td><td>Straight outside. Breakfast (meal 1 of 4). Outside again 10–15 minutes later.</td></tr>
+<tr><td>7:00</td><td>Play and gentle handling, 30–45 minutes. Outside. Nap in crate or pen, 1.5–2 hours.</td></tr>
+<tr><td>9:30</td><td>Outside immediately on waking. Short play or a 2-minute training rep. Outside.</td></tr>
+<tr><td>10:30</td><td>Nap.</td></tr>
+<tr><td>12:00</td><td>Outside. Lunch (meal 2). Outside. Play. Nap.</td></tr>
+<tr><td>3:00</td><td>Outside. Play, calm exposure to household sounds. Outside. Nap.</td></tr>
+<tr><td>5:30</td><td>Outside. Dinner (meal 3). Outside. Play.</td></tr>
+<tr><td>7:30</td><td>Nap. Outside on waking.</td></tr>
+<tr><td>8:30</td><td>Small last meal (meal 4). Outside. Calm time — no wild play.</td></tr>
+<tr><td>10:00</td><td>Last potty. Bed. Expect one trip out overnight — set an alarm rather than waiting for crying.</td></tr>
+</table>
+</div>
+
+<p><strong>Household note:</strong> this is the stage where two people sharing care most often double-feed. Four meals, two adults, one puppy who will eat a fifth without complaint. Decide who owns which meal, or track each one somewhere you both see it.</p>
+
+<h2>10 to 12 weeks: the routine takes hold</h2>
+
+<p>Bladder control improves to 1.5–2 hours awake; many puppies drop to three meals somewhere in this window (ask your vet or follow the bag). This is also the classic “fear period” — roughly 8 to 11 weeks — so exposure to new things should be calm and positive, never forced. Keep to your garden until the vaccination course is done, but carry the puppy out to see traffic, people and other dogs from your arms.</p>
+
+<div class="table-wrap">
+<table>
+<tr><th>Time</th><th>10–12 week routine</th></tr>
+<tr><td>6:45</td><td>Outside. Breakfast. Outside.</td></tr>
+<tr><td>7:15</td><td>Play and a 3-minute training session (name, sit, come). Outside. Nap, 1.5 hours.</td></tr>
+<tr><td>9:30</td><td>Outside. Carry-out socialisation: 10 minutes watching the world from your arms. Nap.</td></tr>
+<tr><td>12:00</td><td>Outside. Lunch. Outside. Play. Nap.</td></tr>
+<tr><td>3:00</td><td>Outside. Chew or food puzzle. Outside. Nap.</td></tr>
+<tr><td>5:30</td><td>Outside. Dinner. Outside. Play, training.</td></tr>
+<tr><td>8:00</td><td>Nap. Outside on waking. Calm evening; if still on four meals, a small one now.</td></tr>
+<tr><td>10:00</td><td>Last potty. Bed. An overnight trip is often still needed.</td></tr>
+</table>
+</div>
+
+<h2>12 to 16 weeks: three meals, first walks</h2>
+
+<p>Three or four months old. Three meals a day, potty every 2–3 hours while awake, and — around a week after the final vaccination, typically 14–16 weeks — the first real walks. Keep them short: the common rule is 5 minutes per month of age, up to twice a day, so 15–20 minutes. Teething starts; a frozen carrot or a stuffed chew buys everyone peace. Training can expand to loose-leash basics, “leave it,” and settling on a mat.</p>
+
+<div class="table-wrap">
+<table>
+<tr><th>Time</th><th>12–16 week routine</th></tr>
+<tr><td>7:00</td><td>Outside. Breakfast. Outside.</td></tr>
+<tr><td>7:30</td><td>First walk, 15–20 minutes (once cleared by your vet). Training rep. Nap, 1–1.5 hours.</td></tr>
+<tr><td>10:00</td><td>Outside. Play or a food puzzle. Outside. Nap.</td></tr>
+<tr><td>12:30</td><td>Outside. Lunch. Outside. Short training session. Nap.</td></tr>
+<tr><td>3:30</td><td>Outside. Chew time. Nap.</td></tr>
+<tr><td>5:30</td><td>Outside. Dinner. Outside.</td></tr>
+<tr><td>6:30</td><td>Second walk, 15–20 minutes. Play.</td></tr>
+<tr><td>8:30</td><td>Nap. Outside on waking. Calm evening.</td></tr>
+<tr><td>10:30</td><td>Last potty. Bed. Most puppies sleep through by now; if they wake, a silent trip out and straight back.</td></tr>
+</table>
+</div>
+
+<p><strong>Household note:</strong> walks are where “I thought you were doing it” starts. Two walks, two people, two schedules. If both of you can see whether the morning walk happened, nobody stands by the door at 7 PM guessing.</p>
+
+<h2>4 to 6 months: adolescence begins</h2>
+
+<p>Bladder control reaches 4–5 hours awake, meals drop from three to two somewhere around 6 months, and your sweet puppy discovers selective hearing. Teething peaks. Exercise can grow to 20–30 minutes per session; mental work (training, sniffing, puzzles) tires them more effectively than distance. Keep recall fun and rewarding — this is the age it falls apart if it's ever been a punishment.</p>
+
+<div class="table-wrap">
+<table>
+<tr><th>Time</th><th>4–6 month routine</th></tr>
+<tr><td>7:00</td><td>Outside. Breakfast. Walk, 20–30 minutes, with training built in.</td></tr>
+<tr><td>8:30</td><td>Chew or food puzzle. Nap, 1.5 hours.</td></tr>
+<tr><td>11:00</td><td>Outside. Play or a sniffy garden session. Nap.</td></tr>
+<tr><td>1:00</td><td>Outside. Lunch (drop this meal when your vet or the bag says so). Training. Nap.</td></tr>
+<tr><td>4:00</td><td>Outside. Chew. Nap.</td></tr>
+<tr><td>5:30</td><td>Outside. Dinner. Walk, 20–30 minutes.</td></tr>
+<tr><td>7:30</td><td>Play, then settle-on-a-mat practice.</td></tr>
+<tr><td>10:30</td><td>Last potty. Bed.</td></tr>
+</table>
+</div>
+
+<h2>The vet and vaccination timeline, alongside the schedule</h2>
+
+<p>Exact schedules vary by country, vet and vaccine; this is the typical shape so you can plan around it:</p>
+
+<ul>
+<li><strong>6–8 weeks:</strong> first core vaccination (usually before you bring them home). Deworming and flea prevention as advised.</li>
+<li><strong>10–12 weeks:</strong> second core vaccination. Often microchipping, if not already done.</li>
+<li><strong>14–16 weeks:</strong> final core vaccination; rabies where required (timing set by local law). Walks in public start about a week after this.</li>
+<li><strong>Monthly:</strong> flea and worm prevention — the single easiest thing for a household to give twice or forget entirely.</li>
+<li><strong>5–6 months:</strong> your vet will discuss neutering timing (breed-dependent) and the move to adult food.</li>
+</ul>
+
+<p>Put the vaccination dates and the monthly preventatives on the same shared list as the daily routine. The household that forgets the 2 PM potty trip is the same household that can't remember whether the wormer was Saturday or last Saturday.</p>
+
+<h2>Running a puppy schedule as a household</h2>
+
+<p>A puppy schedule has thirty-odd events a day for the first month. Nobody remembers all of them, and in a two-person household half of them happen while the other person isn't looking. The systems that work share three properties: the routine is written down once with times, every completed item is visible to everyone, and each item shows who did it.</p>
+
+<p>The paper version is a <a href="/tools/who-fed-the-dog-chart">chart on the fridge</a> with initials. The phone version is a shared pet care app — this is exactly what <a href="/">Pawlo</a> was built for: one live checklist for feeds, potty trips, meds and walks, synced to everyone's phone, with a name and time on every check-off and a warning before a med gets given twice. It's free, and puppy households are the ones that use it hardest.</p>
+
+<h2>Print today's schedule</h2>
+
+<p>The tables above are the shape of each stage; your puppy is a specific age and you wake up at a specific time. The <a href="/tools/puppy-schedule-generator">puppy schedule generator</a> takes those two facts and builds the day — meals, potty trips, naps, play and walks — ready to print or paste into your household chat. Then adjust it to the puppy in front of you, who has not read any of this.</p>
+    `.trim(),
+  },
+  {
     slug: "how-much-to-feed-dog",
     title: "How Much Should You Feed Your Dog? A Practical Portion Guide",
     seoTitle: "How Much to Feed a Dog: Portions by Weight (Practical Guide)",
@@ -88,7 +274,7 @@ const posts: Post[] = [
 
 <h2>Then divide by the bag's kcal per cup</h2>
 
-<p>Find "kcal/cup" on the bag (usually near the ingredients). If your 50 lb dog needs ~800 kcal and the food is 400 kcal/cup, that's <strong>2 cups a day — total</strong>, not per meal. Split it into two meals, and use an actual measuring cup. Studies of owner-poured portions consistently find people over-pour by 20–50% when eyeballing.</p>
+<p>Find "kcal/cup" on the bag (usually near the ingredients). If your 50 lb dog needs ~800 kcal and the food is 400 kcal/cup, that's <strong>2 cups a day — total</strong>, not per meal. Split it into two meals, and use an actual measuring cup. Our free <a href="/tools/dog-food-calculator">dog food portion calculator</a> does this arithmetic for you — enter the weight, life stage, and the kcal per cup, and it returns cups per day and per meal. Studies of owner-poured portions consistently find people over-pour by 20–50% when eyeballing.</p>
 
 <h2>The 10% treat rule</h2>
 
@@ -457,14 +643,14 @@ const posts: Post[] = [
           "If feeding is genuinely your only coordination problem, a simple toggle app can be enough. If your household also shares walks, medication, or sitter handoffs — or argues about who does more — you'll outgrow a feeding-only tracker quickly.",
       },
       {
-        question: "Does Pawlo have a free trial?",
+        question: "Is Pawlo free?",
         answer:
-          "Yes. Pawlo comes with a 7-day free trial with full access, then costs $3.99/month, $24.99/year, or a one-time lifetime purchase. One subscription covers unlimited household members.",
+          "Yes — completely. No trial, no subscription, no locked features, and unlimited household members.",
       },
     ],
     relatedSlugs: [
       "did-someone-feed-the-dog-app",
-      "best-pet-care-apps-2026",
+      "best-shared-pet-care-apps-couples-2026",
       "dog-feeding-schedule-whole-household",
     ],
     content: `
@@ -480,21 +666,21 @@ const posts: Post[] = [
 <table>
 <tr><th>What you need</th><th>Did I Feed the Dog?</th><th>Who Fed the Dog?</th><th>Pawlo</th></tr>
 <tr><td>Feeding check-offs shared with the household</td><td>Yes — its entire purpose</td><td>Yes — its entire purpose</td><td>Yes</td></tr>
-<tr><td>Walks, litter &amp; custom tasks</td><td>No — feeding only</td><td>No — feeding focused</td><td>Yes, full routine</td></tr>
-<tr><td>Medication tracking with double-dose warnings</td><td>No</td><td>No</td><td>Yes</td></tr>
-<tr><td>“Done by who, at what time” history</td><td>Limited</td><td>Limited</td><td>Every task, every time</td></tr>
-<tr><td>Household streaks &amp; home-screen widgets</td><td>—</td><td>—</td><td>Yes</td></tr>
-<tr><td>Sitter handoff (share the routine, not a sticky note)</td><td>No</td><td>No</td><td>Yes</td></tr>
+<tr><td>Walks, litter &amp; custom tasks</td><td>Not listed — feeding only</td><td>Walks and water listed; litter and custom tasks not</td><td>Yes, full routine</td></tr>
+<tr><td>Medication tracking with double-dose warnings</td><td>Not listed</td><td>Medication listed; a double-dose warning is not</td><td>Yes</td></tr>
+<tr><td>“Done by who, at what time” history</td><td>Not listed</td><td>Listed generally (“everyone knows what has been done”)</td><td>Every task, every time</td></tr>
+<tr><td>Household streaks &amp; home-screen widgets</td><td>Not listed</td><td>Not listed</td><td>Yes</td></tr>
+<tr><td>Sitter handoff (share the routine, not a sticky note)</td><td>Not listed</td><td>Yes — sitters and walkers are named in the listing</td><td>Yes</td></tr>
+<tr><td>Minimum iOS</td><td>26.4</td><td>15.1</td><td>17</td></tr>
+<tr><td>Price</td><td>Free (1 dog); $0.99 one-time Pro</td><td>Free to download</td><td>Free, nothing locked</td></tr>
 </table>
 </div>
-
-<p><em>Based on public App Store listings as of July 2026 — features change, so double-check anything that's a dealbreaker for you.</em></p>
 
 <h2>What the simple toggle apps get right</h2>
 
 <p>Credit where due: <strong>Did I Feed the Dog?</strong> is a genuinely clever piece of design. It strips the problem down to a board of morning/evening toggles that anyone in the house can flip — including the grandparent who will never learn a “real” app. There's almost nothing to set up and nothing to get wrong.</p>
 
-<p><strong>Who Fed the Dog?</strong> follows the same playbook: a lightweight, feeding-first tracker for households that want a shared yes/no answer.</p>
+<p><strong>Who Fed the Dog?</strong> is broader than its name: its listing covers feeding, medication, walks and water for families, pet sitters and dog walkers, and it runs on iPhones back to iOS 15.1. What it doesn't list is a name and time on each task, a warning before a second dose, streaks, or widgets.</p>
 
 <p>If your household's <em>only</em> shared responsibility is feeding — one pet, no medications, walks handled by whoever feels like it — a toggle app may honestly be all you need. We'd rather tell you that than oversell you.</p>
 
@@ -509,7 +695,7 @@ const posts: Post[] = [
 <li><strong>Hands the sitter a sticky note</strong> — and spends the weekend answering texts about which bowl is whose.</li>
 </ul>
 
-<p>A feeding toggle can't help with any of that, because it only ever knew about one task. This is the gap Pawlo was built for: the <em>whole</em> routine, shared across the whole household, with every check-off attributed and synced in real time.</p>
+<p>A feeding toggle can't help with most of that, because it only ever knew about one task — and even the broader tracker doesn't list who did what, or a warning before a second dose. This is the gap Pawlo was built for: the <em>whole</em> routine, shared across the whole household, with every check-off attributed and synced in real time.</p>
 
 <h2>The attribution difference</h2>
 
@@ -519,124 +705,15 @@ const posts: Post[] = [
 
 <h2>Pricing</h2>
 
-<p>Pawlo is $3.99/month, $24.99/year, or a one-time lifetime purchase — after a 7-day free trial with full access. One subscription covers unlimited household members, so a couple, a family, or a whole apartment pays once. The toggle apps are cheaper or free with lighter functionality; check their current listings for details.</p>
+<p>Pawlo is free — no trial, no subscription, no locked features — for unlimited household members, so a couple, a family, or a whole apartment pays nothing. The toggle apps are free or cheap with lighter functionality; check their current listings for details.</p>
 
 <h2>The bottom line</h2>
 
 <p>Pick <strong>Did I Feed the Dog?</strong> or <strong>Who Fed the Dog?</strong> if feeding is truly your household's only shared task and you want the simplest possible toggle.</p>
 
 <p>Pick <strong>Pawlo</strong> if your household shares more than feeding — walks, meds, multiple pets, a sitter now and then — or if “who actually does more” is a live question in your house. That's not a niche upgrade; it's the difference between answering one question and running the whole routine together.</p>
-    `.trim(),
-  },
-  {
-    slug: "best-pet-care-apps-2026",
-    title: "The 5 Best Pet Care Apps in 2026 (Tested & Compared)",
-    seoTitle: "Best Pet Care Apps for Shared Households in 2026",
-    description:
-      "We tested the most popular pet care apps to find the best options for tracking feeding, walks, medication, and shared household coordination.",
-    date: "2026-05-20",
-    modifiedDate: "2026-05-20",
-    readTime: "8 min read",
-    category: "App Reviews",
-    keywords: [
-      "best pet care app",
-      "shared pet care app",
-      "pet care tracker app",
-      "dog feeding tracker app",
-      "pet medication tracker app",
-      "pet care app for families",
-      "pet care app for roommates",
-    ],
-    searchIntent: "Compare pet care apps for household task tracking",
-    image: "/blog/best-pet-care-apps-2026.jpg",
-    imageAlt: "Person using a phone camera to capture a dog, representing pet care apps",
-    faqs: [
-      {
-        question: "What is the best pet care app for multiple people?",
-        answer:
-          "Pawlo is built for multi-person households because every feeding, walk, medication, and care task updates in real time for partners, roommates, families, and pet sitters.",
-      },
-      {
-        question: "What should I look for in a pet care tracking app?",
-        answer:
-          "Look for real-time sync, task attribution, medication reminders, multi-pet support, shared household access, and a clear history of who completed each pet care task.",
-      },
-      {
-        question: "Can one pet care app work for dogs and cats?",
-        answer:
-          "Yes. Pawlo supports any pet, including dogs and cats, so mixed-pet households can track feeding, walks, litter, medication, and recurring care tasks in one shared place.",
-      },
-    ],
-    relatedSlugs: [
-      "did-someone-feed-the-dog-app",
-      "pet-medication-tracker-never-miss-dose",
-      "best-shared-pet-care-apps-couples-2026",
-    ],
-    content: `
-<p>There are dozens of pet care apps on the App Store in 2026, but most of them solve the wrong problem. They're great for storing digital copies of vet records, but terrible at answering the daily question: <em>"Did someone feed the dog?"</em></p>
 
-<p>We tested the top apps available today. Here is how they stack up, starting with the clear winner for shared households.</p>
-
-<h2>1. Pawlo — Best for Shared Households</h2>
-
-<p>If you share pet care duties with a partner, roommate, or family member, Pawlo is the clear winner. Unlike other apps that focus on single-user record keeping, Pawlo is built entirely around real-time household coordination.</p>
-
-<p><strong>The good:</strong></p>
-<ul>
-<li><strong>Real-time sync:</strong> When you tap "Morning Walk" done, everyone in your household sees it instantly. No more double-feeding or forgotten medications.</li>
-<li><strong>Conflict Detection:</strong> Actively prevents two people from accidentally completing the same task at the same time.</li>
-<li><strong>Household Streaks:</strong> A surprisingly motivating way to build consistent habits together.</li>
-<li><strong>All Pets Supported:</strong> Dogs, cats, rabbits — it works for any pet.</li>
-</ul>
-
-<p><strong>Pricing:</strong> 7-day free trial, then $3.99/mo, $24.99/yr, or $199.99 for lifetime access (limited launch offer).</p>
-<p><strong>The verdict:</strong> The most polished, effective app for multi-person households. The shared visibility completely eliminates the friction of coordinating daily care.</p>
-
-<h2>2. DogLog — Best for Dog-Focused Families</h2>
-
-<p>DogLog is Pawlo's closest competitor. It also focuses on shared "Pack" management and activity logging, but with a few key differences.</p>
-
-<p><strong>The good:</strong> Good for puppy owners and dogs with medical needs. Includes a photo social feed and AI pet care Q&A.</p>
-<p><strong>The bad:</strong> Dogs-only focus makes it useless for cat owners. The interface is somewhat dated, and multi-pet switching can be cumbersome. Some users report occasional sync bugs.</p>
-
-<p><strong>Pricing:</strong> Free with ads, Premium ~$3.99-7.49/mo.</p>
-<p><strong>The verdict:</strong> A solid option if you only have dogs and don't mind a slightly clunkier interface.</p>
-
-<h2>3. 11pets — Most Comprehensive Feature Set</h2>
-
-<p>11pets is the "kitchen sink" of pet apps. It tries to do everything, with over 50 features including deep medical records and document storage.</p>
-
-<p><strong>The good:</strong> Excellent for managing chronic health conditions and archiving x-rays or lab results.</p>
-<p><strong>The bad:</strong> The interface is confusing and non-intuitive — there are simply too many screens for simple tasks. Recent updates have introduced bugs, and some features were moved behind a paywall without notice.</p>
-
-<p><strong>Pricing:</strong> Freemium, Premium ~$4.99/mo.</p>
-<p><strong>The verdict:</strong> Choose this only if your primary need is complex medical record storage.</p>
-
-<h2>4. Dog Daily — Best Offline Experience</h2>
-
-<p>Dog Daily is a clean, modern tracker with a unique advantage: it works completely offline and syncs when you reconnect.</p>
-
-<p><strong>The good:</strong> Clean interface, predictive potty scheduling, and habit streaks. Great for areas with spotty internet.</p>
-<p><strong>The bad:</strong> Dogs only. It has a very small user base, which makes long-term developer support uncertain. Privacy practices have not been independently verified.</p>
-
-<p><strong>Pricing:</strong> $7.99/mo or $29.99/yr.</p>
-<p><strong>The verdict:</strong> A nice indie app, but the small user base makes it a risky long-term choice for your data.</p>
-
-<h2>5. Pet Diary — Best for Solo Record-Keeping</h2>
-
-<p>Pet Diary is a digital notebook for your pet's life, focusing on health records, expense tracking, and journaling moments.</p>
-
-<p><strong>The good:</strong> Great for single owners who want to keep a comprehensive digital diary and track expenses.</p>
-<p><strong>The bad:</strong> No shared household features. No real-time sync. It's not a coordination tool at all.</p>
-
-<p><strong>Pricing:</strong> Freemium, Premium ~$4.99-9.99/mo.</p>
-<p><strong>The verdict:</strong> Use this if you live alone and just want a digital scrapbook for your pet.</p>
-
-<h2>Conclusion</h2>
-
-<p>If you're managing a pet on your own and want a digital scrapbook, Pet Diary works well. If you have a dog with complex medical needs, 11pets has the deepest features.</p>
-
-<p>But if you share pet care with <em>anyone</em> else — a partner, a roommate, or kids — <strong>Pawlo is in a class of its own.</strong> The real-time sync and focus on accountability makes it the only app that actually solves the daily "did someone feed the dog?" problem.</p>
+<p>Side-by-side pages, kept to what each listing says: <a href="/compare/did-i-feed-the-dog">Pawlo vs Did I Feed the Dog?</a> · <a href="/compare/who-fed-the-dog">Pawlo vs Who Fed the Dog?</a> · <a href="/compare/team-pet">Pawlo vs Team Pet</a> · <a href="/compare/doglog">Pawlo vs DogLog</a>. Or the full roundup: <a href="/blog/best-shared-pet-care-apps-couples-2026">how to sync pet care with your partner, and the 5 best apps for it</a>.</p>
     `.trim(),
   },
   {
@@ -726,123 +803,164 @@ const posts: Post[] = [
 
 <p>The real value becomes obvious the moment you add a medication task. Monthly flea treatment, daily joint supplement, twice-weekly ear drops — Pawlo tracks all of it with the same one-tap completion system. No one doubles a dose. No one misses one. The history is always there to check.</p>
 
-<p>With Pawlo Premium, you can also add <strong>smart reminders</strong> — push notifications that fire if a task hasn't been completed by a certain time. If the evening feed hasn't been marked done by 7 PM, everyone in the household gets a nudge.</p>
+<p>Pawlo also has <strong>smart reminders</strong> — push notifications that fire if a task hasn't been completed by a certain time. If the evening feed hasn't been marked done by 7 PM, everyone in the household gets a nudge.</p>
 
 <h2>Try It Free</h2>
 
-<p>Pawlo offers a 7-day free trial with full access to every feature — unlimited pets, unlimited household members, widgets, smart reminders, and more. After the trial, plans start at $3.99/month, $24.99/year, or $199.99 for lifetime access.</p>
+<p>Pawlo is free, with full access to every feature — unlimited pets, unlimited household members, widgets, smart reminders, and more. No trial and no subscription.</p>
 
 <p>If you've ever sent a text that just says "did you feed him?" — Pawlo is the app you've been waiting for.</p>
     `.trim(),
   },
   {
     slug: "best-shared-pet-care-apps-couples-2026",
-    title: "The Best Shared Pet Care Apps for Couples in 2026",
-    seoTitle: "Best Shared Pet Care Apps for Couples in 2026",
+    title: "How to Sync Pet Care With Your Partner (+ the 5 Best Apps for It)",
+    seoTitle: "How to Sync Pet Care With Your Partner (+ the 5 Best Apps in 2026)",
     description:
-      "If you and your partner share a pet, a generic to-do app isn't going to cut it. Here are the best options in 2026 — and what to actually look for before you commit.",
+      "Stop double-feeding the dog. A 3-step method for sharing pet care with a partner, plus an honest comparison of the best shared pet care apps in 2026 — including one that's completely free.",
     date: "2026-05-03",
-    modifiedDate: "2026-05-20",
-    readTime: "6 min read",
+    modifiedDate: "2026-09-02",
+    readTime: "10 min read",
     category: "App Reviews",
     keywords: [
-      "pet care app for couples",
+      "sync pet care with partner",
       "shared pet care app",
+      "pet care app for couples",
+      "apps for couples to take care of a pet",
       "shared dog care app",
       "couples pet care tracker",
-      "pet task app for partners",
-      "dog feeding app for couples",
+      "best shared pet care apps",
       "pet care schedule app",
     ],
-    searchIntent: "Compare shared pet care apps for partners",
+    searchIntent: "Sync pet care with a partner and compare shared pet care apps",
     image: "/blog/best-shared-pet-care-apps-couples-2026.jpg",
     imageAlt: "Couple sitting in a living room with their dog",
     faqs: [
       {
+        question: "How do couples sync pet care?",
+        answer:
+          "Write the routine down once with a time for each task, make every completed task visible to both of you with a name on it, and review the week rather than arguing about the moment. A shared pet care app does the middle step automatically; a fridge chart works if you're disciplined about initials.",
+      },
+      {
         question: "What is the best pet care app for couples?",
         answer:
-          "For couples who share daily pet care, Pawlo is designed around real-time shared tasks, completion history, and household reminders rather than single-user record keeping.",
+          "For couples who share daily feeding, walks and meds, Pawlo is built around a shared checklist with a name and time on every task, double-dose protection, streaks and widgets — and it's free. Team Pet, Who Fed the Dog? and Did I Feed the Dog? are lighter alternatives; DogLog is strongest for dog-only households that want training and health tracking.",
       },
       {
-        question: "Do couples need a dedicated pet care app?",
+        question: "Do we both need to pay for a shared pet care app?",
         answer:
-          "A dedicated pet care app helps when both partners feed, walk, medicate, or check on the same pet. It prevents missed tasks, double-feeding, and unclear responsibility.",
+          "With Pawlo, nobody pays — it's free with no trial, no subscription and no locked features. Some other apps offer a one-time unlock or a premium tier; check each App Store listing.",
       },
       {
-        question: "Can Pawlo include dog walkers or family members too?",
+        question: "Can a dog walker or family member join too?",
         answer:
-          "Yes. Pawlo households can include partners, roommates, family members, and outside helpers so everyone works from the same shared care status.",
+          "Yes. Pawlo households can include partners, family, roommates and pet sitters — anyone you invite with a link sees the same live list.",
       },
     ],
     relatedSlugs: [
+      "pawlo-vs-did-i-feed-the-dog-vs-who-fed-the-dog",
+      "split-pet-care-fairly-partner-roommate",
       "new-pet-tips-couples-roommates",
-      "pet-care-invisible-labor-households",
-      "did-someone-feed-the-dog-app",
     ],
     content: `
-<p>Sharing a pet with your partner is wonderful. Sharing the mental load of pet care is significantly less wonderful — especially when neither of you can remember who last gave the cat her flea medication.</p>
+<p>“Did you feed her?” is the most-sent text in any household with a pet and two people. Not because anyone is careless — because feeding a dog takes thirty seconds and leaves no trace. Sharing a pet with your partner is wonderful; sharing the <em>memory</em> of what's been done is the part nobody warns you about.</p>
 
-<p>Generic to-do apps and shared calendars technically work, but they're not built for the rhythm of daily pet care. They don't tell you who marked a task done, they don't build in streak accountability, and they don't sync fast enough to prevent the double-feeding problem every pet household eventually runs into.</p>
+<p>This guide is in two parts. First, a three-step method for syncing pet care with your partner that works whether you use an app, a fridge chart, or a shared note. Then an honest look at the five best shared pet care apps in 2026 — with the facts taken from each app's own App Store listing, so you can check them yourself.</p>
 
-<p>In 2026, there are a handful of dedicated options worth considering. Here's what to look for and how each one stacks up.</p>
+<h2 id="how-to-sync">How to sync pet care with your partner: the 3-step method</h2>
 
-<h2>What to Look for in a Shared Pet Care App</h2>
+<h3>1. Write the routine down once — every task, with a time</h3>
 
-<p>Before you download anything, know what actually matters:</p>
+<p>Most couples never do this. The routine lives in one person's head, which is why that person feels like they do everything. Sit down together for ten minutes and list every recurring task: breakfast, dinner, morning walk, evening walk, litter, the monthly flea treatment, the twice-daily pill. Give each one a time window. This list is the contract; everything else is bookkeeping.</p>
+
+<h3>2. Make “done” visible to both of you — with a name on it</h3>
+
+<p>The double breakfast happens because “done” is invisible. Whatever system you pick, it needs two properties: your partner can see that a task was completed without asking you, and they can see <em>who</em> did it. A group chat has neither — “fed Max!” scrolls away by noon. A fridge chart has both if everyone initials it. A shared pet care app does it automatically the moment someone taps the task.</p>
+
+<h3>3. Review the week, not the moment</h3>
+
+<p>“I always do everything” is unwinnable in the moment because it's feeling versus feeling. With a record, it becomes a five-minute Sunday conversation: here's who did what this week; let's rebalance. Couples who do this stop having the argument — not because one of them was right, but because the data ends it.</p>
+
+<p>If you want the paper version of step two, we made a <a href="/tools/who-fed-the-dog-chart">printable “who fed the dog?” fridge chart</a>. If you'd rather your phones did the work, keep reading.</p>
+
+<h2>What to look for in a shared pet care app</h2>
 
 <ul>
-<li><strong>Real-time sync:</strong> Changes should appear instantly for both partners — not after a refresh or a manual pull.</li>
-<li><strong>Task attribution:</strong> You need to see <em>who</em> completed a task, not just that it was completed.</li>
-<li><strong>No member limit:</strong> Life changes. Dog walkers, family members, and house-sitters may need to join.</li>
-<li><strong>Multi-pet support:</strong> Even if you only have one pet now, plan for the future.</li>
-<li><strong>Generous free trial:</strong> You shouldn't have to pay before you know the app fits your routine. Look for a 7-day trial.</li>
+<li><strong>Real-time sync:</strong> a check-off should appear on your partner's phone instantly — not after a refresh.</li>
+<li><strong>Attribution:</strong> you need to see <em>who</em> completed a task and when, not just that it's done.</li>
+<li><strong>Medication safety:</strong> a warning before a second dose is the feature you'll be gladdest you had.</li>
+<li><strong>No member cap:</strong> a dog walker, a parent, or a sitter should be able to join for a week without a fuss.</li>
+<li><strong>Multi-pet support:</strong> even if you have one pet today.</li>
+<li><strong>Honest pricing:</strong> free, or at least every feature usable before you're asked to pay.</li>
+<li><strong>Runs on both your phones:</strong> check the minimum iOS version — one app on this list needs a very recent iPhone.</li>
 </ul>
 
-<h2>The Options in 2026</h2>
+<h2 id="best-apps">The 5 best shared pet care apps in 2026</h2>
 
-<h3>1. Pawlo — Best Overall for Couples and Households</h3>
+<div class="table-wrap">
+<table>
+<tr><th>App</th><th>Best for</th><th>Who did it &amp; when</th><th>Double-dose warning</th><th>Price</th><th>Min. iOS</th></tr>
+<tr><td>Pawlo</td><td>Couples, families, roommates sharing the whole routine</td><td>Every task</td><td>Yes</td><td>Free, nothing locked</td><td>17</td></tr>
+<tr><td>Team Pet</td><td>Families who want to assign tasks to people</td><td>Not listed</td><td>Not listed</td><td>Free to download</td><td>13</td></tr>
+<tr><td>Who Fed the Dog?</td><td>Lightweight tracking on older iPhones</td><td>Listed generally</td><td>Not listed</td><td>Free to download</td><td>15.1</td></tr>
+<tr><td>Did I Feed the Dog?</td><td>Feeding only, fewest taps</td><td>Not listed</td><td>Not listed</td><td>Free (1 dog); $0.99 one-time Pro</td><td>26.4</td></tr>
+<tr><td>DogLog</td><td>Dog-only homes wanting training &amp; health tracking</td><td>Not listed</td><td>Not listed</td><td>Free + premium tier</td><td>13</td></tr>
+</table>
+</div>
 
-<p>Pawlo was designed from the ground up for multi-person pet care. The core mechanic is exactly what couples need: a shared task list where every completion is visible in real time, tagged with the name of whoever did it. No more "I thought you fed her."</p>
+<h3>1. Pawlo — best overall for couples and households</h3>
 
-<p>Setup is genuinely fast — you can have a household running in under two minutes, invite your partner via a link, and be tracking tasks before your coffee finishes brewing. The 7-day free trial gives you full access to every feature, which is perfect for most couples starting out.</p>
+<p>Pawlo was built for exactly this problem: one live checklist for feeds, walks, and meds, synced in real time to everyone who looks after the pet. When your partner marks breakfast done, you see it instantly — with who did it and when (“Fed by Sarah, 6:28 AM”). Because meds are critical, it warns before anyone accidentally double-doses.</p>
 
-<p>What sets Pawlo apart is the <strong>streak system</strong>: your household earns consecutive-day streaks for completing all tasks. It sounds trivial until your partner refuses to let a 21-day streak die over a forgotten evening walk. That's real accountability with zero nagging.</p>
+<p>The <strong>household streak</strong> is the part couples don't expect to care about and then do: complete every task and the streak grows; your partner will not let a 21-day streak die over a forgotten evening walk. Home screen widgets show progress, next task, and streak without opening the app, and the care history lets you look back at any day, per pet and per person — which is what makes step three of the method a two-minute conversation.</p>
 
-<p>Premium ($3.99/month or $24.99/year) adds unlimited pets, home screen widgets, smart reminders, and full care history. The free trial is seven days — long enough to actually evaluate it.</p>
+<p><strong>Price:</strong> free — no trial, no subscription, no locked features; unlimited pets and unlimited household members.<br/>
+<strong>Platform:</strong> iPhone, iOS 17 or later. <a href="/android">Android waitlist</a>.<br/>
+<strong>Best for:</strong> any household sharing more than one kind of task. See it for <a href="/pet-care-app-for-couples">couples</a>, <a href="/pet-care-app-for-families">families</a>, or <a href="/pet-care-app-for-roommates">roommates</a>.</p>
 
-<p><strong>Best for:</strong> Couples, roommates, and families who want a purpose-built solution with real-time visibility.<br/>
-<strong>Free trial:</strong> 7 days, full access.<br/>
-<strong>Platform:</strong> iOS</p>
+<h3>2. Team Pet — best if you want to assign tasks to a person</h3>
 
-<h3>2. Petable</h3>
+<p>Team Pet calls itself “shared pet care made simple,” and of the alternatives it's the closest in intent. Its listing highlights sharing <em>and assigning</em> tasks — feeding, walks, grooming, medicine, vet visits — with reminders, plus health and activity tracking for dogs, cats and more. If your household runs on “this is your chore,” assignment is the feature you want. A name and time on completed tasks and a double-dose warning aren't listed.</p>
 
-<p>Petable is a solid pet management app focused primarily on vet appointments, vaccination records, and health tracking. It does have reminder features, but it's fundamentally a health-record tool, not a household coordination tool.</p>
+<p><strong>Price:</strong> free to download. <strong>Platform:</strong> iOS 13+. <a href="/compare/team-pet">Full Pawlo vs Team Pet comparison</a>.</p>
 
-<p>For couples whose main need is keeping track of vet visits and medical history, Petable is worth a look. For the day-to-day feeding, walking, and task coordination problem, it's not designed for that use case.</p>
+<h3>3. Who Fed the Dog? — best lightweight tracker for older iPhones</h3>
 
-<p><strong>Best for:</strong> Tracking vet visits and health records.<br/>
-<strong>Free plan:</strong> Yes, limited.<br/>
-<strong>Platform:</strong> iOS and Android</p>
+<p>Broader than its name: the listing says it tracks feeding, medication, walks, water and daily pet care for families, pet sitters and dog walkers, so a pet is never double-fed or missed. It supports iPhones back to iOS 15.1, which matters if one of you is holding onto an older phone. Streaks, widgets and per-person history aren't listed.</p>
 
-<h3>3. Generic Task Apps (Notion, Todoist, Things)</h3>
+<p><strong>Price:</strong> free to download. <strong>Platform:</strong> iOS 15.1+. <a href="/compare/who-fed-the-dog">Full Pawlo vs Who Fed the Dog? comparison</a>.</p>
 
-<p>General-purpose task managers are flexible, but that flexibility comes at a cost. They require significant setup to approximate what a dedicated pet care app does out of the box. And they lack critical features: task attribution ("who marked this done?"), streak tracking, and pet-specific context.</p>
+<h3>4. Did I Feed the Dog? — best single-purpose feeding board</h3>
 
-<p>If you're already a power user of one of these tools, you can make it work. But it's the duct-tape solution when there's a dedicated tool available.</p>
+<p>A genuinely clever piece of minimalism: open the app, see who needs a meal, log it with one tap, even half-awake. It's free for one dog with a one-time $0.99 Pro unlock for unlimited dogs — no subscription. The trade-off is scope (feeding only) and a surprisingly high floor: the listing requires iOS 26.4 or later.</p>
 
-<p><strong>Best for:</strong> Power users who want everything in one system and don't mind the setup.<br/>
-<strong>Free plan:</strong> Varies.<br/>
-<strong>Platform:</strong> All platforms</p>
+<p><strong>Price:</strong> free (1 dog); $0.99 one-time Pro. <strong>Platform:</strong> iOS 26.4+. <a href="/compare/did-i-feed-the-dog">Full Pawlo vs Did I Feed the Dog? comparison</a>.</p>
 
-<h3>4. The Group Chat</h3>
+<h3>5. DogLog — best for dog-only homes that want training and health tracking</h3>
 
-<p>Not an app. Not a recommendation. Listed here because it's what most couples default to, and it's genuinely the worst option for this use case. No completion history, no accountability, no visibility into what was done versus what was just discussed. The dog gets two breakfasts. You've been there.</p>
+<p>The most established app here: its listing cites 100,000+ owners, and it holds a 4.8-star rating from more than 1,300 reviews. DogLog tracks health and coordinates daily tasks for single owners and families, with puppy training and potty-schedule tracking called out specifically. It's dog-focused by name and design, and offers a premium tier in-app.</p>
 
-<h2>The Verdict</h2>
+<p><strong>Price:</strong> free to download; premium tier in-app. <strong>Platform:</strong> iOS 13+. <a href="/compare/doglog">Full Pawlo vs DogLog comparison</a>.</p>
 
-<p>If your primary goal is coordinating daily pet care tasks between two or more people, <strong>Pawlo is the clear choice in 2026</strong>. It's the only app on this list actually designed for household-level coordination — not reminders for one person, not health records, not a repurposed task manager.</p>
+<h2 id="couples">If you're a couple</h2>
 
-<p>The 7-day trial gives you full access, setup takes minutes, and the real-time sync is fast enough to prevent the scenarios that cause 90% of pet-household arguments.</p>
+<p>Two people, one pet, two work schedules. The failure mode is the double breakfast and the “I do everything” fight. You want attribution more than assignment — nobody needs a chore chart for two — and you want it to keep working when one of you is travelling. Pawlo fits this best; Who Fed the Dog? is the lighter option. More on the <a href="/pet-care-app-for-couples">pet care app for couples</a> page.</p>
+
+<h2 id="families">If you're a family</h2>
+
+<p>Kids promised to feed the dog; parents want to verify without nagging. Assignment matters more here (Team Pet's strength), but so does a record parents can trust — a name-stamped check-off is what turns “did you do it?” into something kids want to mark done themselves. Pawlo's family setup is on the <a href="/pet-care-app-for-families">family pet care app</a> page.</p>
+
+<h2 id="roommates">If you're roommates</h2>
+
+<p>Three people, three schedules, zero shared memory, and a freeloader problem nobody can prove. The receipt on every task is the whole point; so is a history you can check when “I always walk her” needs a fact-check. See the <a href="/pet-care-app-for-roommates">pet care app for roommates</a> page.</p>
+
+<h2>What we left out, and why</h2>
+
+<p><strong>Health-record apps</strong> (11pets, Petable, Pet Diary and similar) are excellent at storing vaccination records, vet visits and expenses, and poor at the daily “was he fed?” question — they're for one person's records, not two people's coordination. <strong>Generic task apps</strong> (Reminders, Todoist, Notion) can be bent into shape but don't know who did what or that a second dose is dangerous. <strong>The group chat</strong> is what most couples default to, and it's the worst option on the list: no history, no attribution, and the dog gets two breakfasts. You've been there.</p>
+
+<h2>The verdict</h2>
+
+<p>Do the three steps first — they work with any system. Then, if you want the system to do step two for you: <strong>Pawlo</strong> for households sharing the whole routine (free, with a name on every task and a warning before a second dose), <strong>Team Pet</strong> if you'd rather assign chores, <strong>Who Fed the Dog?</strong> or <strong>Did I Feed the Dog?</strong> if you want something minimal, and <strong>DogLog</strong> if your household is dog-only and wants training and health tracking too.</p>
     `.trim(),
   },
   {
@@ -933,12 +1051,12 @@ const posts: Post[] = [
 <ul>
 <li><strong>Add every recurring task, not just feeding.</strong> Walks, litter scooping, medication, water changes — if it needs tracking, add it. The value of the app is in having a complete picture, not a partial one.</li>
 <li><strong>Set task schedules.</strong> Morning feed, evening feed, weekly medication — Pawlo lets you set when tasks are expected so nothing falls through the cracks.</li>
-<li><strong>Enable smart reminders (Premium).</strong> If a task hasn't been marked done by a certain time, everyone in the household gets a nudge. No more "I assumed you'd do it."</li>
+<li><strong>Enable smart reminders.</strong> If a task hasn't been marked done by a certain time, everyone in the household gets a nudge. No more "I assumed you'd do it."</li>
 </ul>
 
-<h2>Try Pawlo Free for 7 Days</h2>
+<h2>Get Pawlo — It's Free</h2>
 
-<p>Pawlo offers a 7-day free trial with full access to every feature — unlimited pets, unlimited household members, home screen widgets, and smart reminders. After the trial, plans start at $3.99/month or $24.99/year.</p>
+<p>Pawlo is free, with full access to every feature — unlimited pets, unlimited household members, home screen widgets, and smart reminders. No trial, no subscription.</p>
 
 <p>Pet care coordination with a roommate doesn't have to be a source of friction. It just needs a system — and two minutes to set one up.</p>
     `.trim(),
@@ -984,13 +1102,15 @@ const posts: Post[] = [
     ],
     relatedSlugs: [
       "did-someone-feed-the-dog-app",
-      "best-pet-care-apps-2026",
+      "best-shared-pet-care-apps-couples-2026",
       "pet-medication-tracker-never-miss-dose",
     ],
     content: `
 <p>Dogs thrive on routine. A consistent feeding schedule improves digestion, supports a healthy weight, makes housetraining easier, and reduces anxiety-driven behaviors. Most dog owners know this. Implementing it in a multi-person household — where two, three, or four people share feeding responsibility — is where things tend to break down.</p>
 
 <p>The schedule exists in theory. In practice, it lives in everyone's head slightly differently, and dogs get fed at 6 AM on some days and 9 AM on others, depending on who's home.</p>
+
+<p>Two free tools make the rest of this article concrete: the <a href="/tools/dog-food-calculator">dog food portion calculator</a> works out how much goes in the bowl, and the printable <a href="/tools/who-fed-the-dog-chart">“who fed the dog?” chart</a> is the paper version of the shared record described below.</p>
 
 <h2>Why Inconsistency Happens in Multi-Person Households</h2>
 
@@ -1030,7 +1150,7 @@ const posts: Post[] = [
 
 <h3>Step 5: Add Reminders for Missed Windows</h3>
 
-<p>With Pawlo Premium, you can set smart reminders — push notifications that fire if a task hasn't been completed by a certain time. If the evening feed hasn't been logged by 7 PM, everyone in the household gets a nudge. It's the safety net for the days when everyone is busy and everyone assumed someone else handled it.</p>
+<p>With Pawlo, you can set smart reminders — push notifications that fire if a task hasn't been completed by a certain time. If the evening feed hasn't been logged by 7 PM, everyone in the household gets a nudge. It's the safety net for the days when everyone is busy and everyone assumed someone else handled it.</p>
 
 <h2>A Note on Meal Amounts</h2>
 
@@ -1084,7 +1204,7 @@ const posts: Post[] = [
     ],
     relatedSlugs: [
       "dog-feeding-schedule-whole-household",
-      "best-pet-care-apps-2026",
+      "missed-pet-medication-dose",
       "new-pet-tips-couples-roommates",
     ],
     content: `
@@ -1133,11 +1253,11 @@ const posts: Post[] = [
 
 <p>No one doubles the dose. No one misses it. The history is always there.</p>
 
-<p>With <strong>Pawlo Premium</strong>, you can enable smart reminders for medication tasks — if a monthly treatment hasn't been logged by a certain date, everyone in the household gets a push notification. It's the difference between "I think we're due" and "we got a reminder three days ago and marked it done."</p>
+<p>With <strong>Pawlo</strong>, you can enable smart reminders for medication tasks — if a monthly treatment hasn't been logged by a certain date, everyone in the household gets a push notification. It's the difference between "I think we're due" and "we got a reminder three days ago and marked it done."</p>
 
 <h2>For Households With Complex Medication Schedules</h2>
 
-<p>Multi-pet households — or pets with multiple medications — benefit especially from a structured tracker. Pawlo Premium supports unlimited pets, each with their own task lists and schedules. A dog on daily joint supplements, a cat on twice-weekly ear drops, and a rabbit on monthly antiparasitic treatment can all be tracked in the same household dashboard, shared across everyone who helps with care.</p>
+<p>Multi-pet households — or pets with multiple medications — benefit especially from a structured tracker. Pawlo supports unlimited pets, each with their own task lists and schedules. A dog on daily joint supplements, a cat on twice-weekly ear drops, and a rabbit on monthly antiparasitic treatment can all be tracked in the same household dashboard, shared across everyone who helps with care.</p>
 
 <h2>A Note on Medication Safety</h2>
 
@@ -1322,11 +1442,11 @@ const posts: Post[] = [
 
 <p>Walk tracking is usually where people start, but the same problem exists for feeding, medications, water, and litter. Once your household has a shared real-time task list, the question "did someone handle X?" essentially stops being asked. The answer is always a tap away.</p>
 
-<p>Pawlo also surfaces something most households don't track: who is actually doing the most. The built-in contribution tracker and weekly leaderboard make the invisible labor visible. That turns out to be useful for more than just competitive reasons — it prevents resentment from building up in one direction when the workload is genuinely unbalanced.</p>
+<p>Pawlo also surfaces something most households don't track: who is actually doing the most. The care history — every task, per person, with a weekly contribution summary — makes the invisible labor visible. That turns out to be useful for more than just competitive reasons — it prevents resentment from building up in one direction when the workload is genuinely unbalanced.</p>
 
 <h2>Try It Free</h2>
 
-<p>Pawlo offers a 7-day free trial with full access to every feature — unlimited pets, unlimited household members, widgets, smart reminders, and more. After the trial, plans start at $3.99/month, $24.99/year, or $199.99 for lifetime access.</p>
+<p>Pawlo is free, with full access to every feature — unlimited pets, unlimited household members, widgets, smart reminders, and more. No trial and no subscription.</p>
 
 <p>Setup takes under two minutes. If "who walked the dog?" is a question your household asks more than once a week, the math is pretty simple.</p>
     `.trim(),
@@ -1396,7 +1516,7 @@ const posts: Post[] = [
 
 <p>Shared task tracking doesn't solve the underlying imbalance by itself — but it makes the imbalance visible. When both people can see a weekly summary of who completed what tasks, the data replaces the argument.</p>
 
-<p><strong>Pawlo</strong> includes a contribution tracker that shows exactly who did what, how many tasks each person completed over a given period, and who's currently leading the household leaderboard. This sounds like a game mechanic. In practice, it functions more like a mirror.</p>
+<p><strong>Pawlo</strong> keeps a care history that shows exactly who did what, how many tasks each person completed over a given period, and how the week split between you. This sounds like scorekeeping. In practice, it functions more like a mirror.</p>
 
 <p>Households that start tracking often find one of two things: either the workload is more balanced than the higher-contributor thought (and the resentment dissolves), or the data confirms the imbalance and gives both people a shared, inarguable starting point for a real conversation.</p>
 
@@ -1412,29 +1532,28 @@ const posts: Post[] = [
 
 <h2>The Point Isn't Competition</h2>
 
-<p>The Pawlo leaderboard is designed to be lighthearted — most households use it for gentle trash-talk, not genuine conflict. But the underlying tracking it's built on is genuinely useful: it gives both people a shared, accurate picture of what's happening, so the conversation starts from facts instead of feelings.</p>
+<p>The weekly summary is meant to be lighthearted — most households use it for gentle trash-talk, not genuine conflict. But the tracking underneath it is genuinely useful: it gives both people a shared, accurate picture of what's happening, so the conversation starts from facts instead of feelings.</p>
 
 <p>Invisible labor is hard to address when it's invisible. The first step is making it visible.</p>
     `.trim(),
   },
   {
     slug: "first-week-puppy-schedule",
-    title: "The Realistic First-Week Puppy Schedule for Busy Households",
-    seoTitle: "First Week Puppy Schedule: Realistic Routine for Busy Households",
+    title: "Your Puppy's First Week Home: A Realistic Hour-by-Hour Schedule",
+    seoTitle: "First Week Puppy Schedule: Hour-by-Hour Routine for Busy Households",
     description:
       "Bringing home a new puppy is chaotic. Here's an honest, hour-by-hour puppy schedule for the first week that actually works when two people share the responsibility.",
     date: "2026-05-20",
-    modifiedDate: "2026-05-20",
+    modifiedDate: "2026-09-02",
     readTime: "9 min read",
     category: "Dog Care",
     keywords: [
-      "puppy schedule",
+      "first week puppy schedule",
       "first week puppy routine",
-      "new puppy checklist",
-      "puppy routine for couples",
-      "new puppy schedule",
       "puppy first week home",
-      "puppy care schedule",
+      "8 week old puppy first week schedule",
+      "puppy routine for couples",
+      "new puppy checklist",
     ],
     searchIntent: "Build a realistic daily schedule for a new puppy",
     image: "/blog/first-week-puppy-schedule.webp",
@@ -1462,14 +1581,16 @@ const posts: Post[] = [
       },
     ],
     relatedSlugs: [
+      "puppy-schedule-by-age",
       "new-pet-tips-couples-roommates",
       "dog-feeding-schedule-whole-household",
-      "pet-medication-tracker-never-miss-dose",
     ],
     content: `
 <p>You searched for a puppy schedule and found twelve versions that all assume you have nothing else going on in your life. One of them has a color-coded spreadsheet. Another suggests a 5 AM morning routine like that's going to happen.</p>
 
 <p>This is not that. This is what the first week actually looks like for a working household — two people, a real job, and a small furry creature who has no concept of your calendar.</p>
+
+<p><em>Past week one? The <a href="/blog/puppy-schedule-by-age">puppy schedule by age</a> covers 8 weeks to 6 months, and the free <a href="/tools/puppy-schedule-generator">puppy schedule generator</a> builds today's routine from your puppy's exact age and your wake-up time.</em></p>
 
 <h2>What Week One Is Actually About</h2>
 
@@ -1623,6 +1744,8 @@ const posts: Post[] = [
 <p>Most pet owners under-prepare. They leave a bag of food, a phone number, and an "she's pretty easy, just feed her twice a day." Then they spend the first two days of vacation answering texts about where the leash is and whether the dog is supposed to have that much food.</p>
 
 <p>Over-preparing takes thirty minutes and saves everyone a vacation's worth of anxiety. Here's what to include.</p>
+
+<p><em>In a hurry? Our free <a href="/tools/pet-sitter-sheet">pet sitter instructions sheet</a> has all of this as fill-in fields you can print — the placeholders show what a good answer looks like, so you can see what you've forgotten.</em></p>
 
 <h2>Part 1: Feeding</h2>
 
@@ -2000,7 +2123,7 @@ const posts: Post[] = [
 
 <p>This is exactly what <strong>Pawlo</strong> solves. When one person completes a walk, they tap it in the app. Everyone in the household sees it immediately: "Evening Walk — completed by Jamie at 6:47 PM." The "did someone walk him?" question stops being asked because the answer is always visible. That visibility alone closes most of the gap between what households intend to do and what actually happens.</p>
 
-<p>Pawlo's leaderboard also surfaces something useful: who's actually doing most of the walking over time. It tends to be less surprising than you'd hope, but it gives both people the same data — which makes it a conversation about logistics rather than a fight about effort.</p>
+<p>Pawlo's care history also surfaces something useful: who's actually doing most of the walking over time. It tends to be less surprising than you'd hope, but it gives both people the same data — which makes it a conversation about logistics rather than a fight about effort.</p>
 
 <h2>Signs Your Dog Isn't Getting Enough Walking</h2>
 
@@ -2316,7 +2439,7 @@ const posts: Post[] = [
 
 <p><strong>Pawlo</strong> handles this through its shared task system. Set up each medication as a recurring task — daily, weekly, or monthly. When any household member gives the medication, they tap the task in the app. The dose is logged with their name and a timestamp, immediately visible to every other member of the household. Double-dosing becomes impossible because the completion is always visible. Missed doses get caught because an incomplete task at the end of the day is visible to both people, not just the one who forgot.</p>
 
-<p>For monthly medications specifically, Pawlo's smart reminders (Premium) send a push notification to everyone in the household if a task hasn't been completed by a specified time. That covers the scenario where the person who usually handles it is traveling and their partner doesn't realize the monthly dose is due.</p>
+<p>For monthly medications specifically, Pawlo's smart reminders send a push notification to everyone in the household if a task hasn't been completed by a specified time. That covers the scenario where the person who usually handles it is traveling and their partner doesn't realize the monthly dose is due.</p>
 
 <p>The longer you have a pet on medication, the more important the tracking system becomes. A once-a-year flea treatment is easy to remember. A daily fluoxetine dose, a monthly heartworm pill, and a twice-weekly ear medication for a pet with chronic ear disease — that's a medication schedule that genuinely requires a system.</p>
 
@@ -2484,7 +2607,10 @@ export function getPostBySlug(slug: string): Post | undefined {
 }
 
 export function formatDate(dateStr: string): string {
-  return new Date(dateStr).toLocaleDateString("en-US", {
+  // Construct as a local date: `new Date("YYYY-MM-DD")` parses as UTC midnight
+  // and renders the previous day in US timezones.
+  const [year, month, day] = dateStr.split("-").map(Number);
+  return new Date(year, month - 1, day).toLocaleDateString("en-US", {
     year: "numeric",
     month: "long",
     day: "numeric",

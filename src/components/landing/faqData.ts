@@ -17,6 +17,6 @@ export const faqs = [
   {
     question: "How much does Pawlo cost?",
     answer:
-      "Pawlo offers three plans: Monthly ($3.99/month), Yearly ($24.99/year — save 48%), and Lifetime ($199.99 one-time — launch offer). All plans include full access to every feature and start with a 7-day free trial.",
+      "Nothing. Pawlo is completely free — no trial, no subscription, no locked features. Unlimited pets, unlimited household members, widgets, streaks, smart reminders, and full care history are included for everyone.",
   },
 ];

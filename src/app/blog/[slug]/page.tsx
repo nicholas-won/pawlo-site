@@ -6,6 +6,12 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import type { Post } from "@/lib/blog";
 import { getAllPosts, getPostBySlug, formatDate } from "@/lib/blog";
+import {
+  audienceCallouts,
+  getAudienceForPost,
+  splitAtFirstH2,
+} from "@/lib/postAudience";
+import { APP_STORE_URL, AUTHOR } from "@/lib/site";
 import styles from "./post.module.css";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -40,7 +46,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: post.seoTitle,
     description: post.description,
     keywords: post.keywords,
-    authors: [{ name: "Pawlo Team", url: siteUrl }],
+    authors: [{ name: AUTHOR.name, url: AUTHOR.url }],
     creator: brandName,
     publisher: brandName,
     category: post.category,
@@ -53,7 +59,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "article",
       publishedTime: post.date,
       modifiedTime: post.modifiedDate,
-      authors: ["Pawlo Team"],
+      authors: [AUTHOR.url],
       tags: post.keywords,
       images: [{ url: imageUrl, alt: post.imageAlt }],
     },
@@ -76,6 +82,8 @@ export default async function PostPage({ params }: Props) {
     .filter((relatedPost): relatedPost is Post => Boolean(relatedPost));
   const canonicalUrl = `${siteUrl}/blog/${post.slug}`;
   const imageUrl = `${siteUrl}${post.image}`;
+  const callout = audienceCallouts[getAudienceForPost(post.slug)];
+  const [intro, rest] = splitAtFirstH2(post.content);
 
   const articleSchema = {
     "@context": "https://schema.org",
@@ -90,9 +98,15 @@ export default async function PostPage({ params }: Props) {
     description: post.description,
     datePublished: post.date,
     dateModified: post.modifiedDate,
-    author: { "@type": "Organization", name: brandName, url: siteUrl },
+    author: {
+      "@type": "Person",
+      name: AUTHOR.name,
+      jobTitle: "Founder",
+      url: AUTHOR.url,
+    },
     publisher: {
       "@type": "Organization",
+      "@id": `${siteUrl}/#organization`,
       name: brandName,
       url: siteUrl,
     },
@@ -177,7 +191,7 @@ export default async function PostPage({ params }: Props) {
               <h1 className={styles.title}>{post.title}</h1>
               <p className={styles.description}>{post.description}</p>
               <div className={styles.meta}>
-                <span>Pawlo Team</span>
+                <Link href="/about" className={styles.author}>{AUTHOR.name}</Link>
                 <span>·</span>
                 <time dateTime={post.date}>{formatDate(post.date)}</time>
                 <span>·</span>
@@ -195,8 +209,21 @@ export default async function PostPage({ params }: Props) {
           <div className={styles.body}>
             <div
               className={styles.prose}
-              dangerouslySetInnerHTML={{ __html: post.content }}
+              dangerouslySetInnerHTML={{ __html: intro }}
             />
+
+            <Link href={callout.href} className={styles.audienceCallout}>
+              <span>{callout.eyebrow}</span>
+              <strong>{callout.title}</strong>
+              <p>{callout.text} →</p>
+            </Link>
+
+            {rest && (
+              <div
+                className={styles.prose}
+                dangerouslySetInnerHTML={{ __html: rest }}
+              />
+            )}
 
             <section className={styles.guideLinks} aria-labelledby="related-guides-heading">
               <h2 id="related-guides-heading">Related pet care guides</h2>
@@ -232,10 +259,10 @@ export default async function PostPage({ params }: Props) {
                   Ready to stop wondering who fed the pet?
                 </p>
                 <p className={styles.ctaText}>
-                  Try Pawlo free for 7 days. Get your whole household in sync today.
+                  Pawlo is free — no subscription, nothing locked. Get your whole household in sync today.
                 </p>
                 <a
-                  href="https://apps.apple.com/us/app/pawlo-pet-care-tracker/id6762538892"
+                  href={APP_STORE_URL}
                   className={styles.ctaBtn}
                   target="_blank"
                   rel="noopener noreferrer"

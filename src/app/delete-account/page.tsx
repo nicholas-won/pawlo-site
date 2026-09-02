@@ -39,7 +39,7 @@ export default function DeleteAccountPage() {
             <h2>Before You Delete</h2>
             <ul>
               <li>
-                <strong>Cancel your subscription first.</strong> Account deletion does not automatically cancel an active Premium subscription. Please cancel through{" "}
+                <strong>Check for a legacy subscription.</strong> Pawlo is free today, but if you subscribed to an earlier paid version, deleting your account does not cancel that subscription. Cancel it through{" "}
                 <strong>Settings → Apple ID → Subscriptions</strong> before submitting your deletion request to avoid future charges.
               </li>
               <li>

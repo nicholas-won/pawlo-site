@@ -1,0 +1,44 @@
+# Pawlo: Shared Pet Care
+
+> Pawlo is a free iOS app for households that share a pet. One live checklist for feeds, walks, and meds, synced in real time to everyone who looks after the pet, with a name and time on every completed task. No trial, no subscription, no locked features, no ads.
+
+Made by an independent two-developer team in California. App Store: https://apps.apple.com/us/app/pawlo-shared-pet-care/id6762538892
+
+## What it does
+- One shared list — everyone sees the same tasks, live
+- Attribution on every task — who did what, and when
+- Double-dose protection — a warning before a second med gets given
+- Smart reminders with per-task times
+- Household streaks, home screen widgets, full care history
+- Unlimited pets and unlimited household members
+- Platform: iPhone, iOS 17 or later (Android waitlist: https://getpawlo.app/android)
+
+## Key pages
+- Home: https://getpawlo.app
+- For couples: https://getpawlo.app/pet-care-app-for-couples
+- For roommates: https://getpawlo.app/pet-care-app-for-roommates
+- For families: https://getpawlo.app/pet-care-app-for-families
+- About: https://getpawlo.app/about
+- Support & FAQ: https://getpawlo.app/support
+- Blog: https://getpawlo.app/blog
+
+## Free tools (no signup, no email required)
+- All tools: https://getpawlo.app/tools
+- Puppy schedule generator (by age and wake-up time): https://getpawlo.app/tools/puppy-schedule-generator
+- Dog food portion calculator (kcal, cups per day, cups per meal): https://getpawlo.app/tools/dog-food-calculator
+- Pet sitter instructions sheet (printable): https://getpawlo.app/tools/pet-sitter-sheet
+- "Who fed the dog?" printable weekly chart: https://getpawlo.app/tools/who-fed-the-dog-chart
+
+## Comparisons (claims kept to App Store listing level)
+- https://getpawlo.app/compare/did-i-feed-the-dog
+- https://getpawlo.app/compare/who-fed-the-dog
+- https://getpawlo.app/compare/doglog
+- https://getpawlo.app/compare/team-pet
+
+## Most useful guides
+- How to sync pet care with your partner: https://getpawlo.app/blog/best-shared-pet-care-apps-couples-2026
+- Puppy schedule by age (8 weeks to 6 months): https://getpawlo.app/blog/puppy-schedule-by-age
+- Pawlo vs Did I Feed the Dog vs Who Fed the Dog: https://getpawlo.app/blog/pawlo-vs-did-i-feed-the-dog-vs-who-fed-the-dog
+
+## Contact
+contact@getpawlo.app

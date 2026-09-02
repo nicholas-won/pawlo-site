@@ -53,7 +53,7 @@
 .nav {
   display: flex;
   align-items: center;
-  gap: var(--space-10);
+  gap: var(--space-8);
 }
 
 .nav a {
@@ -70,6 +70,13 @@
 }
 
 .creatorsLink {
+  color: var(--primary) !important;
+  font-weight: 600 !important;
+}
+
+/* Free tools — the give-away-value link, worth a little more weight
+   than the rest of the nav. */
+.toolsLink {
   color: var(--primary) !important;
   font-weight: 600 !important;
 }

@@ -11,9 +11,7 @@ import PricingSection from "@/components/landing/PricingSection";
 import FinalCTASection from "@/components/landing/FinalCTASection";
 import type { AudienceConfig } from "./audienceData";
 import styles from "./AudiencePage.module.css";
-
-const APP_STORE_URL =
-  "https://apps.apple.com/us/app/pawlo-pet-care-tracker/id6762538892";
+import { APP_STORE_URL } from "@/lib/site";
 
 /**
  * Shared template for the audience SEO landing pages
@@ -54,7 +52,7 @@ export default function AudiencePage({ config }: { config: AudienceConfig }) {
                     />
                   </a>
                   <p className={styles.ctaNote}>
-                    Try free for 7 days. No commitment. Cancel anytime.
+                    Free. No subscription, no locked features.
                   </p>
                 </div>
               </AnimatedSection>

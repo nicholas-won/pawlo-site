@@ -1,0 +1,590 @@
+.main {
+  min-height: 100vh;
+  background: var(--surface);
+}
+
+.hero {
+  background: var(--surface-container-low);
+  padding: 7rem 2rem 3.5rem;
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+.heroInner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.heading {
+  font-size: clamp(1.9rem, 4.5vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  margin: var(--space-4) 0 var(--space-4);
+  text-wrap: balance;
+}
+
+.highlight {
+  background: linear-gradient(135deg, var(--primary), var(--primary-container));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sub {
+  font-size: var(--font-size-lg);
+  line-height: 1.65;
+  color: var(--on-surface-variant);
+  max-width: 62ch;
+}
+
+.body {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: var(--space-12) var(--space-8) var(--space-16);
+}
+
+.body h2 {
+  font-size: var(--font-size-2xl);
+  margin: var(--space-12) 0 var(--space-4);
+}
+
+.body p {
+  line-height: 1.7;
+  margin-bottom: var(--space-4);
+}
+
+/* Tools index */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-6);
+}
+
+.toolCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  background: var(--surface-container-lowest);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--border-radius-lg);
+  padding: var(--space-6);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.toolCard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-soft);
+}
+
+.toolIcon {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.toolCard strong {
+  font-size: var(--font-size-lg);
+  color: var(--on-surface);
+}
+
+.toolCard span {
+  color: var(--on-surface-variant);
+  line-height: 1.55;
+  font-size: var(--font-size-sm);
+}
+
+/* Shared form + output styling for the tools */
+.panel {
+  background: var(--surface-container-lowest);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--border-radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-soft);
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--space-4);
+}
+
+.field {
+  display: grid;
+  gap: var(--space-2);
+  /* Grid items default to min-width:auto, so a long <option> (e.g. "Adult,
+     neutered, typical activity") pushes the select past its column and over
+     the next field. Let the track win instead. */
+  min-width: 0;
+  /* Fields stretch to the tallest in the row; pack rows at the top so an
+     input without a hint below it still lines up with one that has one. */
+  align-content: start;
+}
+
+.field label {
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--on-surface);
+}
+
+.field input,
+.field select {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: 0.7rem 0.85rem;
+  border-radius: 10px;
+  border: 1px solid var(--outline-variant);
+  background: var(--surface-container-lowest);
+  font-family: var(--font-primary);
+  font-size: var(--font-size-base);
+  color: var(--on-surface);
+  outline: none;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-fixed);
+}
+
+.hint {
+  font-size: var(--font-size-xs);
+  color: var(--outline);
+}
+
+.unitRow {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.unitRow input {
+  flex: 1;
+  min-width: 0;
+}
+
+.unitRow select {
+  /* Stays compact next to the number input — overrides the width:100% that
+     keeps standalone selects inside their grid column. */
+  flex: 0 0 auto;
+  width: auto;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+.ghost {
+  background: transparent;
+  border: 1px solid var(--outline-variant);
+  color: var(--on-surface);
+  padding: var(--space-3) var(--space-6);
+  border-radius: var(--border-radius-full);
+  font-weight: 700;
+  font-size: var(--font-size-sm);
+  transition: background 150ms ease;
+}
+
+.ghost:hover {
+  background: var(--surface-container);
+}
+
+.results {
+  margin-top: var(--space-8);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.stat {
+  background: var(--primary-fixed);
+  border-radius: var(--border-radius);
+  padding: var(--space-4) var(--space-5);
+}
+
+.stat .k {
+  display: block;
+  font-size: var(--font-size-xs);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--on-primary-fixed-variant);
+}
+
+.stat .v {
+  display: block;
+  font-size: var(--font-size-3xl);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--on-primary-fixed);
+  font-variant-numeric: tabular-nums;
+}
+
+.stat .d {
+  display: block;
+  font-size: var(--font-size-sm);
+  color: var(--on-primary-fixed-variant);
+}
+
+.scheduleWrap {
+  overflow-x: auto;
+}
+
+.schedule {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  background: var(--surface-container-lowest);
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.schedule th {
+  text-align: left;
+  font-weight: 800;
+  padding: 0.75rem 1rem;
+  background: var(--surface-container-low);
+}
+
+.schedule td {
+  padding: 0.7rem 1rem;
+  border-top: 1px solid var(--surface-container);
+  vertical-align: top;
+  color: var(--on-surface-variant);
+}
+
+.schedule td:first-child {
+  font-weight: 700;
+  color: var(--on-surface);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  width: 92px;
+}
+
+.kind {
+  display: inline-block;
+  font-size: var(--font-size-xs);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  margin-right: 0.5rem;
+  background: var(--secondary-container);
+  color: var(--on-secondary-container);
+}
+
+.kind.meal {
+  background: var(--primary-fixed);
+  color: var(--on-primary-fixed);
+}
+
+.kind.potty {
+  background: var(--tertiary-fixed);
+  color: var(--on-tertiary-fixed);
+}
+
+.kind.nap {
+  background: var(--surface-container-high);
+  color: var(--on-surface-variant);
+}
+
+.note {
+  font-size: var(--font-size-sm);
+  color: var(--outline);
+  line-height: 1.6;
+  margin-top: var(--space-4);
+}
+
+/* --- pet sitter sheet --- */
+
+.sheetHead {
+  margin-bottom: var(--space-6);
+}
+
+.sheetTop {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-4);
+  padding-bottom: var(--space-6);
+  border-bottom: 1.5px solid var(--outline-variant);
+}
+
+.sheetSection {
+  padding: var(--space-5) 0;
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+.sheetLabel {
+  font-size: var(--font-size-xs);
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-bottom: var(--space-3);
+}
+
+.textarea {
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  border-radius: 10px;
+  border: 1px solid var(--outline-variant);
+  background: var(--surface-container-lowest);
+  font-family: var(--font-primary);
+  font-size: var(--font-size-base);
+  line-height: 1.6;
+  color: var(--on-surface);
+  outline: none;
+  resize: vertical;
+}
+
+.textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-fixed);
+}
+
+.textarea::placeholder {
+  color: var(--outline);
+}
+
+.printValue {
+  font-weight: 600;
+}
+
+.printBlock {
+  white-space: pre-wrap;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* --- tools vs app: hub section and per-tool bridge --- */
+
+.vsSection,
+.bridge {
+  margin-top: var(--space-16);
+  padding-top: var(--space-12);
+  border-top: 1px solid var(--outline-variant);
+}
+
+.vsSection h2,
+.bridgeHeading {
+  font-size: var(--font-size-3xl);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  margin: var(--space-3) 0 var(--space-5);
+  max-width: 20ch;
+  text-wrap: balance;
+}
+
+.bridgeLead {
+  font-size: var(--font-size-lg);
+  line-height: 1.65;
+  color: var(--on-surface-variant);
+  max-width: 60ch;
+  margin-bottom: var(--space-8);
+}
+
+.vsGrid,
+.bridgeGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+  margin: var(--space-8) 0;
+}
+
+.vsCol,
+.bridgeCol {
+  background: var(--surface-container-lowest);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--border-radius-lg);
+  padding: var(--space-6);
+}
+
+.vsColApp,
+.bridgeColApp {
+  background: var(--primary-fixed);
+  border-color: var(--primary-container);
+}
+
+.vsCol h3,
+.bridgeCol h3 {
+  font-size: var(--font-size-base);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  margin-bottom: var(--space-4);
+  color: var(--on-surface);
+}
+
+.vsColApp h3,
+.bridgeColApp h3 {
+  color: var(--on-primary-fixed);
+}
+
+.vsCol ul,
+.bridgeCol ul {
+  list-style: none;
+  display: grid;
+  gap: var(--space-3);
+}
+
+.vsCol li,
+.bridgeCol li {
+  position: relative;
+  padding-left: 1.5rem;
+  font-size: var(--font-size-sm);
+  line-height: 1.55;
+  color: var(--on-surface-variant);
+}
+
+.vsCol li::before {
+  content: "○";
+  position: absolute;
+  left: 0;
+  color: var(--outline);
+}
+
+.vsColApp li,
+.bridgeColApp li {
+  color: var(--on-primary-fixed-variant);
+}
+
+.vsColApp li::before,
+.bridgeColApp li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.bridgeCol li::before {
+  content: "○";
+  position: absolute;
+  left: 0;
+  color: var(--outline);
+}
+
+.vsActions,
+.bridgeActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4) var(--space-6);
+}
+
+.vsNote,
+.bridgeNote {
+  font-size: var(--font-size-sm);
+  color: var(--outline);
+}
+
+.bridgeNote {
+  margin-top: var(--space-4);
+  max-width: 56ch;
+  line-height: 1.6;
+}
+
+.ghostLink {
+  font-weight: 700;
+}
+
+/* Printable fridge chart */
+.chart {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  background: #fff;
+  color: #111;
+}
+
+.chart th,
+.chart td {
+  border: 1.5px solid #222;
+  padding: 0.6rem 0.5rem;
+  text-align: center;
+  height: 52px;
+}
+
+.chart th {
+  background: #f3ede0;
+  font-weight: 800;
+}
+
+.chart td:first-child,
+.chart th:first-child {
+  text-align: left;
+  font-weight: 700;
+  width: 22%;
+}
+
+.chartTitle {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.25rem;
+}
+
+.chartSub {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.chartFoot {
+  margin-top: 0.75rem;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.printOnly {
+  display: none;
+}
+
+@media print {
+  .noPrint {
+    display: none !important;
+  }
+
+  .printOnly {
+    display: block;
+  }
+
+  .main {
+    background: #fff;
+  }
+
+  .body {
+    padding: 0;
+    max-width: none;
+  }
+
+  .panel {
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 5.5rem 1.25rem 2.5rem;
+  }
+
+  .body {
+    padding: var(--space-10) var(--space-4) var(--space-12);
+  }
+
+  .vsGrid,
+  .bridgeGrid {
+    grid-template-columns: 1fr;
+  }
+}
