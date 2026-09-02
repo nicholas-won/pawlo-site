@@ -66,38 +66,60 @@ export default function FridgeChartPage() {
 
         <div className={styles.body}>
           <div className={styles.panel}>
-            <div className={styles.chartTitle}>Who fed the dog? — week of ____________</div>
+            <div className={styles.chartTitle}>Who fed the dog?</div>
             <div className={styles.chartSub}>
               Write your initials and the time. Blank means it hasn&apos;t happened. Two sets of initials means it happened twice — talk about it.
             </div>
-            <table className={styles.chart}>
-              <thead>
-                <tr>
-                  <th>Task</th>
-                  {DAYS.map((d) => (
-                    <th key={d}>{d}</th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {ROWS.map((row) => (
-                  <tr key={row}>
-                    <td>{row}</td>
+
+            <div className={styles.chartMeta}>
+              <span className={styles.metaItem}>
+                Week of <span className={styles.blank} />
+              </span>
+              <span className={styles.metaItem}>
+                Pet <span className={styles.blank} />
+              </span>
+            </div>
+
+            {/* Eight columns never fit a phone; scroll rather than clip. */}
+            <div className={styles.chartWrap}>
+              <table className={styles.chart}>
+                <thead>
+                  <tr>
+                    <th>Task</th>
                     {DAYS.map((d) => (
-                      <td key={`${row}-${d}`} aria-label={`${row}, ${d}`} />
+                      <th key={d}>{d}</th>
                     ))}
                   </tr>
-                ))}
-                <tr>
-                  <td>__________________</td>
-                  {DAYS.map((d) => (
-                    <td key={`custom-${d}`} />
+                </thead>
+                <tbody>
+                  {ROWS.map((row) => (
+                    <tr key={row}>
+                      <td>{row}</td>
+                      {DAYS.map((d) => (
+                        <td key={`${row}-${d}`} aria-label={`${row}, ${d}`} />
+                      ))}
+                    </tr>
                   ))}
-                </tr>
-              </tbody>
-            </table>
+                  <tr>
+                    <td>
+                      <span className={styles.blank} aria-label="Your own task" />
+                    </td>
+                    {DAYS.map((d) => (
+                      <td key={`custom-${d}`} />
+                    ))}
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className={`${styles.scrollHint} ${styles.noPrint}`}>
+              Swipe the chart sideways to see the whole week — it prints on one page.
+            </p>
+
             <div className={styles.chartFoot}>
-              Pet: ______________ &nbsp;·&nbsp; Meds &amp; dose: ______________________________ &nbsp;·&nbsp; Free at getpawlo.app/tools
+              <span className={styles.metaItem}>
+                Meds &amp; dose <span className={styles.blank} />
+              </span>
+              <span className={styles.footNote}>Free at getpawlo.app/tools</span>
             </div>
           </div>
 

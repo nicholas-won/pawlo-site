@@ -498,8 +498,17 @@
 }
 
 /* Printable fridge chart */
+
+/* Eight columns can't fit a phone at a legible size, so the chart keeps its
+   proportions and scrolls sideways on screen. Print drops both. */
+.chartWrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
 .chart {
   width: 100%;
+  min-width: 620px;
   border-collapse: collapse;
   font-size: 0.95rem;
   background: #fff;
@@ -523,7 +532,13 @@
 .chart th:first-child {
   text-align: left;
   font-weight: 700;
-  width: 22%;
+  width: 24%;
+}
+
+.scrollHint {
+  font-size: var(--font-size-xs);
+  color: var(--outline);
+  margin-top: 0.5rem;
 }
 
 .chartTitle {
@@ -539,10 +554,55 @@
   margin-bottom: 1rem;
 }
 
+/* Ruled write-in lines. A run of underscore characters sets a hard minimum
+   width on whatever contains it, which is what broke this chart on mobile. */
+.chartMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.metaItem {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  flex: 1 1 200px;
+  min-width: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #333;
+  white-space: nowrap;
+}
+
+.blank {
+  display: block;
+  flex: 1;
+  min-width: 60px;
+  height: 1.1em;
+  border-bottom: 1.5px solid #444;
+}
+
+/* Inside a table cell the blank fills the cell instead of a flex track. */
+.chart .blank {
+  min-width: 0;
+  width: 100%;
+}
+
 .chartFoot {
-  margin-top: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1.5rem;
+  margin-top: 1rem;
   font-size: 0.8rem;
   color: #666;
+}
+
+.footNote {
+  font-size: 0.75rem;
+  color: #888;
+  white-space: nowrap;
 }
 
 .printOnly {
@@ -572,11 +632,26 @@
     box-shadow: none;
     padding: 0;
   }
+
+  /* On paper the chart has a full page, so drop the screen-only scroll
+     container and let it fit the sheet exactly. */
+  .chartWrap {
+    overflow: visible;
+  }
+
+  .chart {
+    min-width: 0;
+  }
 }
 
 @media (max-width: 768px) {
   .hero {
     padding: 5.5rem 1.25rem 2.5rem;
+  }
+
+  /* Give the chart back the horizontal room the panel padding was taking. */
+  .panel {
+    padding: var(--space-4);
   }
 
   .body {
