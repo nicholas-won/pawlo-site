@@ -66,6 +66,7 @@ export default function Header() {
           <a
             href={APP_STORE_URL}
             className={styles.headerCta}
+            id="header-appstore-cta"
             onClick={() => setMenuOpen(false)}
             target="_blank"
             rel="noopener noreferrer"

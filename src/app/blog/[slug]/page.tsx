@@ -264,6 +264,7 @@ export default async function PostPage({ params }: Props) {
                 <a
                   href={APP_STORE_URL}
                   className={styles.ctaBtn}
+                  id="blog-post-cta"
                   target="_blank"
                   rel="noopener noreferrer"
                 >

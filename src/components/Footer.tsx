@@ -91,6 +91,7 @@ export default function Footer() {
             <li>
               <a
                 href={APP_STORE_URL}
+                id="footer-appstore-cta"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -182,6 +183,15 @@ export default function Footer() {
                 rel="noopener noreferrer"
               >
                 TikTok
+              </a>
+            </li>
+            <li>
+              <a
+                href={SOCIAL.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Facebook
               </a>
             </li>
             <li>

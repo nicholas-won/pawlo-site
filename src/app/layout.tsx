@@ -3,6 +3,7 @@ import { Plus_Jakarta_Sans } from "next/font/google";
 import Script from "next/script";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/next";
+import MetaPixel from "@/components/MetaPixel";
 import {
   APP_NAME,
   APP_STORE_URL,
@@ -97,7 +98,7 @@ const schemaOrg = [
       email: CONTACT_EMAIL,
       contactType: "customer support",
     },
-    sameAs: [APP_STORE_URL, SOCIAL.instagram, SOCIAL.tiktok],
+    sameAs: [APP_STORE_URL, SOCIAL.instagram, SOCIAL.tiktok, SOCIAL.facebook],
   },
   {
     "@context": "https://schema.org",
@@ -166,6 +167,7 @@ export default function RootLayout({
         {children}
         <SpeedInsights />
         <Analytics />
+        <MetaPixel />
         <Script
           src="https://aromatic-caribou-889.convex.site/api/a/am_g7RQKc_UFDyaufnU"
           strategy="beforeInteractive"

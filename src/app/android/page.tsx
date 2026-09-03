@@ -72,7 +72,7 @@ export default function AndroidPage() {
           <p className={styles.meanwhile}>
             Meanwhile, anyone in your household with an iPhone can use Pawlo
             today —{" "}
-            <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
+            <a href={APP_STORE_URL} id="android-ios-cta" target="_blank" rel="noopener noreferrer">
               get it free on the App Store
             </a>
             . Curious how it works? See how it fits{" "}

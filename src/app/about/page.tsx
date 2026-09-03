@@ -90,7 +90,7 @@ export default function AboutPage() {
             <h2>What Pawlo does</h2>
             <p>
               The same list you&apos;ll find on the{" "}
-              <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
+              <a href={APP_STORE_URL} id="about-inline-cta" target="_blank" rel="noopener noreferrer">
                 App Store listing
               </a>
               , because the app and this site should always say the same thing:
@@ -153,7 +153,7 @@ export default function AboutPage() {
               </li>
               <li>
                 <strong>Links:</strong>{" "}
-                <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
+                <a href={APP_STORE_URL} id="about-closing-cta" target="_blank" rel="noopener noreferrer">
                   App Store
                 </a>{" "}
                 ·{" "}

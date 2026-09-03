@@ -17,6 +17,7 @@ export const CONTACT_EMAIL = "contact@getpawlo.app";
 export const SOCIAL = {
   instagram: "https://www.instagram.com/pawlohq",
   tiktok: "https://www.tiktok.com/@pawlohq",
+  facebook: "https://www.facebook.com/pawlohq",
 };
 
 /** Byline used on blog posts and in Article schema. */
