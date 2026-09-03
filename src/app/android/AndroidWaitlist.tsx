@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import styles from "./android.module.css";
+import { trackStandardEvent } from "@/lib/metaEvents";
 
 export default function AndroidWaitlist() {
   const [email, setEmail] = useState("");
@@ -18,6 +19,7 @@ export default function AndroidWaitlist() {
       });
       if (res.ok) {
         setStatus("success");
+        trackStandardEvent("Lead", { content_name: "Android waitlist" });
         setEmail("");
       } else {
         setStatus("error");

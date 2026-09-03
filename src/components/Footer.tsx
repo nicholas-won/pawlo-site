@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import styles from "./Footer.module.css";
 import { APP_STORE_URL, SOCIAL, CONTACT_EMAIL } from "@/lib/site";
+import { trackStandardEvent } from "@/lib/metaEvents";
 
 export default function Footer() {
   const [email, setEmail] = useState("");
@@ -21,6 +22,7 @@ export default function Footer() {
       if (res.ok) {
         setStatus("success");
         setEmail("");
+        trackStandardEvent("Lead", { content_name: "Newsletter" });
       } else {
         setStatus("error");
       }

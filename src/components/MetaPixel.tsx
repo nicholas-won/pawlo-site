@@ -4,6 +4,7 @@ import Script from "next/script";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { APP_STORE_URL } from "@/lib/site";
+import { trackCustomEvent, trackStandardEvent } from "@/lib/metaEvents";
 
 /**
  * Meta (Facebook) Pixel.
@@ -23,12 +24,6 @@ const PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID;
 /** Matching on host catches every App Store CTA site-wide, current and future. */
 const APP_STORE_HOST = new URL(APP_STORE_URL).host;
 
-declare global {
-  interface Window {
-    fbq?: (...args: unknown[]) => void;
-  }
-}
-
 export default function MetaPixel() {
   const pathname = usePathname();
   const isFirstRender = useRef(true);
@@ -41,7 +36,7 @@ export default function MetaPixel() {
       isFirstRender.current = false;
       return;
     }
-    window.fbq?.("track", "PageView");
+    trackStandardEvent("PageView");
   }, [pathname]);
 
   // One delegated listener rather than an onClick on each of the ~15 CTAs.
@@ -61,7 +56,7 @@ export default function MetaPixel() {
       }
       if (host !== APP_STORE_HOST) return;
 
-      window.fbq?.("trackCustom", "AppStoreClick", {
+      trackCustomEvent("AppStoreClick", {
         // The id on each CTA anchor, e.g. "hero-appstore-cta" — lets Events
         // Manager separate which surface actually drives the tap.
         cta: link.id || "untagged",
@@ -72,6 +67,33 @@ export default function MetaPixel() {
     // Capture phase, so the event still fires if a handler stops propagation.
     document.addEventListener("click", handleClick, true);
     return () => document.removeEventListener("click", handleClick, true);
+  }, []);
+
+  // Printing a tool sheet is the strongest intent signal the free tools give
+  // us — it is someone about to put a paper chart on their fridge, which is
+  // exactly the gap Pawlo closes. One window listener covers every tool.
+  useEffect(() => {
+    if (!PIXEL_ID) return;
+
+    let lastFired = 0;
+    function handlePrint() {
+      // beforeprint and the matchMedia fallback can both fire for one print.
+      const now = Date.now();
+      if (now - lastFired < 1000) return;
+      lastFired = now;
+      trackCustomEvent("ToolPrint", { path: window.location.pathname });
+    }
+
+    window.addEventListener("beforeprint", handlePrint);
+    // Older Safari never fires beforeprint; this is the documented fallback.
+    const printMedia = window.matchMedia?.("print");
+    const onMediaChange = (e: MediaQueryListEvent) => e.matches && handlePrint();
+    printMedia?.addEventListener("change", onMediaChange);
+
+    return () => {
+      window.removeEventListener("beforeprint", handlePrint);
+      printMedia?.removeEventListener("change", onMediaChange);
+    };
   }, []);
 
   if (!PIXEL_ID) return null;
