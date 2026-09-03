@@ -76,6 +76,13 @@ export const metadata: Metadata = {
       "max-image-preview": "large",
     },
   },
+  verification: {
+    // Proves domain ownership to Meta, which gates Aggregated Event
+    // Measurement — the iOS event priority ranking. Must stay on every page.
+    other: {
+      "facebook-domain-verification": "zw19z5iowfvmoed6pfz6kddwsigtaa",
+    },
+  },
 };
 
 const organizationId = `${SITE_URL}/#organization`;
