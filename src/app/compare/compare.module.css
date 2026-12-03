@@ -23,11 +23,9 @@
   text-wrap: balance;
 }
 
+/* No gradient text in the Sticker Chart system. */
 .highlight {
-  background: linear-gradient(135deg, var(--primary), var(--primary-container));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: inherit;
 }
 
 .summary {
@@ -120,7 +118,6 @@
 
 .pick {
   background: var(--surface-container-lowest);
-  border: 1px solid var(--outline-variant);
   border-radius: var(--border-radius-lg);
   padding: var(--space-6);
 }

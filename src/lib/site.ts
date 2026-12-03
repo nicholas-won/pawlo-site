@@ -27,14 +27,15 @@ export const AUTHOR = {
   url: `${SITE_URL}/about`,
 };
 
-/** Feature list exactly as the App Store listing states it. */
+/** Feature list as the App Store listing states it (Pawlo 2.0). */
 export const APP_FEATURES = [
-  "One shared list — everyone sees the same tasks, live",
-  "Attribution on every task — who did what, and when",
-  "Double-dose protection — a warning before a second med gets given",
-  "Smart reminders — per-task times that fit your real routine",
-  "Household streaks — build the care habit together",
-  "Home screen widgets — progress, next task, and streak at a glance",
-  "Care history — look back at any day, per pet and per person",
-  "Multiple pets — dogs, cats, and everything else, each with their own plan",
+  "One shared chart: everyone sees the same tasks, live",
+  "A sticker on every task in the color of whoever did it, with the time",
+  "Double-dose protection: Pawlo says who already did it, and meds take a press and hold",
+  "Quiet partner notifications when someone else finishes a task",
+  "Reminders at the times that fit your routine",
+  "Home Screen and Lock Screen widgets",
+  "A Week view of who did what, per pet and per person",
+  "One-tap pee, poop and accident logs for puppies",
+  "Every pet: dogs, cats and everything else",
 ];

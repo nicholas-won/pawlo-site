@@ -131,7 +131,7 @@ export default async function ComparePage({ params }: Props) {
               {c.name}
             </a>{" "}
             — {c.price}; {c.platform}. Pawlo — free, no trial, no subscription,
-            no locked features; iPhone, iOS 17 or later.
+            no locked features; iPhone.
           </p>
 
           <h2>Frequently asked</h2>

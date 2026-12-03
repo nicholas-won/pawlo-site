@@ -21,11 +21,13 @@ export async function GET() {
             { "/": "/delete-account", exclude: true, comment: "Account deletion page - web only" },
 
             // --- App deep link paths ---
-            { "/": "/join", "?": { "code": "*" } },
-            { "/": "/join/*", comment: "Legacy path-form invite links sent from older app builds" },
+            // NOTE: order matters. Apple takes the first matching component, so
+            // anything added below the catch-all at the end of this list is dead.
+            { "/": "/join", "?": { "code": "*" }, comment: "Household invite - query form" },
+            { "/": "/join/*", comment: "Household invite - path form, shipped in earlier app builds" },
+            { "/": "/r/*", comment: "Partner/affiliate referral links" },
             { "/": "/paywall" },
             // Uncomment and add specific patterns as the app grows:
-            // { "/": "/invite/*", comment: "Household invite links" },
             // { "/": "/pet/*", comment: "Pet profile deep links" },
 
             // Explicitly exclude everything else so the app NEVER hijacks the website

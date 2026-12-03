@@ -2,7 +2,9 @@
 
 import { useEffect, useState } from "react";
 import styles from "./StickyDownloadBar.module.css";
-import { APP_STORE_URL } from "@/lib/site";
+
+const APP_STORE_URL =
+  "https://apps.apple.com/us/app/pawlo-pet-care-tracker/id6762538892";
 
 export default function StickyDownloadBar() {
   const [visible, setVisible] = useState(false);
@@ -26,7 +28,7 @@ export default function StickyDownloadBar() {
     >
       <div className={styles.copy}>
         <span className={styles.title}>Pawlo</span>
-        <span className={styles.subtitle}>Free — the whole app</span>
+        <span className={styles.subtitle}>Free for the whole household</span>
       </div>
       <a
         href={APP_STORE_URL}

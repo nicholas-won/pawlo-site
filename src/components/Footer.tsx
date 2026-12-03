@@ -37,13 +37,13 @@ export default function Footer() {
         <div className={styles.brand}>
           <div className={styles.logo}>Pawlo</div>
           <p className={styles.tagline}>
-            The shared pet checklist for multi-person households.
+            One sticker chart for everyone who looks after your pet.
           </p>
 
           {/* Newsletter signup */}
           <div className={styles.newsletter}>
             <p className={styles.newsletterLabel}>
-              📬 Get pet care tips &amp; app updates
+              Get pet care tips and app updates
             </p>
             {status === "success" ? (
               <p className={styles.newsletterSuccess}>

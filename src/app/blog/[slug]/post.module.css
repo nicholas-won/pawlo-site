@@ -9,9 +9,7 @@
 
 /* Header */
 .header {
-  background: var(--surface-container-low);
-  padding: 6rem 2rem 3rem;
-  border-bottom: 1px solid var(--outline-variant);
+  padding: 7.5rem 2rem 2.5rem;
 }
 
 .headerInner {
@@ -34,12 +32,15 @@
 }
 
 .categoryTag {
-  display: inline-block;
-  font-size: var(--font-size-xs);
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
-  color: var(--primary);
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: rgba(18, 20, 27, 0.07);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--ink);
   margin-bottom: var(--space-4);
 }
 
@@ -234,8 +235,7 @@
 .guideLink span {
   font-size: var(--font-size-xs);
   font-weight: 800;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0;
   color: var(--primary);
 }
 
@@ -300,7 +300,7 @@
 
 .ctaBtn {
   display: inline-block;
-  background: linear-gradient(135deg, var(--primary-bright) 0%, var(--primary-container) 100%);
+  background: var(--ink);
   color: var(--on-primary);
   font-weight: 700;
   font-size: var(--font-size-base);
@@ -354,7 +354,7 @@
 }
 
 .relatedCard:hover {
-  box-shadow: 0 12px 40px rgba(60, 47, 24, 0.08);
+  box-shadow: none;
   transform: translateY(-2px);
 }
 

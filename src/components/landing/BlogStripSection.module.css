@@ -33,7 +33,6 @@
   flex-direction: column;
   height: 100%;
   background: var(--surface-container-lowest);
-  border: 1px solid var(--outline-variant);
   border-radius: var(--border-radius-lg);
   overflow: hidden;
   color: inherit;
@@ -63,7 +62,6 @@
 .tag {
   font-size: var(--font-size-xs);
   font-weight: 700;
-  text-transform: uppercase;
   letter-spacing: 0.15em;
   color: var(--primary);
 }

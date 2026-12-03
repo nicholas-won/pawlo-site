@@ -30,7 +30,7 @@ export const verifiedOn = "2 September 2026";
 
 const pawloRows = {
   price: "Free — no trial, no subscription, no locked features",
-  platform: "iPhone, iOS 17 or later",
+  platform: "iPhone",
   sharedList: "Yes — one live list for the whole household",
   attribution: "Yes — every task shows who did it and when",
   doubleDose: "Yes — warns before a second med is given",
@@ -54,12 +54,10 @@ export const competitors: Competitor[] = [
     pickThemIf: [
       "Feeding is genuinely the only thing your household shares, and you want the fewest possible taps.",
       "You like the idea of a one-time $0.99 unlock instead of any account or setup.",
-      "Everyone in the house is on a current iPhone — the listing requires iOS 26.4 or later.",
     ],
     pickPawloIf: [
       "You also share walks, meds, litter, or sitter handoffs — Pawlo tracks the whole routine, not just meals.",
       "You want a name and time on every task, so \"did you feed him?\" and \"who does more?\" both have an answer.",
-      "Someone in the household is on an older iPhone (Pawlo runs on iOS 17+).",
       "You want double-dose protection, streaks, widgets, and care history included free.",
     ],
     rows: [
@@ -72,18 +70,12 @@ export const competitors: Competitor[] = [
       { feature: "Streaks & widgets", them: "Not listed", pawlo: pawloRows.streaks },
       { feature: "Care history", them: "Not listed", pawlo: pawloRows.history },
       { feature: "Multiple pets", them: "With the Pro unlock", pawlo: pawloRows.pets },
-      { feature: "Minimum iOS", them: "iOS 26.4", pawlo: pawloRows.platform },
     ],
     faqs: [
       {
         question: "Is Pawlo a good alternative to Did I Feed the Dog?",
         answer:
           "If you only need to know whether the dog ate, Did I Feed the Dog? is a fine, minimal choice. If your household also shares walks, medication, or more than one pet — or you want to see who did each task — Pawlo covers the whole routine and is free with nothing locked.",
-      },
-      {
-        question: "Does Pawlo work on older iPhones?",
-        answer:
-          "Pawlo requires iOS 17 or later. Did I Feed the Dog? lists iOS 26.4 or later as its minimum, so households with an older phone may find Pawlo is the one everyone can install.",
       },
       {
         question: "Is Pawlo free?",

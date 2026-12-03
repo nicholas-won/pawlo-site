@@ -29,7 +29,7 @@ const faqSchema = {
       name: "Is Pawlo available on Android?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Not yet. Pawlo is currently iOS-only (iPhone, iOS 17 or later). Android is on the roadmap; join the waitlist at getpawlo.app/android to be emailed when it ships.",
+        text: "Not yet. Pawlo is currently iPhone-only. Android is on the roadmap; join the waitlist at getpawlo.app/android to be emailed when it ships.",
       },
     },
     {
@@ -52,7 +52,6 @@ export default function AndroidPage() {
       />
       <Header />
       <main className={styles.main}>
-        <div className={styles.blob} />
         <div className={styles.inner}>
           <div className={styles.icon} aria-hidden="true">🤖🐾</div>
           <span className="label-tag">Android waitlist</span>

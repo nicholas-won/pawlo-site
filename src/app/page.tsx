@@ -3,19 +3,10 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import StickyDownloadBar from "@/components/StickyDownloadBar";
 import { faqs } from "@/components/landing/faqData";
-import TrustStrip from "@/components/TrustStrip";
-import HeroSection from "@/components/landing/HeroSection";
-import ProblemSection from "@/components/landing/ProblemSection";
-import AccountabilitySection from "@/components/landing/AccountabilitySection";
-import FeaturesSection from "@/components/landing/FeaturesSection";
-import StreaksSection from "@/components/landing/StreaksSection";
-import HowItWorksSection from "@/components/landing/HowItWorksSection";
-import PricingSection from "@/components/landing/PricingSection";
-import SocialProofSection from "@/components/landing/SocialProofSection";
 import FAQSection from "@/components/landing/FAQSection";
 import ToolsSection from "@/components/landing/ToolsSection";
 import BlogStripSection from "@/components/landing/BlogStripSection";
-import FinalCTASection from "@/components/landing/FinalCTASection";
+import { Hero, HowItWorks, Features, Households, Free, FinalCTA } from "@/components/home/Home";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://getpawlo.app" },
@@ -45,19 +36,15 @@ export default function Home() {
       />
       <Header />
       <main>
-        <HeroSection />
-        <TrustStrip />
-        <ProblemSection />
-        <AccountabilitySection />
-        <FeaturesSection />
-        <StreaksSection />
-        <HowItWorksSection />
-        <SocialProofSection />
-        <PricingSection />
+        <Hero />
+        <HowItWorks />
+        <Features />
+        <Households />
+        <Free />
         <FAQSection />
         <ToolsSection />
         <BlogStripSection />
-        <FinalCTASection />
+        <FinalCTA />
       </main>
       <StickyDownloadBar />
       <Footer />

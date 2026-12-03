@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { Nunito } from "next/font/google";
 import Script from "next/script";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/next";
 import MetaPixel from "@/components/MetaPixel";
 import {
+  APP_FEATURES,
   APP_NAME,
   APP_STORE_URL,
   BRAND,
@@ -14,11 +15,14 @@ import {
 } from "@/lib/site";
 import "./globals.css";
 
-const plusJakartaSans = Plus_Jakarta_Sans({
+// Stand-in for SF Pro Rounded on non-Apple devices only. Apple devices
+// resolve `ui-rounded` first and never request this file (preload is off).
+const nunito = Nunito({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800"],
-  variable: "--font-plus-jakarta-sans",
+  weight: ["700", "800", "900"],
+  variable: "--font-nunito",
   display: "swap",
+  preload: false,
 });
 
 function stringifyJsonLd(data: unknown) {
@@ -53,7 +57,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Pawlo: Shared Pet Care App — Free for Couples, Families & Roommates",
     description:
-      "Never wonder if someone fed the pet again. Pawlo keeps your whole household in sync on feeding, walks, and meds — in real time. Free on iOS.",
+      "One chart for everyone who looks after your pet. Every task gets a sticker in the color of whoever did it.",
     url: "https://getpawlo.app",
     siteName: APP_NAME,
     type: "website",
@@ -63,7 +67,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Pawlo: Shared Pet Care App — Free for Couples, Families & Roommates",
     description:
-      "Never wonder if someone fed the pet again. Pawlo keeps your whole household in sync on feeding, walks, and meds — in real time. Free on iOS.",
+      "One chart for everyone who looks after your pet. Every task gets a sticker in the color of whoever did it.",
     site: "@pawlohq",
   },
   robots: {
@@ -124,10 +128,10 @@ const schemaOrg = [
     name: APP_NAME,
     alternateName: BRAND,
     description:
-      "Pawlo is the shared pet care app for households — one live checklist for feeds, walks, meds, and more, synced in real time to everyone who looks after your pet. Free, with no subscription and no locked features.",
+      "Pawlo is the shared pet care app for households: one sticker chart for feeds, walks, meds and more, where every finished task shows who did it and when. Free for everyone in the household.",
     applicationCategory: "LifestyleApplication",
     applicationSubCategory: "Pet care",
-    operatingSystem: "iOS 17.0 or later",
+    operatingSystem: "iOS",
     url: SITE_URL,
     downloadUrl: APP_STORE_URL,
     installUrl: APP_STORE_URL,
@@ -138,19 +142,10 @@ const schemaOrg = [
       "@type": "Offer",
       price: "0",
       priceCurrency: "USD",
-      description: "Free. No subscription or in-app purchase required.",
+      description: "Free for every member of the household. No subscription required.",
     },
-    featureList: [
-      "One shared list — everyone sees the same tasks, live",
-      "Attribution on every task — who did what, and when",
-      "Double-dose protection — a warning before a second med gets given",
-      "Smart reminders — per-task times that fit your real routine",
-      "Household streaks",
-      "Home screen widgets",
-      "Care history — per pet and per person",
-      "Multiple pets — dogs, cats, and everything else",
-    ],
-    screenshot: `${SITE_URL}/screenshots/home.png`,
+    featureList: APP_FEATURES,
+    screenshot: `${SITE_URL}/screenshots/chart-today.png`,
   },
 ];
 
@@ -160,7 +155,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={plusJakartaSans.variable}>
+    <html lang="en" className={nunito.variable}>
       <head>
         {schemaOrg.map((schema, i) => (
           <script

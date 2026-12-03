@@ -13,33 +13,22 @@ export default function NotFound() {
     <>
       <Header />
       <main className={styles.main}>
-        <div className={styles.blob1} />
-        <div className={styles.blob2} />
-
-        <span className={styles.paw1} aria-hidden="true">🐾</span>
-        <span className={styles.paw2} aria-hidden="true">🐾</span>
-        <span className={styles.paw3} aria-hidden="true">🐾</span>
-
         <div className={styles.inner}>
-          <div className={styles.dog} aria-hidden="true">
-            🐕
-            <span className={styles.dirt}>🕳️</span>
+          <div className={styles.row} aria-hidden="true">
+            <span className={styles.rowTitle}>This page</span>
+            <span className={styles.slot} />
           </div>
 
-          <span className="label-tag">404 — page not found</span>
-
-          <h1 className={styles.heading}>
-            Uh oh — this page got <span className={styles.highlight}>buried.</span>
-          </h1>
+          <h1 className={styles.heading}>This page isn&rsquo;t on the chart</h1>
 
           <p className={styles.copy}>
-            Like a favorite bone, it might be under the couch, behind the shed,
-            or gone for good. What we know for sure: it&apos;s not here.
+            The link may be old or mistyped. Nothing&rsquo;s here, but everything else is where you
+            left it.
           </p>
 
           <div className={styles.actions}>
             <Link href="/" className="btn btn--primary">
-              🏠 Back to home
+              Back to home
             </Link>
             <Link href="/blog" className="btn btn--secondary">
               Read the blog
@@ -47,7 +36,6 @@ export default function NotFound() {
           </div>
 
           <p className={styles.popular}>
-            Sniffing for something specific?{" "}
             <Link href="/pet-care-app-for-couples">For couples</Link>
             {" · "}
             <Link href="/pet-care-app-for-roommates">For roommates</Link>

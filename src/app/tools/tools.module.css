@@ -23,11 +23,9 @@
   text-wrap: balance;
 }
 
+/* No gradient text in the Sticker Chart system. */
 .highlight {
-  background: linear-gradient(135deg, var(--primary), var(--primary-container));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: inherit;
 }
 
 .sub {
@@ -65,7 +63,6 @@
   flex-direction: column;
   gap: var(--space-2);
   background: var(--surface-container-lowest);
-  border: 1px solid var(--outline-variant);
   border-radius: var(--border-radius-lg);
   padding: var(--space-6);
   color: inherit;
@@ -97,7 +94,6 @@
 /* Shared form + output styling for the tools */
 .panel {
   background: var(--surface-container-lowest);
-  border: 1px solid var(--outline-variant);
   border-radius: var(--border-radius-lg);
   padding: var(--space-6);
   box-shadow: var(--shadow-soft);
@@ -134,7 +130,6 @@
   min-width: 0;
   padding: 0.7rem 0.85rem;
   border-radius: 10px;
-  border: 1px solid var(--outline-variant);
   background: var(--surface-container-lowest);
   font-family: var(--font-primary);
   font-size: var(--font-size-base);
@@ -179,7 +174,6 @@
 
 .ghost {
   background: transparent;
-  border: 1px solid var(--outline-variant);
   color: var(--on-surface);
   padding: var(--space-3) var(--space-6);
   border-radius: var(--border-radius-full);
@@ -214,7 +208,6 @@
   font-size: var(--font-size-xs);
   font-weight: 800;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--on-primary-fixed-variant);
 }
 
@@ -274,7 +267,6 @@
   font-size: var(--font-size-xs);
   font-weight: 800;
   letter-spacing: 0.08em;
-  text-transform: uppercase;
   padding: 0.15rem 0.5rem;
   border-radius: 999px;
   margin-right: 0.5rem;
@@ -327,7 +319,6 @@
   font-size: var(--font-size-xs);
   font-weight: 800;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--primary);
   margin-bottom: var(--space-3);
 }
@@ -336,7 +327,6 @@
   width: 100%;
   padding: 0.7rem 0.85rem;
   border-radius: 10px;
-  border: 1px solid var(--outline-variant);
   background: var(--surface-container-lowest);
   font-family: var(--font-primary);
   font-size: var(--font-size-base);
@@ -404,7 +394,6 @@
 .vsCol,
 .bridgeCol {
   background: var(--surface-container-lowest);
-  border: 1px solid var(--outline-variant);
   border-radius: var(--border-radius-lg);
   padding: var(--space-6);
 }
@@ -524,7 +513,7 @@
 }
 
 .chart th {
-  background: #f3ede0;
+  background: var(--sheet);
   font-weight: 800;
 }
 

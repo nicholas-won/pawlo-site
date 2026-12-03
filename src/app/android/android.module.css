@@ -10,17 +10,6 @@
   text-align: center;
 }
 
-.blob {
-  position: absolute;
-  top: -140px;
-  right: -100px;
-  width: 560px;
-  height: 560px;
-  border-radius: 60% 40% 70% 30% / 50% 60% 40% 50%;
-  background: var(--primary-fixed);
-  opacity: 0.45;
-  pointer-events: none;
-}
 
 .inner {
   max-width: 560px;
@@ -45,11 +34,9 @@
   color: var(--on-surface);
 }
 
+/* No gradient text in the Sticker Chart system. */
 .highlight {
-  background: linear-gradient(135deg, var(--primary), var(--primary-container));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: inherit;
 }
 
 .copy {
@@ -74,7 +61,6 @@
   flex: 1 1 220px;
   padding: 0.85rem 1rem;
   border-radius: var(--border-radius-full);
-  border: 1px solid var(--outline-variant);
   background: var(--surface-container-lowest);
   font-family: var(--font-primary);
   font-size: var(--font-size-base);
@@ -127,7 +113,4 @@
     padding: 6rem 1.25rem 4rem;
   }
 
-  .blob {
-    display: none;
-  }
 }

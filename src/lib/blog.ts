@@ -671,7 +671,7 @@ const posts: Post[] = [
 <tr><td>“Done by who, at what time” history</td><td>Not listed</td><td>Listed generally (“everyone knows what has been done”)</td><td>Every task, every time</td></tr>
 <tr><td>Household streaks &amp; home-screen widgets</td><td>Not listed</td><td>Not listed</td><td>Yes</td></tr>
 <tr><td>Sitter handoff (share the routine, not a sticky note)</td><td>Not listed</td><td>Yes — sitters and walkers are named in the listing</td><td>Yes</td></tr>
-<tr><td>Minimum iOS</td><td>26.4</td><td>15.1</td><td>17</td></tr>
+<tr><td>Minimum iOS</td><td>26.4</td><td>15.1</td><td>26 (from Pawlo 2.0)</td></tr>
 <tr><td>Price</td><td>Free (1 dog); $0.99 one-time Pro</td><td>Free to download</td><td>Free, nothing locked</td></tr>
 </table>
 </div>
@@ -915,7 +915,7 @@ const posts: Post[] = [
 <p>The <strong>household streak</strong> is the part couples don't expect to care about and then do: complete every task and the streak grows; your partner will not let a 21-day streak die over a forgotten evening walk. Home screen widgets show progress, next task, and streak without opening the app, and the care history lets you look back at any day, per pet and per person — which is what makes step three of the method a two-minute conversation.</p>
 
 <p><strong>Price:</strong> free — no trial, no subscription, no locked features; unlimited pets and unlimited household members.<br/>
-<strong>Platform:</strong> iPhone, iOS 17 or later. <a href="/android">Android waitlist</a>.<br/>
+<strong>Platform:</strong> iPhone. <a href="/android">Android waitlist</a>.<br/>
 <strong>Best for:</strong> any household sharing more than one kind of task. See it for <a href="/pet-care-app-for-couples">couples</a>, <a href="/pet-care-app-for-families">families</a>, or <a href="/pet-care-app-for-roommates">roommates</a>.</p>
 
 <h3>2. Team Pet — best if you want to assign tasks to a person</h3>

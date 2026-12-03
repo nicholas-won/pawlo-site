@@ -98,7 +98,6 @@ export default function BlogPage() {
       <main className={styles.main}>
         <div className={styles.hero}>
           <div className={styles.heroInner}>
-            <span className={styles.label}>Pawlo Blog</span>
             <h1 className={styles.heroHeading}>
               Pet care tips for the whole household
             </h1>

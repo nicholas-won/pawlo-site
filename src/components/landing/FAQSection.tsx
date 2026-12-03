@@ -13,8 +13,7 @@ export default function FAQSection() {
       <div className={styles.inner}>
         <AnimatedSection>
           <div className={styles.header}>
-            <span className={styles.label}>Common questions</span>
-            <h2 className={styles.heading}>Quick answers about Pawlo</h2>
+            <h2 className={styles.heading}>Questions people ask</h2>
           </div>
         </AnimatedSection>
 
@@ -42,7 +41,7 @@ export default function FAQSection() {
           <p className={styles.more}>
             Have a different question?{" "}
             <a href="/support" className={styles.moreLink}>
-              See the full Support & FAQ →
+              See Support for more
             </a>
           </p>
         </AnimatedSection>
