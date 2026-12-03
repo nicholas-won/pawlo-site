@@ -4,9 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import styles from "./Header.module.css";
-
-const APP_STORE_URL =
-  "https://apps.apple.com/us/app/pawlo-pet-care-tracker/id6762538892";
+import { APP_STORE_URL } from "@/lib/site";
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -63,10 +61,12 @@ export default function Header() {
           <Link href="/#features" onClick={() => setMenuOpen(false)}>Features</Link>
           <Link href="/#how-it-works" onClick={() => setMenuOpen(false)}>How it works</Link>
           <Link href="/#pricing" onClick={() => setMenuOpen(false)}>Pricing</Link>
+          <Link href="/tools" className={styles.toolsLink} onClick={() => setMenuOpen(false)}>Free tools</Link>
           <Link href="/blog" onClick={() => setMenuOpen(false)}>Blog</Link>
           <a
             href={APP_STORE_URL}
             className={styles.headerCta}
+            id="header-appstore-cta"
             onClick={() => setMenuOpen(false)}
             target="_blank"
             rel="noopener noreferrer"

@@ -1,9 +1,12 @@
 import type React from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import CopyCode from "./CopyCode";
 import styles from "./DeepLinkLanding.module.css";
 
-export const APP_STORE_URL = "https://apps.apple.com/app/id6762538892";
+import { APP_STORE_URL } from "@/lib/site";
+
+export { APP_STORE_URL };
 
 /**
  * The web fallback for a deep link, shown only when the app is NOT installed.
@@ -51,7 +54,7 @@ export default function DeepLinkLanding({
           {code && (
             <div className={styles.codeBlock}>
               <p className={styles.codeLabel}>{codeLabel}</p>
-              <p className={styles.code}>{code}</p>
+              <CopyCode code={code} />
             </div>
           )}
 

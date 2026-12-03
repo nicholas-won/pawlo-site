@@ -1,9 +1,16 @@
+import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import StickyDownloadBar from "@/components/StickyDownloadBar";
 import { faqs } from "@/components/landing/faqData";
 import FAQSection from "@/components/landing/FAQSection";
+import ToolsSection from "@/components/landing/ToolsSection";
+import BlogStripSection from "@/components/landing/BlogStripSection";
 import { Hero, HowItWorks, Features, Households, Free, FinalCTA } from "@/components/home/Home";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "https://getpawlo.app" },
+};
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -35,6 +42,8 @@ export default function Home() {
         <Households />
         <Free />
         <FAQSection />
+        <ToolsSection />
+        <BlogStripSection />
         <FinalCTA />
       </main>
       <StickyDownloadBar />

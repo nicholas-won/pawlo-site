@@ -1,0 +1,116 @@
+.main {
+  min-height: 72vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8rem 2rem 6rem;
+  background: var(--surface);
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+
+.inner {
+  max-width: 560px;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.icon {
+  font-size: 3.5rem;
+  line-height: 1;
+}
+
+.heading {
+  font-size: clamp(2rem, 4.5vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  color: var(--on-surface);
+}
+
+/* No gradient text in the Sticker Chart system. */
+.highlight {
+  color: inherit;
+}
+
+.copy {
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.65;
+  color: var(--on-surface-variant);
+  max-width: 460px;
+}
+
+.form {
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.input {
+  flex: 1 1 220px;
+  padding: 0.85rem 1rem;
+  border-radius: var(--border-radius-full);
+  background: var(--surface-container-lowest);
+  font-family: var(--font-primary);
+  font-size: var(--font-size-base);
+  color: var(--on-surface);
+  outline: none;
+}
+
+.input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-fixed);
+}
+
+.button {
+  flex: 0 0 auto;
+}
+
+.error {
+  width: 100%;
+  font-size: var(--font-size-sm);
+  color: var(--error);
+}
+
+.success {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--on-surface);
+  background: var(--primary-fixed);
+  padding: 1rem 1.25rem;
+  border-radius: var(--border-radius);
+}
+
+.meanwhile {
+  margin-top: 1.25rem;
+  font-size: 0.9rem;
+  color: var(--on-surface-variant);
+  max-width: 440px;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding: 6rem 1.25rem 4rem;
+  }
+
+}

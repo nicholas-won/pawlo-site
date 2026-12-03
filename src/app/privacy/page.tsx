@@ -6,6 +6,7 @@ import styles from "./privacy.module.css";
 export const metadata: Metadata = {
   title: "Privacy Policy — Pawlo",
   description: "Pawlo's privacy policy. Learn how we collect, use, and protect your data.",
+  alternates: { canonical: "https://getpawlo.app/privacy" },
 };
 
 export default function PrivacyPage() {
@@ -49,6 +50,7 @@ export default function PrivacyPage() {
             <ul>
               <li>Device type and operating system version</li>
               <li>App usage analytics and page view data (collected via Vercel Analytics and Vercel Speed Insights)</li>
+              <li>Website advertising measurement data — if you visit getpawlo.app, the Meta Pixel records page views and taps on our App Store links so we can measure which ads bring people to the site (see Third-Party Services below)</li>
               <li>Crash reports and performance data</li>
               <li>IP address and approximate location (country/region level, for analytics only)</li>
             </ul>
@@ -81,9 +83,10 @@ export default function PrivacyPage() {
               <li><strong>Vercel</strong> — Website and API hosting. Collects usage analytics and performance data. <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Vercel Privacy Policy</a></li>
               <li><strong>Supabase</strong> — Backend infrastructure provider. Handles user authentication, database storage, real-time data synchronization, file storage (including pet photos), and server-side logic. Data is stored on Supabase-managed servers in the United States. Supabase Privacy Policy</li>
               <li><strong>RevenueCat</strong> — Subscription management platform. Processes subscription status, receipt validation, and offer code redemptions. RevenueCat Privacy Policy</li>
-              <li><strong>[PostHog / Mixpanel]</strong> — In-app analytics platform. Collects behavioral data about how you interact with the Service, including feature usage, session data, and conversion events. This data is used solely to improve the Service and is not shared with third parties for marketing purposes. [PostHog Privacy Policy / Mixpanel Privacy Policy]</li>
+              <li><strong>PostHog</strong> — In-app analytics platform. Collects behavioral data about how you interact with the Service, including feature usage, session data, and conversion events. This data is used solely to improve the Service and is not shared with third parties for marketing purposes. <a href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer">PostHog Privacy Policy</a></li>
               <li><strong>GoMarketMe</strong> — Affiliate tracking platform. If you download or subscribe to Pawlo through an affiliate link, GoMarketMe may collect device identifiers to attribute the referral. GoMarketMe Privacy Policy</li>
               <li><strong>Kit (ConvertKit)</strong> — Email marketing platform used to manage our newsletter and send product updates. <a href="https://kit.com/privacy" target="_blank" rel="noopener noreferrer">Kit Privacy Policy</a></li>
+              <li><strong>Meta (Facebook)</strong> — Advertising measurement on the getpawlo.app website only. The Meta Pixel records page views and clicks on our App Store links, together with your IP address and browser information, so we can measure the performance of our Facebook and Instagram ads. It is not present in the Pawlo iOS app. <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></li>
               <li><strong>Apple</strong> — Manages in-app purchases, subscriptions, and payment processing via the App Store. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a></li>
             </ul>
           </section>

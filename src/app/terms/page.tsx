@@ -6,6 +6,7 @@ import styles from "../privacy/privacy.module.css";
 export const metadata: Metadata = {
   title: "Terms of Service — Pawlo",
   description: "Pawlo's terms of service governing use of the app and website.",
+  alternates: { canonical: "https://getpawlo.app/terms" },
 };
 
 export default function TermsPage() {
@@ -15,7 +16,7 @@ export default function TermsPage() {
       <main className={styles.main}>
         <div className={`container container--narrow ${styles.content}`}>
           <h1>Terms of Service</h1>
-          <p className={styles.updated}>Last updated: April 19, 2026</p>
+          <p className={styles.updated}>Last updated: September 2, 2026</p>
 
           <section>
             <h2>Agreement to Terms</h2>
@@ -68,17 +69,14 @@ export default function TermsPage() {
           </section>
 
           <section>
-            <h2>Subscriptions &amp; Billing</h2>
+            <h2>Pricing &amp; In-App Purchases</h2>
             <p>
-              Pawlo offers subscription plans with a 7-day free trial period. Plans are available as monthly ($3.99/month), yearly ($24.99/year), or lifetime ($199.99 one-time) subscriptions. Subscriptions are billed through Apple&apos;s App Store and are subject
-              to Apple&apos;s terms and conditions for in-app purchases.
+              Pawlo is currently free to download and use, with all features included and no subscription required. If we introduce optional paid features in the future, they will be billed through Apple&apos;s App Store, subject to Apple&apos;s terms and conditions for in-app purchases, and these Terms will be updated before they take effect.
             </p>
             <ul>
-              <li>Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period.</li>
-              <li>You can manage and cancel subscriptions through your Apple ID settings.</li>
-              <li>Refunds are handled by Apple according to their refund policy.</li>
-              <li>Free trial periods, if offered, convert to paid subscriptions unless canceled before the trial ends.</li>
-              <li>Price changes to subscription plans will be communicated with at least 30 days&apos; notice.</li>
+              <li>Any subscription purchased under a previous version of Pawlo is managed through your Apple ID settings and remains subject to Apple&apos;s terms.</li>
+              <li>Refunds for past purchases are handled by Apple according to their refund policy.</li>
+              <li>Changes to pricing will be communicated with at least 30 days&apos; notice.</li>
             </ul>
           </section>
 

@@ -19,6 +19,10 @@ export const categories = [
         question: "Can I be in more than one household?",
         answer: "An account belongs to one household at a time. If you open an invite to a different household, Pawlo asks before you leave your current one and join the new one.",
       },
+      {
+        question: "Is Pawlo available on Android?",
+        answer: "Not yet. Pawlo is iPhone-only today. Android is on the roadmap: join the waitlist at getpawlo.app/android and we'll email you the day it ships.",
+      },
     ],
   },
   {
@@ -47,23 +51,15 @@ export const categories = [
     ],
   },
   {
-    title: "Pawlo Pro and billing",
+    title: "Pricing",
     items: [
       {
         question: "Is Pawlo free?",
         answer: "Yes. The chart, every member, every pet, custom tasks, reminders, widgets and your full history are free, for everyone in the household.",
       },
       {
-        question: "What does Pawlo Pro add?",
-        answer: "Pro adds care reports (a PDF of medication doses, who did what, weight, vet visits and the potty log, made for vets and sitters) and extra supporter sticker shapes. One subscription covers the whole household, and it helps keep a small, independent app going.",
-      },
-      {
-        question: "What happens if Pro ends?",
-        answer: "Nothing you entered is locked or removed. Your chart, pets and history stay exactly as they were.",
-      },
-      {
-        question: "How do I cancel Pro?",
-        answer: "Open the Settings app on your iPhone, tap your name, then Subscriptions, then Pawlo. Pro stays active until the end of the period you paid for.",
+        question: "How do I cancel a subscription?",
+        answer: "Open the Settings app on your iPhone, tap your name, then Subscriptions, then Pawlo. This also covers subscriptions from earlier paid versions of Pawlo. Anything you paid for stays active until the end of that period.",
       },
       {
         question: "How do I restore a purchase on a new phone?",

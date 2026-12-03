@@ -28,9 +28,8 @@
 /* The code has to survive the App Store round trip: the link is lost when the
    user leaves to install, so this is what they come back and type in by hand. */
 .codeBlock {
-  background: var(--surface-container);
-  border: 1px solid var(--surface-container-highest);
-  border-radius: 14px;
+  background: var(--paper);
+  border-radius: var(--radius-list);
   padding: 1.25rem 1rem;
   margin-bottom: 1.75rem;
 }
@@ -46,8 +45,33 @@
   font-size: 1.75rem;
   font-weight: 700;
   letter-spacing: 0.12em;
-  color: var(--on-primary-fixed);
+  color: var(--ink);
   word-break: break-all;
+}
+
+.codeRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.copyBtn {
+  min-height: 44px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--sheet);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  transition: transform 180ms var(--spring-snappy);
+}
+
+.copyBtn:active {
+  transform: scale(0.95);
 }
 
 .cta {

@@ -3,7 +3,9 @@ import AnimatedSection from "@/components/AnimatedSection";
 import StickerChart from "./StickerChart";
 import styles from "./home.module.css";
 
-export const APP_STORE_URL = "https://apps.apple.com/us/app/pawlo-pet-care-tracker/id6762538892";
+import { APP_STORE_URL } from "@/lib/site";
+
+export { APP_STORE_URL };
 
 function AppStoreBadge({ light = false }: { light?: boolean }) {
   return (

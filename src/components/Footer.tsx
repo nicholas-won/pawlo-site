@@ -3,9 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import styles from "./Footer.module.css";
-
-const APP_STORE_URL =
-  "https://apps.apple.com/us/app/pawlo-pet-care-tracker/id6762538892";
+import { APP_STORE_URL, SOCIAL, CONTACT_EMAIL } from "@/lib/site";
+import { trackStandardEvent } from "@/lib/metaEvents";
 
 export default function Footer() {
   const [email, setEmail] = useState("");
@@ -23,6 +22,7 @@ export default function Footer() {
       if (res.ok) {
         setStatus("success");
         setEmail("");
+        trackStandardEvent("Lead", { content_name: "Newsletter" });
       } else {
         setStatus("error");
       }
@@ -93,6 +93,7 @@ export default function Footer() {
             <li>
               <a
                 href={APP_STORE_URL}
+                id="footer-appstore-cta"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -124,8 +125,35 @@ export default function Footer() {
         </div>
 
         <div className={styles.linkCol}>
+          <h4 className={styles.linkHeading}>Guides &amp; tools</h4>
+          <ul className={styles.linkList}>
+            <li>
+              <Link href="/blog/best-shared-pet-care-apps-couples-2026">Sync pet care with your partner</Link>
+            </li>
+            <li>
+              <Link href="/blog/puppy-schedule-by-age">Puppy schedule by age</Link>
+            </li>
+            <li>
+              <Link href="/blog/pawlo-vs-did-i-feed-the-dog-vs-who-fed-the-dog">Pawlo vs feeding trackers</Link>
+            </li>
+            <li>
+              <Link href="/tools/puppy-schedule-generator">Puppy schedule generator</Link>
+            </li>
+            <li>
+              <Link href="/tools">All free tools</Link>
+            </li>
+          </ul>
+        </div>
+
+        <div className={styles.linkCol}>
           <h4 className={styles.linkHeading}>Company</h4>
           <ul className={styles.linkList}>
+            <li>
+              <Link href="/about">About</Link>
+            </li>
+            <li>
+              <Link href="/android">Android waitlist</Link>
+            </li>
             <li>
               <Link href="/creators">Creators</Link>
             </li>
@@ -143,7 +171,7 @@ export default function Footer() {
           <ul className={styles.linkList}>
             <li>
               <a
-                href="https://www.instagram.com/pawlohq"
+                href={SOCIAL.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -152,7 +180,7 @@ export default function Footer() {
             </li>
             <li>
               <a
-                href="https://www.tiktok.com/@pawlohq"
+                href={SOCIAL.tiktok}
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -160,7 +188,16 @@ export default function Footer() {
               </a>
             </li>
             <li>
-              <a href="mailto:contact@getpawlo.app">contact@getpawlo.app</a>
+              <a
+                href={SOCIAL.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Facebook
+              </a>
+            </li>
+            <li>
+              <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
             </li>
           </ul>
         </div>
