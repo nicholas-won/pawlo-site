@@ -14,11 +14,11 @@
     justify-content: space-between;
     gap: var(--space-4);
     padding: var(--space-3) var(--space-4) var(--space-3) var(--space-5);
-    background: rgba(255, 252, 247, 0.85);
+    background: rgba(255, 255, 255, 0.72);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     border-radius: var(--border-radius-lg);
-    box-shadow: 0 12px 40px rgba(60, 47, 24, 0.18);
+    box-shadow: 0 10px 30px -8px rgba(16, 20, 40, 0.25);
     transform: translateY(calc(100% + 24px));
     transition: transform var(--transition-base);
     padding-bottom: max(var(--space-3), env(safe-area-inset-bottom));
@@ -35,6 +35,7 @@
   }
 
   .title {
+    font-family: var(--font-display);
     font-weight: 800;
     font-size: var(--font-size-base);
     color: var(--on-surface);
@@ -49,17 +50,19 @@
 
   .cta {
     flex-shrink: 0;
-    background: linear-gradient(135deg, var(--primary-bright) 0%, var(--primary-container) 100%);
-    color: var(--on-primary);
-    font-weight: 700;
+    background: var(--ink);
+    color: var(--sheet);
+    font-weight: 650;
     font-size: var(--font-size-sm);
-    padding: var(--space-3) var(--space-6);
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0 var(--space-6);
     border-radius: 9999px;
     text-decoration: none;
-    box-shadow: var(--shadow-glow-primary);
   }
 
   .cta:hover {
-    color: var(--on-primary);
+    color: var(--sheet);
   }
 }

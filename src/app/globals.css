@@ -1,78 +1,97 @@
 /* =============================================
-   PAWLO — Design System V2: "The Compassionate Editorial"
+   PAWLO — "The Sticker Chart"
+   Mirrors the iOS app's design system (Pawlo/DESIGN.md): a cool, nearly
+   colorless paper-and-ink ground; saturated vinyl colors that each belong to
+   one household member; violet only for "due now". Lists and cards are flat;
+   only stickers cast shadows.
    ============================================= */
 
-/* Font loaded via next/font/google in layout.tsx — no external @import needed */
-
-/* --- CSS Custom Properties ---
-   Palette mirrors the shipped iOS app (Assets.xcassets / marketing/src/brand.ts):
-   cream #F5EFE4 · paper #FFFCF7 · ink #161A15 · mustard #E0B254 / #C68829 ·
-   coral #D9603F / #B14524 · streak #F4A523 */
 :root {
-  /* Surface Hierarchy (layered paper feel) */
-  --surface: #faf6ec;
-  --surface-dim: #efdfc6;
-  --surface-bright: #fbf8f1;
-  --surface-container-lowest: #fffcf7;
-  --surface-container-low: #f5efe4;
-  --surface-container: #f0e8d8;
-  --surface-container-high: #eae0cb;
-  --surface-container-highest: #e4d7bc;
-  --surface-variant: #efe6d2;
-  --surface-tint: #c68829;
+  /* --- Sticker Chart tokens (use these in new work) --- */
+  --sheet: #edf1f6;
+  --sheet-deep: #e2e8f0;
+  --paper: #ffffff;
+  --ink: #12141b;
+  --ink-2: #5c5f68;          /* ink at ~64% on the sheet, as a solid */
+  --ink-3: #8a8e98;          /* disabled, decorative only */
+  --hairline: rgba(18, 20, 27, 0.08);
+  --slot-dash: rgba(18, 20, 27, 0.5);
+  --kiss-cut: #ffffff;
+  --due: #6e3bff;
+  --due-wash: rgba(110, 59, 255, 0.09);
+  --vinyl-tomato: #d93a22;
+  --vinyl-cobalt: #2a4ff0;
+  --vinyl-grass: #1e8449;
+  --vinyl-sun: #b25e00;
+  --vinyl-bubblegum: #d02f7c;
+  --vinyl-teal: #0e7c86;
+  --sticker-shadow: 0 1px 1px rgba(16, 20, 40, 0.14), 0 4px 10px -2px rgba(16, 20, 40, 0.22);
+  --sticker-lift: 0 24px 30px -6px rgba(16, 20, 40, 0.28);
+  --radius-list: 24px;
+  --radius-photo: 30px;
 
-  /* Primary (mustard family) */
-  --primary: #8a5a0e;
-  --primary-container: #c68829;
-  --primary-bright: #e0b254;
-  --primary-fixed: #f1e2b0;
-  --primary-fixed-dim: #e0b254;
-  --on-primary: #201803;
-  --on-primary-container: #fffcf7;
-  --on-primary-fixed: #2a1f00;
-  --on-primary-fixed-variant: #6b4a08;
-  --inverse-primary: #e0b254;
+  /* --- Legacy names, remapped so older stylesheets follow the new world --- */
+  --surface: var(--sheet);
+  --surface-dim: var(--sheet-deep);
+  --surface-bright: #f5f7fa;
+  --surface-container-lowest: var(--paper);
+  --surface-container-low: #f4f6f9;
+  --surface-container: #e8edf3;
+  --surface-container-high: var(--sheet-deep);
+  --surface-container-highest: #d9e0e9;
+  --surface-variant: #e8edf3;
+  --surface-tint: var(--ink);
 
-  /* Secondary (warm neutrals) */
-  --secondary: #565a50;
-  --secondary-container: #e9e2d0;
-  --secondary-fixed: #efe8d6;
-  --secondary-fixed-dim: #d8cfb8;
-  --on-secondary: #ffffff;
-  --on-secondary-container: #3a3f37;
-  --on-secondary-fixed: #161a15;
-  --on-secondary-fixed-variant: #454a40;
+  --primary: var(--ink);
+  --primary-container: #2a2e3a;
+  --primary-bright: var(--ink);
+  --primary-fixed: var(--sheet-deep);
+  --primary-fixed-dim: var(--sheet-deep);
+  --on-primary: var(--sheet);
+  --on-primary-container: var(--sheet);
+  --on-primary-fixed: var(--ink);
+  --on-primary-fixed-variant: #2a2e3a;
+  --inverse-primary: var(--sheet);
 
-  /* Tertiary (coral + sand accents) */
-  --tertiary: #9c3d1f;
-  --tertiary-container: #d9603f;
-  --tertiary-fixed: #f1e2b0;
-  --tertiary-fixed-dim: #d4c696;
-  --on-tertiary: #ffffff;
-  --on-tertiary-container: #fff4ef;
-  --on-tertiary-fixed: #221b00;
-  --on-tertiary-fixed-variant: #504621;
+  --secondary: var(--ink-2);
+  --secondary-container: var(--sheet-deep);
+  --secondary-fixed: var(--sheet-deep);
+  --secondary-fixed-dim: #d9e0e9;
+  --on-secondary: var(--paper);
+  --on-secondary-container: var(--ink);
+  --on-secondary-fixed: var(--ink);
+  --on-secondary-fixed-variant: var(--ink-2);
 
-  /* Celebration */
-  --streak: #f4a523;
+  --tertiary: var(--ink);
+  --tertiary-container: var(--ink);
+  --tertiary-fixed: var(--sheet-deep);
+  --tertiary-fixed-dim: #d9e0e9;
+  --on-tertiary: var(--paper);
+  --on-tertiary-container: var(--paper);
+  --on-tertiary-fixed: var(--ink);
+  --on-tertiary-fixed-variant: var(--ink-2);
 
-  /* Text Colors */
-  --on-surface: #161a15;
-  --on-surface-variant: #3a3f37;
-  --on-background: #161a15;
+  --streak: var(--ink);
 
-  /* Utility Colors */
-  --error: #b14524;
-  --error-container: #f9ded5;
+  --on-surface: var(--ink);
+  --on-surface-variant: var(--ink-2);
+  --on-background: var(--ink);
+
+  --error: #c2321b;
+  --error-container: #fbe3de;
   --on-error: #ffffff;
-  --on-error-container: #8a2e12;
-  --outline: #6d6a5e;
-  --outline-variant: #d8d2c2;
-  --inverse-surface: #2a2e28;
-  --inverse-on-surface: #f5efe4;
+  --on-error-container: #8a1f0f;
+  --outline: var(--ink-2);
+  --outline-variant: #d3dae3;
+  --inverse-surface: var(--ink);
+  --inverse-on-surface: var(--sheet);
 
   /* Typography */
-  --font-primary: var(--font-plus-jakarta-sans), 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  /* SF Pro for reading, SF Pro Rounded (heavy) for titles and stickers. On
+     Apple devices both come from the system; elsewhere Nunito stands in for
+     the rounded face. No Apple font file is ever served. */
+  --font-primary: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, "Segoe UI", Roboto, sans-serif;
+  --font-display: ui-rounded, "SF Pro Rounded", var(--font-nunito), -apple-system, system-ui, sans-serif;
   --font-size-xs: 0.75rem;
   --font-size-sm: 0.875rem;
   --font-size-base: 1rem;
@@ -103,20 +122,22 @@
   --max-width: 1280px;
   --max-width-narrow: 800px;
   --border-radius: 1rem;
-  --border-radius-lg: 2rem;
-  --border-radius-xl: 3rem;
-  --border-radius-2xl: 4rem;
+  --border-radius-lg: 24px;
+  --border-radius-xl: 30px;
+  --border-radius-2xl: 32px;
   --border-radius-full: 9999px;
 
-  /* Shadows — Ambient Depth (warm ink tint, no harsh drop shadows) */
-  --shadow-editorial: 0 40px 80px -20px rgba(60, 47, 24, 0.08);
-  --shadow-ambient: 0 20px 60px -15px rgba(60, 47, 24, 0.07);
-  --shadow-soft: 0 10px 40px -10px rgba(60, 47, 24, 0.06);
-  --shadow-glow-primary: 0 8px 30px rgba(198, 136, 41, 0.28);
+  /* Depth is tonal: paper on sheet. Only stickers cast shadows, so the old
+     ambient shadows resolve to nothing. */
+  --shadow-editorial: none;
+  --shadow-ambient: none;
+  --shadow-soft: none;
+  --shadow-glow-primary: none;
 
   /* Transitions */
   --transition-fast: 150ms ease;
   --transition-base: 300ms cubic-bezier(0.16, 1, 0.3, 1);
+  --spring-snappy: cubic-bezier(0.34, 1.56, 0.64, 1);
   --transition-slow: 500ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -146,15 +167,17 @@ body {
 
 /* Selection styling */
 ::selection {
-  background: var(--secondary-container);
-  color: var(--on-secondary-container);
+  background: var(--sheet-deep);
+  color: var(--ink);
 }
 
 h1, h2, h3, h4, h5, h6 {
-  line-height: 1.1;
+  font-family: var(--font-display);
+  line-height: 1.05;
   font-weight: 800;
-  color: var(--on-surface);
-  letter-spacing: -0.03em;
+  color: var(--ink);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
 }
 
 h1 { font-size: var(--font-size-5xl); }
@@ -169,7 +192,14 @@ a {
   transition: color var(--transition-fast);
 }
 
-a:hover { color: var(--primary-container); }
+a:hover { color: var(--ink-2); }
+
+:focus-visible {
+  outline: 2.5px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.tabular { font-variant-numeric: tabular-nums; }
 
 img { max-width: 100%; height: auto; display: block; }
 
@@ -223,86 +253,69 @@ button {
   margin: 0 auto;
 }
 
-/* Label / Category Tag — stamped editorial look */
+/* Eyebrow labels above titles are not part of the Sticker Chart world
+   (DESIGN.md: "Don't put eyebrow or kicker labels above titles"). Kept as a
+   class only so older pages still compile; it renders nothing. */
 .label-tag {
-  font-size: var(--font-size-xs);
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.2em;
-  color: var(--primary);
+  display: none;
 }
 
-/* --- Buttons --- */
+/* --- Buttons: ink capsules, press scales to .95 --- */
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: var(--space-3);
-  padding: var(--space-4) var(--space-8);
-  border-radius: var(--border-radius-xl);
-  font-weight: 700;
+  min-height: 48px;
+  padding: 0 var(--space-6);
+  border-radius: 999px;
+  font-weight: 650;
   font-size: var(--font-size-base);
-  transition: all var(--transition-base);
+  transition: transform 180ms var(--spring-snappy), background-color var(--transition-fast);
   text-decoration: none;
 }
 
+.btn:active { transform: scale(0.95); }
+
 .btn--primary {
-  background: linear-gradient(135deg, var(--primary-bright) 0%, var(--primary-container) 100%);
-  color: var(--on-primary);
-  box-shadow: var(--shadow-glow-primary);
+  background: var(--ink);
+  color: var(--sheet);
 }
 
 .btn--primary:hover {
-  transform: translateY(-2px) scale(1.02);
-  box-shadow: 0 12px 40px rgba(198, 136, 41, 0.38);
-  color: var(--on-primary);
-}
-
-.btn--primary:active {
-  transform: scale(0.97);
+  background: #2a2e3a;
+  color: var(--sheet);
 }
 
 .btn--secondary {
-  background: transparent;
-  color: var(--on-surface);
-  font-weight: 600;
+  background: rgba(18, 20, 27, 0.07);
+  color: var(--ink);
 }
 
 .btn--secondary:hover {
-  background: var(--surface-container-high);
-  color: var(--on-surface);
+  background: rgba(18, 20, 27, 0.11);
+  color: var(--ink);
 }
 
 .btn--large {
-  padding: var(--space-5) var(--space-10);
+  min-height: 56px;
+  padding: 0 var(--space-8);
   font-size: var(--font-size-lg);
-  border-radius: var(--border-radius-lg);
 }
 
 .btn--white {
-  background: var(--surface-container-lowest);
-  color: var(--on-surface);
-  font-weight: 700;
+  background: var(--paper);
+  color: var(--ink);
 }
 
-.btn--white:hover {
-  transform: scale(1.05);
-  color: var(--on-surface);
-}
+.btn--white:hover { color: var(--ink); }
 
 /* --- Cards (No borders — tonal shifts only) --- */
 .card {
-  background: var(--surface-container-lowest);
-  border-radius: var(--border-radius-lg);
-  padding: var(--space-10);
-  box-shadow: var(--shadow-editorial);
-  transition: all var(--transition-base);
+  background: var(--paper);
+  border-radius: var(--radius-list);
+  padding: var(--space-8);
   border: none;
-}
-
-.card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-ambient);
 }
 
 /* --- Editorial Shadow utility --- */
@@ -389,4 +402,14 @@ button {
   .section {
     padding: var(--space-12) 0;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+  .animate-in { opacity: 1; transform: none; }
 }

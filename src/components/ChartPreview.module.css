@@ -1,0 +1,87 @@
+.sheet {
+  background: var(--sheet-deep);
+  border-radius: 24px;
+  padding: 1rem;
+  margin: 0 auto 2rem;
+  max-width: 24rem;
+  text-align: left;
+  font-family: var(--font-display);
+  color: var(--ink);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 0.25rem 0.5rem 0.75rem;
+}
+
+.title {
+  font-weight: 800;
+  font-size: 1.25rem;
+}
+
+.count {
+  font-size: 0.875rem;
+  color: var(--ink-2);
+}
+
+.rows {
+  list-style: none;
+  margin: 0;
+  padding: 0.25rem 0.75rem;
+  background: var(--paper);
+  border-radius: 20px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 3.25rem;
+  gap: 0.75rem;
+}
+
+.row + .row {
+  border-top: 1px solid rgba(27, 31, 42, 0.08);
+}
+
+.task {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.sticker {
+  font-family: var(--font-display);
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.8125rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  border: 2.5px solid #fff;
+  box-shadow: var(--sticker-shadow);
+  white-space: nowrap;
+}
+
+.slot {
+  min-width: 6.5rem;
+  text-align: center;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--ink-2);
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  border: 1.5px dashed var(--slot-dash);
+}
+
+.due {
+  color: var(--due);
+  border-color: var(--due);
+}
+
+.caption {
+  font-size: 0.875rem;
+  color: var(--ink-2);
+  padding: 0.75rem 0.5rem 0.25rem;
+  line-height: 1.45;
+}

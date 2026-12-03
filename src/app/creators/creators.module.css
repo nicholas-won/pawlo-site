@@ -81,7 +81,7 @@
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--primary-bright), var(--primary-container));
+  background: var(--ink);
   color: var(--on-primary);
   font-size: var(--font-size-sm);
   font-weight: 700;
@@ -143,14 +143,13 @@
   top: -12px;
   left: 50%;
   transform: translateX(-50%);
-  background: linear-gradient(135deg, var(--primary-bright), var(--primary-container));
+  background: var(--ink);
   color: var(--on-primary);
   padding: var(--space-1) var(--space-4);
   border-radius: var(--border-radius-full);
   font-size: var(--font-size-xs);
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0;
 }
 
 .tierCard h3 {
@@ -250,7 +249,7 @@
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--primary-bright), var(--primary-container));
+  background: var(--ink);
   cursor: pointer;
   box-shadow: var(--shadow-glow-primary);
   transition: transform var(--transition-fast);
@@ -264,7 +263,7 @@
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--primary-bright), var(--primary-container));
+  background: var(--ink);
   cursor: pointer;
   box-shadow: var(--shadow-glow-primary);
   border: none;
@@ -297,8 +296,7 @@
   font-size: var(--font-size-xs);
   color: var(--on-surface-variant);
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
+  letter-spacing: 0;
   margin-bottom: var(--space-2);
 }
 

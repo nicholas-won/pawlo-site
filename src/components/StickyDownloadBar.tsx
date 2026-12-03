@@ -28,7 +28,7 @@ export default function StickyDownloadBar() {
     >
       <div className={styles.copy}>
         <span className={styles.title}>Pawlo</span>
-        <span className={styles.subtitle}>Free for 7 days</span>
+        <span className={styles.subtitle}>Free for the whole household</span>
       </div>
       <a
         href={APP_STORE_URL}

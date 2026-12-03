@@ -2,21 +2,26 @@ export const faqs = [
   {
     question: "Is there an app to see who fed the dog?",
     answer:
-      "Yes — that's exactly what Pawlo is built for. The moment any household member marks a task done (feeding, walking, medication), everyone else sees it instantly with a name and timestamp. No more 'did you feed him?' texts.",
+      "Yes, that's what Pawlo is for. When anyone in your household marks a task done, like feeding, a walk or a pill, their sticker appears on everyone's chart with their face and the time. No more 'did you feed him?' texts.",
   },
   {
     question: "What's the best pet care app for couples and roommates?",
     answer:
-      "Pawlo is designed specifically for multi-person households. Unlike generic reminder apps or group chats, Pawlo syncs pet tasks in real time between everyone so you always know what's been done — and who did it.",
+      "Pawlo is built for households where more than one person looks after the pet. Everyone shares one chart, each person has their own sticker color, and the whole household can see what's done and who did it.",
   },
   {
     question: "How do I stop my pet from being double-fed?",
     answer:
-      "Pawlo syncs completions instantly across all household members. The moment someone marks 'Morning Feed' done, everyone in the household sees it — preventing a second person from feeding the pet again.",
+      "Pawlo updates everyone's chart as soon as a task is done. If you go to mark something someone already did, Pawlo tells you who did it and when, so the pet doesn't get fed twice. Medication takes a press and hold to mark, so a stray tap can't record a dose that wasn't given.",
   },
   {
     question: "How much does Pawlo cost?",
     answer:
-      "Pawlo offers three plans: Monthly ($3.99/month), Yearly ($24.99/year — save 48%), and Lifetime ($199.99 one-time — launch offer). All plans include full access to every feature and start with a 7-day free trial.",
+      "Pawlo is free. Everyone in your household can join, with every pet, task, reminder and widget, at no cost.",
+  },
+  {
+    question: "Does it work for puppies?",
+    answer:
+      "Yes. Alongside the daily chart there's a one-tap quick log for pee, poop and accidents, so whoever's home can see when the puppy last went outside.",
   },
 ];

@@ -1,15 +1,18 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import { Nunito } from "next/font/google";
 import Script from "next/script";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
-const plusJakartaSans = Plus_Jakarta_Sans({
+// Stand-in for SF Pro Rounded on non-Apple devices only. Apple devices
+// resolve `ui-rounded` first and never request this file (preload is off).
+const nunito = Nunito({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800"],
-  variable: "--font-plus-jakarta-sans",
+  weight: ["700", "800", "900"],
+  variable: "--font-nunito",
   display: "swap",
+  preload: false,
 });
 
 function stringifyJsonLd(data: unknown) {
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Pawlo — Shared Pet Care App for Couples, Families & Roommates",
     description:
-      "Never wonder if someone fed the pet again. Pawlo keeps your whole household in sync on feeding, walks, and meds — in real time.",
+      "One chart for everyone who looks after your pet. Every task gets a sticker in the color of whoever did it.",
     url: "https://getpawlo.app",
     siteName: "Pawlo",
     type: "website",
@@ -57,7 +60,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Pawlo — Shared Pet Care App for Couples, Families & Roommates",
     description:
-      "Never wonder if someone fed the pet again. Pawlo keeps your whole household in sync on feeding, walks, and meds — in real time.",
+      "One chart for everyone who looks after your pet. Every task gets a sticker in the color of whoever did it.",
     site: "@pawlohq",
   },
   robots: {
@@ -90,18 +93,20 @@ const schemaOrg = [
       "@type": "Offer",
       price: "0",
       priceCurrency: "USD",
-      description: "Free. No subscription, no trial, no in-app purchases.",
+      description: "Free for every member of the household.",
     },
     featureList: [
       "Real-time household sync",
       "Dog and cat feeding tracker",
       "Pet medication tracker",
       "Shared pet care for couples and roommates",
-      "Streak and habit tracking",
-      "Home screen widget",
+      "Shared sticker chart showing who did each task",
+      "Medication press-and-hold confirmation",
+      "Puppy potty log",
+      "Home Screen and Lock Screen widgets",
       "Multi-pet support",
     ],
-    screenshot: "https://getpawlo.app/screenshots/home.png",
+    screenshot: "https://getpawlo.app/screenshots/chart-today.png",
   },
 ];
 
@@ -111,7 +116,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={plusJakartaSans.variable}>
+    <html lang="en" className={nunito.variable}>
       <head>
         {schemaOrg.map((schema, i) => (
           <script

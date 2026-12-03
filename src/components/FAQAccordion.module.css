@@ -3,12 +3,8 @@
   margin: 0 auto;
 }
 
-.item {
-  border-bottom: 1px solid var(--outline-variant);
-}
-
-.item:first-child {
-  border-top: 1px solid var(--outline-variant);
+.item + .item {
+  border-top: 1px solid var(--hairline);
 }
 
 .trigger {
@@ -26,9 +22,9 @@
 }
 
 .question {
-  font-size: var(--font-size-lg);
-  font-weight: 700;
-  color: var(--on-surface);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--ink);
   line-height: 1.4;
 }
 

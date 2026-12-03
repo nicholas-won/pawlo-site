@@ -12,12 +12,12 @@
   font-size: var(--font-size-4xl);
   font-weight: 800;
   margin-bottom: var(--space-2);
-  color: var(--color-navy);
+  color: var(--ink);
 }
 
 .updated {
   font-size: var(--font-size-sm);
-  color: var(--color-gray-400);
+  color: var(--ink-2);
   margin-bottom: var(--space-12);
 }
 
@@ -29,9 +29,9 @@
   font-size: var(--font-size-2xl);
   font-weight: 700;
   margin-bottom: var(--space-4);
-  color: var(--color-navy);
+  color: var(--ink);
   padding-top: var(--space-4);
-  border-top: 1px solid var(--color-gray-200);
+  border-top: 1px solid var(--hairline);
 }
 
 .content section:first-of-type h2 {
@@ -44,12 +44,12 @@
   font-weight: 600;
   margin-top: var(--space-6);
   margin-bottom: var(--space-3);
-  color: var(--color-navy);
+  color: var(--ink);
 }
 
 .content p {
   margin-bottom: var(--space-4);
-  color: var(--color-gray-600);
+  color: var(--ink-2);
 }
 
 .content ul {
@@ -59,16 +59,16 @@
 
 .content li {
   margin-bottom: var(--space-2);
-  color: var(--color-gray-600);
+  color: var(--ink-2);
 }
 
 .content a {
-  color: var(--color-primary);
+  color: var(--ink);
   text-decoration: underline;
 }
 
 .content strong {
-  color: var(--color-navy);
+  color: var(--ink);
 }
 
 @media (max-width: 768px) {

@@ -1,3 +1,4 @@
+import type React from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import styles from "./DeepLinkLanding.module.css";
@@ -18,30 +19,34 @@ export const APP_STORE_URL = "https://apps.apple.com/app/id6762538892";
  * where to type it, is the entire point of rendering a page at all.
  */
 export default function DeepLinkLanding({
-  eyebrow,
   title,
   intro,
   code,
   codeLabel,
   steps,
   footnote,
+  preview,
 }: {
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   intro: string;
   code?: string;
   codeLabel: string;
   steps: string[];
   footnote?: string;
+  preview?: React.ReactNode;
 }) {
   return (
     <>
       <Header />
       <main className={styles.main}>
         <div className={`container container--narrow ${styles.card}`}>
-          <p className={styles.eyebrow}>{eyebrow}</p>
+          {/* `eyebrow` is kept for callers but not rendered: the Sticker
+              Chart world has no kicker labels above titles. */}
           <h1 className={styles.title}>{title}</h1>
           <p className={styles.intro}>{intro}</p>
+
+          {preview}
 
           {code && (
             <div className={styles.codeBlock}>

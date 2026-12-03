@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import DeepLinkLanding, { normalizeCode } from "@/components/DeepLinkLanding";
+import ChartPreview from "@/components/ChartPreview";
 
 export const metadata: Metadata = {
   title: "You've been invited to a Pawlo household",
@@ -30,7 +31,8 @@ export function JoinLanding({ code }: { code?: string }) {
     <DeepLinkLanding
       eyebrow="Household invite"
       title="You've been invited to share pet care"
-      intro="Someone wants you on their Pawlo household — so you both know who fed the dog, who gave the meds, and what's still due today."
+      intro="Someone wants you on their Pawlo household's chart. Every task gets a sticker in the color of whoever did it, so nobody has to ask whether the dog's been fed."
+      preview={<ChartPreview />}
       code={code}
       codeLabel="Your invite code"
       steps={[
@@ -40,7 +42,7 @@ export function JoinLanding({ code }: { code?: string }) {
           : 'Open it and tap "I have an invite code".',
         "Sign in. You'll land straight in their household — no setup.",
       ]}
-      footnote="Pawlo is free. No subscription, no trial, nothing to cancel."
+      footnote="Joining is free, and so is everything you need to share care. Nobody in the household has to pay to use Pawlo."
     />
   );
 }

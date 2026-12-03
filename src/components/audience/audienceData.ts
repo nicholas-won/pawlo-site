@@ -59,15 +59,15 @@ export const audiences: Record<string, AudienceConfig> = {
     slug: "pet-care-app-for-couples",
     metaTitle: "Pet Care App for Couples — Share the Load, Skip the Fights | Pawlo",
     metaDescription:
-      "Pawlo is the shared pet care app for couples. One checklist for feeding, walks, and meds — see who did what, stop double-feeding, and end the 'did you feed him?' texts.",
+      "Pawlo is the shared pet care app for couples. One sticker chart for feeding, walks and meds. See who did what, stop double-feeding, and end the 'did you feed him?' texts.",
     badge: "For couples",
     h1Lead: "The pet care app for",
     h1Highlight: "couples who share the load.",
     subheadline:
-      "One shared checklist for feeding, walks, and medication — synced between both your phones. See who did what the moment it happens, so nobody double-feeds and nobody keeps score.",
+      "One chart for feeding, walks and medication, on both your phones. Every task gets a sticker in the color of whoever did it, so nobody double-feeds and nobody has to keep score.",
     screenshot: {
-      src: "/screenshots/home.png",
-      alt: "Pawlo home screen showing a couple's shared pet care checklist",
+      src: "/screenshots/chart-today.png",
+      alt: "Pawlo's Today chart: finished tasks wear colored stickers showing who did them",
     },
     painsLabel: "Sound familiar?",
     painsHeading: "Every couple with a pet has had these fights.",
@@ -93,13 +93,13 @@ export const audiences: Record<string, AudienceConfig> = {
     features: [
       {
         icon: "✅",
-        title: "One checklist, both phones",
-        text: "Feeding, walks, meds — every task lives in one shared list. When your partner checks something off, you see it instantly.",
+        title: "One chart, both phones",
+        text: "Feeding, walks and meds live on one chart. When your partner does something, their sticker drops onto your chart too.",
       },
       {
         icon: "👤",
         title: "Every task shows who did it",
-        text: "“Done by Sam at 7:02 AM” — attribution on every check-off ends the guessing and the scorekeeping.",
+        text: "Each of you gets your own sticker color, with your face and the time. The guessing and the scorekeeping stop.",
       },
       {
         icon: "🚨",
@@ -108,25 +108,25 @@ export const audiences: Record<string, AudienceConfig> = {
       },
       {
         icon: "🔥",
-        title: "Streaks you build together",
-        text: "Complete every task and your household streak grows. It turns pet care from a chore ledger into a shared win.",
+        title: "A week of who did what",
+        text: "The Week view shows every task for seven days in both your colors, with one plain sentence on how it went.",
       },
     ],
     faqs: [
       {
         question: "Do we both need to pay for Pawlo?",
         answer:
-          "No. One subscription covers your whole household. One of you subscribes, invites the other, and you both get full access on your own phones with your own accounts.",
+          "No. Pawlo is free for everyone in the household. One of you sets it up and sends the other an invite link, and you each use it on your own phone with your own account.",
       },
       {
-        question: "How do we both see the same checklist?",
+        question: "How do we both see the same chart?",
         answer:
-          "You create a household in Pawlo and invite your partner with a link. From then on you share the same pets, the same schedule, and the same task list — every check-off syncs to both phones in real time.",
+          "You create a household in Pawlo and invite your partner with a link. From then on you share the same pets, the same schedule and the same chart, and every sticker shows up on both phones.",
       },
       {
         question: "Is Pawlo free?",
         answer:
-          "Pawlo has a 7-day free trial with full access, no commitment. After that it's $3.99/month, $24.99/year, or a one-time lifetime purchase — one plan covers unlimited household members.",
+          "Yes. Pawlo is free for your whole household: every member, every pet, reminders and widgets.",
       },
       {
         question: "What if my partner has an Android phone?",
@@ -167,15 +167,15 @@ export const audiences: Record<string, AudienceConfig> = {
     slug: "pet-care-app-for-roommates",
     metaTitle: "Pet Care App for Roommates — Whose Turn Is It? Solved | Pawlo",
     metaDescription:
-      "Pawlo is the shared pet care app for roommates. One synced checklist for the whole apartment — see who fed the dog, whose turn it is, and who's actually pulling their weight.",
+      "Pawlo is the shared pet care app for roommates. One sticker chart for the whole apartment. See who fed the dog, what's still open, and who's actually pulling their weight.",
     badge: "For roommates",
     h1Lead: "The pet care app for",
     h1Highlight: "roommates sharing a pet.",
     subheadline:
-      "One synced checklist for the whole apartment. Everyone sees what's done, what's next, and who did it — no group-chat interrogations, no passive-aggressive whiteboard.",
+      "One chart for the whole apartment, with a sticker color for each roommate. Everyone sees what's done, what's next and who did it. No group-chat interrogations, no passive-aggressive whiteboard.",
     screenshot: {
-      src: "/screenshots/task-done.png",
-      alt: "Pawlo task check-off showing which roommate completed it",
+      src: "/screenshots/chart-week.png",
+      alt: "Pawlo's Week view: a grid of stickers in each roommate's color, with counts per person",
     },
     painsLabel: "Sound familiar?",
     painsHeading: "Three roommates. One dog. Daily chaos.",
@@ -201,13 +201,13 @@ export const audiences: Record<string, AudienceConfig> = {
     features: [
       {
         icon: "✅",
-        title: "One list for the whole apartment",
-        text: "Everyone joins the household and sees the same tasks. Check something off and every phone knows — no announcement required.",
+        title: "One chart for the whole apartment",
+        text: "Everyone joins the household and sees the same chart. Mark something done and your sticker shows up on every phone. No announcement required.",
       },
       {
         icon: "🧾",
         title: "Receipts on every task",
-        text: "Every check-off is stamped with who and when. The activity history settles “who does more” with data instead of vibes.",
+        text: "Every sticker carries a face and a time. The Week view settles “who does more” with a count per person instead of vibes.",
       },
       {
         icon: "🚨",
@@ -216,35 +216,35 @@ export const audiences: Record<string, AudienceConfig> = {
       },
       {
         icon: "🔥",
-        title: "A streak the whole flat owns",
-        text: "Keep every task done and the household streak climbs. Weirdly effective peer pressure — the good kind.",
+        title: "Nudges, not nagging",
+        text: "Pawlo sends a quiet heads-up when someone takes care of something, and stays silent overnight. Medication always gets through.",
       },
     ],
     faqs: [
       {
         question: "Does every roommate have to pay?",
         answer:
-          "No. One subscription covers the whole household with unlimited members. One person subscribes and invites everyone else — you can settle who covers it however you split other apartment costs.",
+          "No. Pawlo is free for everyone in the household, however many roommates you have.",
       },
       {
         question: "What happens when a roommate moves out?",
         answer:
-          "Remove them from the household and their access ends. The pet's schedule, history, and streak stay with the household, so nothing gets lost in the move.",
+          "Remove them from the household and their access ends. The pet's schedule and history stay with the household, so nothing gets lost in the move.",
       },
       {
         question: "Can we track more than one pet?",
         answer:
-          "Yes — add every pet in the apartment, each with its own routine of feeds, walks, meds, and litter. Tasks stay organized per pet so nothing blurs together.",
+          "Yes — add every pet in the apartment, each with its own routine of feeds, walks, meds and litter. Tasks stay organized per pet so nothing blurs together.",
       },
       {
         question: "Does everyone need an iPhone?",
         answer:
-          "Yes, for now — Pawlo is iOS-only. Every member of the household needs an iPhone to join and see the shared checklist.",
+          "Yes, for now. Pawlo is iPhone-only, so every member of the household needs an iPhone to join and see the chart.",
       },
       {
         question: "How is this better than our group chat or a whiteboard?",
         answer:
-          "Chats scroll away and whiteboards lie. Pawlo keeps a live, synced record: what's done, what's due, who did it, and a history you can check when “I always walk her” needs a fact-check.",
+          "Chats scroll away and whiteboards lie. Pawlo keeps a live chart of what's done, what's due and who did it, plus a week view you can check when “I always walk her” needs a fact-check.",
       },
     ],
     relatedPosts: [
@@ -280,10 +280,10 @@ export const audiences: Record<string, AudienceConfig> = {
     h1Lead: "The family pet care app where",
     h1Highlight: "everyone actually helps.",
     subheadline:
-      "Kids check off the tasks they promised to do. Parents see it happen without asking. One shared schedule for feeding, walks, and meds — across every phone in the house.",
+      "Kids put their sticker on the tasks they promised to do. Parents see it happen without asking. One chart for feeding, walks and meds, on every phone in the house.",
     screenshot: {
-      src: "/screenshots/widget.png",
-      alt: "Pawlo widget showing the family's pet care progress at a glance",
+      src: "/screenshots/chart-widget.png",
+      alt: "Pawlo widgets showing the family's stickers for today",
     },
     painsLabel: "Sound familiar?",
     painsHeading: "“The kids promised they'd feed the dog.”",
@@ -309,50 +309,50 @@ export const audiences: Record<string, AudienceConfig> = {
     features: [
       {
         icon: "✅",
-        title: "One schedule, every phone",
-        text: "The whole family shares one task list. Morning feed, after-school walk, evening meds — everyone sees what's done and what's next.",
+        title: "One chart, every phone",
+        text: "The whole family shares one chart. Morning feed, after-school walk, evening meds: everyone sees what's done and what's next.",
       },
       {
         icon: "👀",
         title: "Verify without asking",
-        text: "Every check-off shows who did it and when. Parents can trust-but-verify from the couch instead of interrogating at dinner.",
+        text: "Every sticker shows who did it and when, in their own color. Parents can trust but verify from the couch instead of asking at dinner.",
       },
       {
         icon: "🚨",
         title: "Protection against mix-ups",
-        text: "Already fed? Pawlo warns before a second dinner. Medications get an extra confirmation hold so a busy house stays a safe one.",
+        text: "Already fed? Pawlo says who did it before a second dinner happens. Medication takes a press and hold, so a busy house stays a safe one.",
       },
       {
         icon: "📲",
-        title: "The widget on the lock screen",
-        text: "Today's progress, next task, and the family streak — visible without even opening the app. Perfect for a quick glance before school.",
+        title: "Widgets on the Home and Lock Screen",
+        text: "Today's stickers and what's next, without opening the app. Handy for a quick glance before school.",
       },
     ],
     faqs: [
       {
         question: "Can my kids use Pawlo?",
         answer:
-          "Yes — each family member joins the household from their own iPhone and can check off the tasks they're responsible for. Every check-off is attributed, so you always know who did what.",
+          "Yes. Each family member joins the household from their own iPhone, gets their own sticker color, and marks off the tasks they're responsible for. You always know who did what.",
       },
       {
         question: "Do we pay per family member?",
         answer:
-          "No. One subscription covers the whole household with unlimited members — one parent subscribes and invites everyone else.",
+          "No. Pawlo is free for the whole household, however many of you there are.",
       },
       {
         question: "How many pets and people can we add?",
         answer:
-          "Unlimited household members, and every pet in the house — dogs, cats, and the rest — each with its own routine of feeds, walks, meds, and more.",
+          "Unlimited household members, and every dog and cat in the house, each with its own routine of feeds, walks, meds and more.",
       },
       {
         question: "Is Pawlo free?",
         answer:
-          "Every plan starts with a 7-day free trial with full access. After that it's $3.99/month, $24.99/year, or a one-time lifetime purchase for the whole household.",
+          "Yes. Pawlo is free for your whole household: every member, every pet, reminders and widgets.",
       },
       {
         question: "Will it actually get my kids to do their pet chores?",
         answer:
-          "Pawlo can't walk the dog for them — but visible tasks, name-stamped check-offs, and a family streak that everyone protects turn “did you do it?” into something kids want to mark done themselves.",
+          "Pawlo can't walk the dog for them. But putting their own sticker on the chart, in their own color, turns “did you do it?” into something kids want to show you themselves.",
       },
     ],
     relatedPosts: [
