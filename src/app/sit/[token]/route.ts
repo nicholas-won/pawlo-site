@@ -106,6 +106,11 @@ dialog p{margin:0 0 18px;color:var(--ink2)}
 .btns{display:flex;gap:10px;justify-content:flex-end}
 .btn{border:0;border-radius:99px;padding:12px 18px;font-weight:600;background:var(--hair)}
 .btn.ink{background:var(--ink);color:var(--sheet)}
+.appcard{background:var(--paper);border-radius:24px;padding:18px;margin:8px 0 0}
+.appcard h2{font:800 20px/1.2 var(--display);margin:0 0 6px}
+.appcard p{margin:0 0 14px;color:var(--ink2)}
+.code{font:800 26px/1 ui-monospace,Menlo,monospace;letter-spacing:.2em;background:var(--sheet);border-radius:14px;padding:14px;text-align:center;margin:0 0 12px;user-select:all;-webkit-user-select:all}
+.appcard a.btn{display:block;text-align:center;text-decoration:none}
 footer{max-width:560px;margin:30px auto 0;text-align:center;font-size:14px}
 footer a{color:var(--ink2);text-decoration:none}
 `;
@@ -162,7 +167,9 @@ function render(){
   app.replaceChildren();
   app.append(el("h1", null, "Hi " + first));
   if (s.kind === "partner") {
-    app.append(el("p","sub", list(s.pets.map(p => p.name)) + "’s chart for today. Tap a task when you’ve done it; everyone sees it straight away. Keep this link to yourself."));
+    const pets = list(s.pets.map(p => p.name));
+    const lead = s.invited_by ? s.invited_by + " added you to " + pets + "’s chart. " : pets + "’s chart for today. ";
+    app.append(el("p","sub", lead + "Tap a task when you’ve done it; everyone sees it straight away. Keep this link to yourself."));
   } else {
     const ends = s.ends_on === s.today ? "until tonight" : "until " + day(s.ends_on);
     app.append(el("p","sub", list(s.pets.map(p => p.name)) + "’s chart for today, " + ends + ". Tap a task when it’s done; the household sees it straight away."));
@@ -179,6 +186,21 @@ function render(){
     for (const t of tasks) box.append(row(t, first));
     sec.append(box); app.append(sec);
   }
+  if (s.kind === "partner" && s.invite_code) app.append(appCard(s));
+}
+
+// The upgrade: the same household in the app, with reminders and the widget.
+function appCard(s){
+  const c = el("section","appcard");
+  c.append(el("h2", null, "Rather have the app?"),
+           el("p", null, "Reminders, the Home Screen widget and everyone’s stickers. Get Pawlo, tap “I have an invite code” and paste this:"));
+  const code = el("div","code", s.invite_code); code.setAttribute("aria-label", "Invite code " + s.invite_code.split("").join(" "));
+  const copy = el("button","btn","Copy code");
+  copy.onclick = async () => { try { await navigator.clipboard.writeText(s.invite_code); copy.textContent = "Copied"; } catch {} };
+  const store = el("a","btn ink","Get Pawlo"); store.href = CONFIG.appStore; store.rel = "noopener";
+  const btns = el("div","btns"); btns.append(copy, store);
+  c.append(code, btns);
+  return c;
 }
 
 function row(t, first){
