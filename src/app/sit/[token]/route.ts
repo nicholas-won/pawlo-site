@@ -146,7 +146,9 @@ function closed(s){
   app.replaceChildren();
   const words = {
     not_found: ["This link doesn’t work", "Check you have the whole link, or ask for a new one."],
-    revoked: ["This pass was stopped", "Thanks for looking after them! Ask the household if you need it again."],
+    revoked: s.kind === "partner"
+      ? ["This link was stopped", "Ask someone in the household for a new one."]
+      : ["This pass was stopped", "Thanks for looking after them! Ask the household if you need it again."],
     ended: ["All done", "This pass ended " + (s.ends_on ? day(s.ends_on) : "") + ". Thanks for looking after them!"],
     upcoming: ["See you soon, " + (s.sitter_name || ""), "The chart opens here on " + (s.starts_on ? day(s.starts_on) : "the first day") + "."],
   }[s.status] || ["Something went wrong", "Try again in a minute."];
@@ -159,8 +161,12 @@ function render(){
   const first = (s.sitter_name || "").split(" ")[0];
   app.replaceChildren();
   app.append(el("h1", null, "Hi " + first));
-  const ends = s.ends_on === s.today ? "until tonight" : "until " + day(s.ends_on);
-  app.append(el("p","sub", list(s.pets.map(p => p.name)) + "’s chart for today, " + ends + ". Tap a task when it’s done; the household sees it straight away."));
+  if (s.kind === "partner") {
+    app.append(el("p","sub", list(s.pets.map(p => p.name)) + "’s chart for today. Tap a task when you’ve done it; everyone sees it straight away. Keep this link to yourself."));
+  } else {
+    const ends = s.ends_on === s.today ? "until tonight" : "until " + day(s.ends_on);
+    app.append(el("p","sub", list(s.pets.map(p => p.name)) + "’s chart for today, " + ends + ". Tap a task when it’s done; the household sees it straight away."));
+  }
   if (!s.tasks.length) app.append(el("p","quiet","Nothing on the chart today."));
   for (const pet of s.pets){
     const tasks = s.tasks.filter(t => t.pet_id === pet.id);
@@ -183,7 +189,7 @@ function row(t, first){
   if (t.is_completed){
     const who = t.done_by_sitter ? first : (t.done_by || "Someone");
     const s = el("button","sticker" + (t.justDone ? " pop" : ""));
-    s.style.background = t.done_by_sitter ? "var(--teal)" : colorFor(who, t.done_color);
+    s.style.background = t.done_by_sitter ? colorFor(who, state.vinyl || "teal") : colorFor(who, t.done_color);
     s.append(el("span", null, t.done_by_sitter ? "You" : who), el("small", null, at(t.completed_at)));
     s.setAttribute("aria-label", t.label + ", done by " + (t.done_by_sitter ? "you" : who) + " at " + at(t.completed_at));
     if (t.done_by_sitter) s.onclick = () => undo(t); else s.disabled = true;
