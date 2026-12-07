@@ -106,6 +106,28 @@ dialog p{margin:0 0 18px;color:var(--ink2)}
 .btns{display:flex;gap:10px;justify-content:flex-end}
 .btn{border:0;border-radius:99px;padding:12px 18px;font-weight:600;background:var(--hair)}
 .btn.ink{background:var(--ink);color:var(--sheet)}
+.note{color:var(--ink2);font-size:15px;margin-top:2px;white-space:pre-line}
+.due .meta{color:var(--due);font-weight:700}
+.due .slot{border-color:var(--due);color:var(--due)}
+.card{background:var(--paper);border-radius:24px;padding:16px 18px;margin:0 0 22px}
+.card h2{font:800 20px/1.2 var(--display);margin:0 0 10px}
+.card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
+.card dt{color:var(--ink2)}
+.card dd{margin:0;font-weight:600}
+.card dd a{color:inherit}
+.pup textarea{width:100%;min-height:72px;border:0;border-radius:14px;background:var(--sheet);color:var(--ink);font:inherit;padding:12px;resize:vertical}
+.pup img{max-width:100%;border-radius:14px;margin:10px 0 0;display:block}
+.pup img[hidden]{display:none}
+.pup .btns{margin-top:12px}
+.pup label.btn{display:inline-flex;align-items:center}
+.pup input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
+.calrow{margin:0 0 22px}.calrow .quiet{margin:8px 0 0;font-size:14px}
+a.calbtn{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink)}
+.appcard{background:var(--paper);border-radius:24px;padding:18px;margin:8px 0 0}
+.appcard h2{font:800 20px/1.2 var(--display);margin:0 0 6px}
+.appcard p{margin:0 0 14px;color:var(--ink2)}
+.code{font:800 26px/1 ui-monospace,Menlo,monospace;letter-spacing:.2em;background:var(--sheet);border-radius:14px;padding:14px;text-align:center;margin:0 0 12px;user-select:all;-webkit-user-select:all}
+.appcard a.btn{display:block;text-align:center;text-decoration:none}
 footer{max-width:560px;margin:30px auto 0;text-align:center;font-size:14px}
 footer a{color:var(--ink2);text-decoration:none}
 `;
@@ -120,6 +142,8 @@ let state = null, busy = false;
 function el(tag, cls, text){ const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 function day(key){ const [y,m,d] = key.split("-").map(Number); return new Date(y, m-1, d).toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"}); }
 function clock(t){ if (!t) return ""; const [h,m] = t.split(":").map(Number); const d = new Date(); d.setHours(h, m, 0, 0); return d.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"}); }
+function isDue(t){ if (!t.reminder_time || state.today !== localDay()) return false; const [h,m] = t.reminder_time.split(":").map(Number); const n = new Date(); return n.getHours()*60 + n.getMinutes() >= h*60 + m; }
+function localDay(){ const n = new Date(); return n.getFullYear() + "-" + String(n.getMonth()+1).padStart(2,"0") + "-" + String(n.getDate()).padStart(2,"0"); }
 function at(iso){ return iso ? new Date(iso).toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"}) : ""; }
 function list(n){ return n.length < 2 ? (n[0] || "the pets") : n.slice(0,-1).join(", ") + " and " + n[n.length-1]; }
 function colorFor(name, given){ if (given && PALETTE.includes(given)) return "var(--" + given + ")"; let h = 0; for (const c of name || "") h = (h*31 + c.charCodeAt(0)) >>> 0; return "var(--" + PALETTE[h % 5] + ")"; }
@@ -162,7 +186,9 @@ function render(){
   app.replaceChildren();
   app.append(el("h1", null, "Hi " + first));
   if (s.kind === "partner") {
-    app.append(el("p","sub", list(s.pets.map(p => p.name)) + "’s chart for today. Tap a task when you’ve done it; everyone sees it straight away. Keep this link to yourself."));
+    const pets = list(s.pets.map(p => p.name));
+    const lead = s.invited_by ? s.invited_by + " added you to " + pets + "’s chart. " : pets + "’s chart for today. ";
+    app.append(el("p","sub", lead + "Tap a task when you’ve done it; everyone sees it straight away. Keep this link to yourself."));
   } else {
     const ends = s.ends_on === s.today ? "until tonight" : "until " + day(s.ends_on);
     app.append(el("p","sub", list(s.pets.map(p => p.name)) + "’s chart for today, " + ends + ". Tap a task when it’s done; the household sees it straight away."));
@@ -179,12 +205,101 @@ function render(){
     for (const t of tasks) box.append(row(t, first));
     sec.append(box); app.append(sec);
   }
+  if (s.kind === "sitter" && s.status === "active" && (s.tasks || []).some((t) => t.reminder_time)) {
+    const cal = el("a","btn calbtn","Add reminders to my calendar");
+    cal.href = "/sit/" + CONFIG.token + "/calendar";
+    const box = el("div","calrow"); box.append(cal, el("p","quiet","An alert at each task’s time until " + day(s.ends_on) + "."));
+    app.append(box);
+  }
+  if (s.pupdates) app.append(pupdateCard());
+  if (s.care_card) app.append(careCard(s.care_card));
+  if (s.kind === "partner" && s.invite_code) app.append(appCard(s));
+}
+
+// The household's vet and emergency contact, from the app.
+function careCard(c){
+  const box = el("section","card"); box.append(el("h2", null, "If something’s wrong"));
+  const dl = el("dl");
+  const add = (term, value, tel) => {
+    if (!value) return;
+    const dd = el("dd");
+    if (tel){ const a = el("a", null, value); a.href = "tel:" + value.replace(/[^0-9+]/g, ""); dd.append(a); } else dd.textContent = value;
+    dl.append(el("dt", null, term), dd);
+  };
+  add("Vet", c.vet_name); add("Vet phone", c.vet_phone, true); add("Address", c.vet_address);
+  add("Emergency", c.emergency_name); add("Their phone", c.emergency_phone, true);
+  box.append(dl);
+  if (c.notes) box.append(el("p","note", c.notes));
+  return box;
+}
+
+// Pro: a photo and a line for the household.
+let pupPhoto = null;
+function pupdateCard(){
+  const box = el("section","card pup");
+  box.append(el("h2", null, "Send a pupdate"));
+  const text = el("textarea"); text.placeholder = "How’s it going? (optional)"; text.maxLength = 500; text.setAttribute("aria-label","Message");
+  const preview = el("img"); preview.alt = "Photo to send"; preview.hidden = true;
+  const file = el("input"); file.type = "file"; file.accept = "image/*"; file.id = "pupfile";
+  const pick = el("label","btn","Add a photo"); pick.htmlFor = "pupfile";
+  const send = el("button","btn ink","Send");
+  file.onchange = async () => { const f = file.files && file.files[0]; if (!f) return; pupPhoto = await shrink(f); preview.src = pupPhoto; preview.hidden = !pupPhoto; };
+  send.onclick = async () => {
+    if (busy || (!pupPhoto && !text.value.trim())) return;
+    busy = true; send.textContent = "Sending…";
+    try {
+      const r = await fetch(CONFIG.url + "/functions/v1/sitter-pupdate", { method: "POST",
+        headers: { apikey: CONFIG.key, "Content-Type": "application/json" },
+        body: JSON.stringify({ token: CONFIG.token, body: text.value, photo: pupPhoto }) });
+      const res = await r.json().catch(() => ({}));
+      if (res.status === "ok"){ text.value = ""; pupPhoto = null; preview.hidden = true; notice("Sent. The household has it."); }
+      else if (res.status === "too_many") notice("That’s plenty for today. Thank you!");
+      else notice("That didn’t send. Check your connection and try again.");
+    } catch { notice("That didn’t send. Check your connection and try again."); }
+    busy = false; send.textContent = "Send";
+  };
+  const btns = el("div","btns"); btns.append(pick, send);
+  box.append(text, preview, file, btns);
+  return box;
+}
+
+// Phone photos are big: send a 1600px JPEG.
+function shrink(f){
+  return new Promise((resolve) => {
+    const img = new Image(), reader = new FileReader();
+    reader.onload = () => { img.src = reader.result; };
+    img.onload = () => {
+      const k = Math.min(1, 1600 / Math.max(img.width, img.height));
+      const c = document.createElement("canvas"); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+      c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+      resolve(c.toDataURL("image/jpeg", 0.82));
+    };
+    img.onerror = () => resolve(null);
+    reader.readAsDataURL(f);
+  });
+}
+
+// The upgrade: the same household in the app, with reminders and the widget.
+function appCard(s){
+  const c = el("section","appcard");
+  c.append(el("h2", null, "Rather have the app?"),
+           el("p", null, "Reminders, the Home Screen widget and everyone’s stickers. Get Pawlo, tap “I have an invite code” and paste this:"));
+  const code = el("div","code", s.invite_code); code.setAttribute("aria-label", "Invite code " + s.invite_code.split("").join(" "));
+  const copy = el("button","btn","Copy code");
+  copy.onclick = async () => { try { await navigator.clipboard.writeText(s.invite_code); copy.textContent = "Copied"; } catch {} };
+  const store = el("a","btn ink","Get Pawlo"); store.href = CONFIG.appStore; store.rel = "noopener";
+  const btns = el("div","btns"); btns.append(copy, store);
+  c.append(code, btns);
+  return c;
 }
 
 function row(t, first){
   const r = el("div","row"), what = el("div","what"), label = el("div","label", t.label);
   if (t.is_critical){ const m = el("span","med","MEDICINE"); m.setAttribute("aria-label","medicine"); label.append(m); }
-  what.append(label, el("div","meta", t.reminder_time ? "Due " + clock(t.reminder_time) : "Any time today"));
+  const due = !t.is_completed && isDue(t);
+  if (due) r.classList.add("due");
+  what.append(label, el("div","meta", due ? "Due now" : (t.reminder_time ? "Due " + clock(t.reminder_time) : "Any time today")));
+  if (t.notes) what.append(el("div","note", t.notes));
   r.append(what);
   if (t.is_completed){
     const who = t.done_by_sitter ? first : (t.done_by || "Someone");
@@ -231,6 +346,7 @@ async function load(){
 }
 
 load();
-setInterval(() => { if (!busy && document.visibilityState === "visible" && !document.querySelector("dialog")) load(); }, 30000);
+const composing = () => { const t = document.querySelector(".pup textarea"); return pupPhoto || (t && (t.value || document.activeElement === t)); };
+setInterval(() => { if (!busy && !composing() && document.visibilityState === "visible" && !document.querySelector("dialog")) load(); }, 30000);
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && !busy) load(); });
 `;
