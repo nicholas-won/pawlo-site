@@ -159,9 +159,9 @@
   gap: var(--space-1);
   margin: var(--space-8) 0 var(--space-10);
   padding: var(--space-5) var(--space-6);
-  border-left: 4px solid var(--primary-container);
+  border: 1px solid var(--outline-variant);
   background: var(--surface-container-low);
-  border-radius: 0 12px 12px 0;
+  border-radius: var(--radius-list);
   color: inherit;
   text-decoration: none;
   transition: background 200ms ease;
