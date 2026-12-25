@@ -89,6 +89,12 @@
   background: var(--on-primary-fixed-variant);
 }
 
+.ctaNote {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--secondary);
+}
+
 .steps {
   list-style: none;
   padding: 0;
