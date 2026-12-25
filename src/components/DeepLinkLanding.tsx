@@ -24,6 +24,8 @@ export { APP_STORE_URL };
 export default function DeepLinkLanding({
   title,
   intro,
+  heading,
+  cta,
   code,
   codeLabel,
   steps,
@@ -31,8 +33,12 @@ export default function DeepLinkLanding({
   preview,
 }: {
   eyebrow?: string;
-  title: string;
-  intro: string;
+  title?: string;
+  intro?: string;
+  /** Replaces the title and intro when they need the browser to fill them in. */
+  heading?: React.ReactNode;
+  /** Replaces the plain App Store button. */
+  cta?: React.ReactNode;
   code?: string;
   codeLabel: string;
   steps: string[];
@@ -46,8 +52,12 @@ export default function DeepLinkLanding({
         <div className={`container container--narrow ${styles.card}`}>
           {/* `eyebrow` is kept for callers but not rendered: the Sticker
               Chart world has no kicker labels above titles. */}
-          <h1 className={styles.title}>{title}</h1>
-          <p className={styles.intro}>{intro}</p>
+          {heading ?? (
+            <>
+              <h1 className={styles.title}>{title}</h1>
+              <p className={styles.intro}>{intro}</p>
+            </>
+          )}
 
           {preview}
 
@@ -58,9 +68,11 @@ export default function DeepLinkLanding({
             </div>
           )}
 
-          <a className={styles.cta} href={APP_STORE_URL}>
-            Get Pawlo
-          </a>
+          {cta ?? (
+            <a className={styles.cta} href={APP_STORE_URL}>
+              Get Pawlo
+            </a>
+          )}
 
           <ol className={styles.steps}>
             {steps.map((step, index) => (

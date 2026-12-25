@@ -4,6 +4,7 @@ import Script from "next/script";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/next";
 import MetaPixel from "@/components/MetaPixel";
+import { STASH_INVITE_NAMES } from "@/lib/inviteNames";
 import {
   APP_FEATURES,
   APP_NAME,
@@ -157,6 +158,8 @@ export default function RootLayout({
   return (
     <html lang="en" className={nunito.variable}>
       <head>
+        {/* Must stay first: takes names out of invite links before any tracker below can read them. */}
+        <script dangerouslySetInnerHTML={{ __html: STASH_INVITE_NAMES }} />
         {schemaOrg.map((schema, i) => (
           <script
             key={i}

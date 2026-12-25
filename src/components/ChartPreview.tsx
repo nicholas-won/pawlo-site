@@ -6,8 +6,9 @@ import styles from "./ChartPreview.module.css";
  *
  * Deliberately not the real household: fetching that by invite code would put
  * pet and member names behind a guessable six-character key on a public URL.
+ * Titled as an example because the heading above it can name the real pet.
  */
-export default function ChartPreview({ petName = "Buddy" }: { petName?: string }) {
+export default function ChartPreview() {
   const rows: { task: string; sticker?: { who: string; time: string; color: string; tilt: number }; due?: boolean }[] = [
     { task: "Breakfast", sticker: { who: "Sam", time: "7:42", color: "var(--vinyl-tomato)", tilt: -4 } },
     { task: "Morning walk", sticker: { who: "Alex", time: "8:15", color: "var(--vinyl-cobalt)", tilt: 3 } },
@@ -15,9 +16,9 @@ export default function ChartPreview({ petName = "Buddy" }: { petName?: string }
     { task: "Dinner" },
   ];
   return (
-    <figure className={styles.sheet} aria-label={`Example: ${petName}'s chart for today`}>
+    <figure className={styles.sheet} aria-label="Example of a pet's chart for today">
       <div className={styles.header}>
-        <span className={styles.title}>{petName}&rsquo;s chart</span>
+        <span className={styles.title}>Example chart</span>
         <span className={styles.count}>2 of 4 done</span>
       </div>
       <ul className={styles.rows}>

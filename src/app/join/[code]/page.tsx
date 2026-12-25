@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import DeepLinkLanding, { normalizeCode } from "@/components/DeepLinkLanding";
 import ChartPreview from "@/components/ChartPreview";
+import GetPawloWithInvite from "@/components/GetPawloWithInvite";
+import InviteHeading from "@/components/InviteHeading";
 
 export const metadata: Metadata = {
   title: "You've been invited to a Pawlo household",
@@ -30,15 +32,15 @@ export function JoinLanding({ code }: { code?: string }) {
   return (
     <DeepLinkLanding
       eyebrow="Household invite"
-      title="You've been invited to share pet care"
-      intro="Someone wants you on their Pawlo household's chart. Every task gets a sticker in the color of whoever did it, so nobody has to ask whether the dog's been fed."
+      heading={<InviteHeading />}
+      cta={code ? <GetPawloWithInvite code={code} /> : undefined}
       preview={<ChartPreview />}
       code={code}
       codeLabel="Your invite code"
       steps={[
         "Download Pawlo from the App Store.",
         code
-          ? `Open it and tap "I have an invite code", then enter ${code}.`
+          ? `Open it, tap "I have an invite code" and paste, or enter ${code}.`
           : 'Open it and tap "I have an invite code".',
         "Sign in. You'll land straight in their household — no setup.",
       ]}
